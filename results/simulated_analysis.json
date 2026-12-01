@@ -1,0 +1,1742 @@
+{
+ "SIMULATED": true,
+ "truth": {
+  "bW": 0.45,
+  "bD": 0.3,
+  "bWD": 0.15,
+  "bHNR": 0.15,
+  "ctxW": {
+   "emotional": 0.35,
+   "disagreement": 0.15,
+   "uncertainty": 0.05,
+   "planning": 0.0,
+   "troubleshooting": -0.1,
+   "information": -0.25
+  },
+  "item_sd": 0.25,
+  "slope_sd": 0.4,
+  "pos_bias": 0.1,
+  "tie_rate": 0.2
+ },
+ "implied_total_effects": {
+  "dW": 0.487203129340677,
+  "dD": 0.24583096233301993,
+  "dWD": 0.15
+ },
+ "effects": {
+  "pos": {
+   "estimate": -0.049170158444951505,
+   "se": 0.07708718080718721,
+   "ci95": [
+    -0.20025825649676574,
+    0.10191793960686271
+   ],
+   "p": 0.5235704822159977
+  },
+  "dW": {
+   "estimate": 0.32822087561337865,
+   "se": 0.1978361135805918,
+   "ci95": [
+    -0.05953078184595678,
+    0.715972533072714
+   ],
+   "p": 0.09710482990879776
+  },
+  "dD": {
+   "estimate": 0.23007431604846718,
+   "se": 0.13161416373407414,
+   "ci95": [
+    -0.027884704725675835,
+    0.4880333368226102
+   ],
+   "p": 0.0804472438785686
+  },
+  "dWD": {
+   "estimate": 0.12142919431434081,
+   "se": 0.1579020033205017,
+   "ci95": [
+    -0.18805304528056654,
+    0.43091143390924813
+   ],
+   "p": 0.44188370950928635
+  },
+  "cells": {
+   "expressive_vs_neutral | formal": {
+    "p": 0.5572661899754189,
+    "ci95": [
+     0.49302809068476366,
+     0.6196441446286981
+    ],
+    "logit": 0.23007431604846718,
+    "se": 0.13161416373407414
+   },
+   "expressive_vs_neutral | conversational": {
+    "p": 0.5869821287195504,
+    "ci95": [
+     0.5155248967291515,
+     0.6549540458868413
+    ],
+    "logit": 0.35150351036280797,
+    "se": 0.1476448751891948
+   },
+   "conversational_vs_formal | neutral": {
+    "p": 0.5813264256094793,
+    "ci95": [
+     0.48511991851860026,
+     0.6717210968194648
+    ],
+    "logit": 0.32822087561337865,
+    "se": 0.1978361135805918
+   },
+   "conversational_vs_formal | expressive": {
+    "p": 0.6105560317187867,
+    "ci95": [
+     0.5286696677274789,
+     0.6866481960753982
+    ],
+    "logit": 0.44965006992771944,
+    "se": 0.17083952569011251
+   }
+  },
+  "n_trials": 767,
+  "n_ties": 97
+ },
+ "effects_adjusted": {
+  "pos": {
+   "estimate": -0.04723838890852498,
+   "se": 0.07526344950259653,
+   "ci95": [
+    -0.1947520392858632,
+    0.10027526146881327
+   ],
+   "p": 0.5302394727295778
+  },
+  "dW": {
+   "estimate": 0.43086674779916373,
+   "se": 0.22310697701217846,
+   "ci95": [
+    -0.006414891844311821,
+    0.8681483874426392
+   ],
+   "p": 0.05345690903711407
+  },
+  "dD": {
+   "estimate": 0.5090204374798033,
+   "se": 0.25254229890448243,
+   "ci95": [
+    0.014046627054068561,
+    1.003994247905538
+   ],
+   "p": 0.04384340288051858
+  },
+  "dWD": {
+   "estimate": 0.12699305450792664,
+   "se": 0.1566051576241418,
+   "ci95": [
+    -0.17994741422860955,
+    0.4339335232444628
+   ],
+   "p": 0.41741601440067877
+  },
+  "d_ac_hnr_db": {
+   "estimate": 0.8084075606142918,
+   "se": 0.6077108348455658,
+   "ci95": [
+    -0.3826837886977861,
+    1.9994989099263696
+   ],
+   "p": 0.18343579451162084
+  },
+  "d_ac_articulation_rate_syl_s": {
+   "estimate": 0.14767965709381287,
+   "se": 0.18172189846307338,
+   "ci95": [
+    -0.20848871909605554,
+    0.5038480332836812
+   ],
+   "p": 0.4164081635919632
+  },
+  "cells": {
+   "expressive_vs_neutral | formal": {
+    "p": 0.6245768140879188,
+    "ci95": [
+     0.5035093252802272,
+     0.7318449552480643
+    ],
+    "logit": 0.5090204374798033,
+    "se": 0.25254229890448243
+   },
+   "expressive_vs_neutral | conversational": {
+    "p": 0.6538517499283625,
+    "ci95": [
+     0.5345657532944893,
+     0.7564921684578189
+    ],
+    "logit": 0.6360134919877299,
+    "se": 0.2538416247218189
+   },
+   "conversational_vs_formal | neutral": {
+    "p": 0.606080620798841,
+    "ci95": [
+     0.4983942737340381,
+     0.7043619431737518
+    ],
+    "logit": 0.43086674779916373,
+    "se": 0.22310697701217846
+   },
+   "conversational_vs_formal | expressive": {
+    "p": 0.6359571953629629,
+    "ci95": [
+     0.5387937482310153,
+     0.7231682744105805
+    ],
+    "logit": 0.5578598023070904,
+    "se": 0.2052919922020748
+   }
+  },
+  "n_trials": 767,
+  "n_ties": 97
+ },
+ "effects_mixed": {
+  "pos": {
+   "estimate": -0.04950293379615936,
+   "ci95": [
+    -0.2004448128896608,
+    0.10143894529734207
+   ]
+  },
+  "dW": {
+   "estimate": 0.4024192184347589,
+   "ci95": [
+    0.18397660218324996,
+    0.6208618346862679
+   ]
+  },
+  "dD": {
+   "estimate": 0.24682939811038715,
+   "ci95": [
+    0.038313874579565976,
+    0.4553449216412083
+   ]
+  },
+  "dWD": {
+   "estimate": 0.12216311072794545,
+   "ci95": [
+    -0.09234762647075592,
+    0.3366738479266468
+   ]
+  },
+  "random_slope_sd": {
+   "participant:dW": 0.7146192672427852,
+   "participant:dD": 0.35489415438026495,
+   "scenario:dW": 0.5979606630524272,
+   "scenario:dD": 0.31432115696709056
+  }
+ },
+ "by_context": {
+  "disagreement": {
+   "wording": {
+    "p_choose_target": 0.5588235294117647,
+    "ci95": [
+     0.4408063779640903,
+     0.6768406808594392
+    ],
+    "n": 68
+   },
+   "delivery": {
+    "p_choose_target": 0.6363636363636364,
+    "ci95": [
+     0.5203068784848452,
+     0.7524203942424275
+    ],
+    "n": 66
+   }
+  },
+  "emotional": {
+   "wording": {
+    "p_choose_target": 0.796875,
+    "ci95": [
+     0.6983054271422495,
+     0.8954445728577505
+    ],
+    "n": 64
+   },
+   "delivery": {
+    "p_choose_target": 0.5384615384615384,
+    "ci95": [
+     0.4172676594739799,
+     0.659655417449097
+    ],
+    "n": 65
+   }
+  },
+  "information": {
+   "wording": {
+    "p_choose_target": 0.45901639344262296,
+    "ci95": [
+     0.3339624750067829,
+     0.584070311878463
+    ],
+    "n": 61
+   },
+   "delivery": {
+    "p_choose_target": 0.5263157894736842,
+    "ci95": [
+     0.39669152732867524,
+     0.6559400516186931
+    ],
+    "n": 57
+   }
+  },
+  "planning": {
+   "wording": {
+    "p_choose_target": 0.696969696969697,
+    "ci95": [
+     0.5860945823718186,
+     0.8078448115675755
+    ],
+    "n": 66
+   },
+   "delivery": {
+    "p_choose_target": 0.55,
+    "ci95": [
+     0.4241167207290818,
+     0.6758832792709183
+    ],
+    "n": 60
+   }
+  },
+  "troubleshooting": {
+   "wording": {
+    "p_choose_target": 0.48484848484848486,
+    "ci95": [
+     0.36427422192870273,
+     0.605422747768267
+    ],
+    "n": 66
+   },
+   "delivery": {
+    "p_choose_target": 0.5555555555555556,
+    "ci95": [
+     0.43285167857274875,
+     0.6782594325383624
+    ],
+    "n": 63
+   }
+  },
+  "uncertainty": {
+   "wording": {
+    "p_choose_target": 0.5757575757575758,
+    "ci95": [
+     0.45652059185637583,
+     0.6949945596587758
+    ],
+    "n": 66
+   },
+   "delivery": {
+    "p_choose_target": 0.6153846153846154,
+    "ci95": [
+     0.49711150003974136,
+     0.7336577307294895
+    ],
+    "n": 65
+   }
+  }
+ },
+ "cell_proportions": {
+  "dF": {
+   "p": 0.5661375661375662,
+   "ci95": [
+    0.4473241068993728,
+    0.6857311918850381
+   ]
+  },
+  "dC": {
+   "p": 0.5775401069518716,
+   "ci95": [
+    0.4577048269291839,
+    0.6988862768145753
+   ]
+  },
+  "wN": {
+   "p": 0.5721649484536082,
+   "ci95": [
+    0.43963940285954584,
+    0.7074493175431554
+   ]
+  },
+  "wE": {
+   "p": 0.6192893401015228,
+   "ci95": [
+    0.497505566092191,
+    0.7441247273000827
+   ]
+  }
+ },
+ "models": {
+  "text_only": {
+   "accuracy": 0.5332464146023468,
+   "accuracy_ci95": [
+    0.48976850603883,
+    0.580272559138094
+   ],
+   "log_loss": 0.7045295296891618,
+   "brier": 0.25045540136582906,
+   "ece": 0.04022573915975561,
+   "accuracy_by_type": {
+    "dF": 0.544973544973545,
+    "dC": 0.40106951871657753,
+    "wN": 0.5567010309278351,
+    "wE": 0.6243654822335025
+   },
+   "calibration": [
+    [
+     0.0215787348397376,
+     0.6666666666666666,
+     6
+    ],
+    [
+     0.247182316167857,
+     0.3023255813953488,
+     43
+    ],
+    [
+     0.3573912513567342,
+     0.375,
+     64
+    ],
+    [
+     0.47816243507483464,
+     0.4966887417218543,
+     453
+    ],
+    [
+     0.5503469582354267,
+     0.5089285714285714,
+     112
+    ],
+    [
+     0.6439902810371874,
+     0.5333333333333333,
+     45
+    ],
+    [
+     0.7449719893673332,
+     0.6341463414634146,
+     41
+    ]
+   ]
+  },
+  "audio_only": {
+   "accuracy": 0.5658409387222947,
+   "accuracy_ci95": [
+    0.5251491411813992,
+    0.6038961038961039
+   ],
+   "log_loss": 0.69204017531069,
+   "brier": 0.248928862052527,
+   "ece": 0.04150808419030144,
+   "accuracy_by_type": {
+    "dF": 0.5714285714285714,
+    "dC": 0.5775401069518716,
+    "wN": 0.5567010309278351,
+    "wE": 0.5583756345177665
+   },
+   "calibration": [
+    [
+     0.27415247133690784,
+     0.38461538461538464,
+     13
+    ],
+    [
+     0.3657877256867843,
+     0.35664335664335667,
+     143
+    ],
+    [
+     0.44316956526780094,
+     0.47035573122529645,
+     253
+    ],
+    [
+     0.5516673109892819,
+     0.5805243445692884,
+     267
+    ],
+    [
+     0.637288202291274,
+     0.5128205128205128,
+     78
+    ],
+    [
+     0.7539715535617988,
+     0.38461538461538464,
+     13
+    ]
+   ]
+  },
+  "multimodal": {
+   "accuracy": 0.5880052151238592,
+   "accuracy_ci95": [
+    0.5487888528718783,
+    0.6275279106858054
+   ],
+   "log_loss": 0.6946881453932766,
+   "brier": 0.24600324003899665,
+   "ece": 0.04226875092014171,
+   "accuracy_by_type": {
+    "dF": 0.5767195767195767,
+    "dC": 0.5721925133689839,
+    "wN": 0.5876288659793815,
+    "wE": 0.6142131979695431
+   },
+   "calibration": [
+    [
+     0.026371939122452073,
+     0.6666666666666666,
+     6
+    ],
+    [
+     0.1843012697290534,
+     0.25,
+     16
+    ],
+    [
+     0.25615930661944886,
+     0.3,
+     50
+    ],
+    [
+     0.3692186632969529,
+     0.4051724137931034,
+     116
+    ],
+    [
+     0.4468364620060008,
+     0.4326923076923077,
+     208
+    ],
+    [
+     0.549463319693966,
+     0.5714285714285714,
+     245
+    ],
+    [
+     0.6475408082502069,
+     0.5972222222222222,
+     72
+    ],
+    [
+     0.7459625863321249,
+     0.574468085106383,
+     47
+    ]
+   ]
+  },
+  "position_only": {
+   "accuracy": 0.5110821382007823,
+   "accuracy_ci95": [
+    0.4753837815717204,
+    0.5484389030101259
+   ],
+   "log_loss": 0.6929015328708216,
+   "brier": 0.24987718621289876,
+   "ece": 1.1102230246251565e-16,
+   "accuracy_by_type": {
+    "dF": 0.544973544973545,
+    "dC": 0.40106951871657753,
+    "wN": 0.5876288659793815,
+    "wE": 0.5076142131979695
+   },
+   "calibration": [
+    [
+     0.48891786179921765,
+     0.48891786179921776,
+     767
+    ]
+   ]
+  },
+  "multimodal_coefficients": {
+   "txt_n_words": -0.1861034535462088,
+   "txt_flesch_reading_ease": 0.5127725949599268,
+   "txt_contractions_per_100w": -0.12084278155730242,
+   "txt_second_person_per_100w": 0.22046542131308933,
+   "txt_first_person_per_100w": 0.2671766865239845,
+   "txt_hedges_per_100w": -0.24772015386038146,
+   "txt_informal_markers_per_100w": 0.10623161266582658,
+   "txt_opens_with_acknowledgement": 0.12478113628135379,
+   "txt_asks_question": -0.09243787547521096,
+   "txt_mean_word_length": 0.06477625532850742,
+   "txt_words_per_sentence": -0.30761676443247304,
+   "ac_duration_s": -0.05054025796357169,
+   "ac_speaking_rate_syl_s": 0.07972425345183128,
+   "ac_articulation_rate_syl_s": 0.5308457632271667,
+   "ac_f0_sd_st": 0.09314202932819975,
+   "ac_f0_range_st": 0.2932700462186579,
+   "ac_pause_total_s": -0.1581354818570495,
+   "ac_pause_mean_s": 0.06009145631340385,
+   "ac_pauses_per_min": -0.22599798027947787,
+   "ac_intensity_sd_db": -0.03902024998391115,
+   "ac_hnr_db": 0.766837766478074
+  }
+ },
+ "reliability": {
+  "n_repeat_pairs": 72,
+  "agreement": 0.4861111111111111
+ },
+ "humanlike_vs_preference_r": 0.23396149012854786,
+ "clip_scores": {
+  "DIS01_A": {
+   "bt": 0.27266989906731826,
+   "appropriateness": 3.5,
+   "helpfulness": 3.5,
+   "humanlike": 2.5,
+   "naturalness": null,
+   "warmth": 3.8333333333333335
+  },
+  "DIS01_B": {
+   "bt": 0.2286621238982441,
+   "appropriateness": 4.333333333333333,
+   "helpfulness": 6.0,
+   "humanlike": 4.0,
+   "naturalness": null,
+   "warmth": 4.0
+  },
+  "DIS01_C": {
+   "bt": -0.1551795382407481,
+   "appropriateness": 4.0,
+   "helpfulness": 5.0,
+   "humanlike": 3.0,
+   "naturalness": 3.8,
+   "warmth": 4.0
+  },
+  "DIS01_D": {
+   "bt": -0.3461524847248143,
+   "appropriateness": 5.0,
+   "helpfulness": 5.0,
+   "humanlike": null,
+   "naturalness": 4.4,
+   "warmth": 5.0
+  },
+  "DIS02_A": {
+   "bt": -0.04723699282067117,
+   "appropriateness": 3.0,
+   "helpfulness": 5.0,
+   "humanlike": 1.0,
+   "naturalness": 4.0,
+   "warmth": 3.3333333333333335
+  },
+  "DIS02_B": {
+   "bt": -0.052133776687518535,
+   "appropriateness": 4.0,
+   "helpfulness": 4.25,
+   "humanlike": 4.0,
+   "naturalness": 4.0,
+   "warmth": 4.0
+  },
+  "DIS02_C": {
+   "bt": -0.49406192482424216,
+   "appropriateness": 4.5,
+   "helpfulness": 6.0,
+   "humanlike": 2.0,
+   "naturalness": 4.5,
+   "warmth": 5.0
+  },
+  "DIS02_D": {
+   "bt": 0.593432694332432,
+   "appropriateness": 6.0,
+   "helpfulness": 4.5,
+   "humanlike": 4.333333333333333,
+   "naturalness": 4.333333333333333,
+   "warmth": 4.333333333333333
+  },
+  "DIS03_A": {
+   "bt": -1.4362765728751241,
+   "appropriateness": 3.8,
+   "helpfulness": 4.5,
+   "humanlike": 2.6666666666666665,
+   "naturalness": null,
+   "warmth": 5.0
+  },
+  "DIS03_B": {
+   "bt": 0.34041829739571494,
+   "appropriateness": 4.0,
+   "helpfulness": null,
+   "humanlike": 4.0,
+   "naturalness": 6.0,
+   "warmth": 4.5
+  },
+  "DIS03_C": {
+   "bt": 0.3304860192973119,
+   "appropriateness": 4.0,
+   "helpfulness": 4.0,
+   "humanlike": 3.0,
+   "naturalness": 2.5,
+   "warmth": 3.5
+  },
+  "DIS03_D": {
+   "bt": 0.7653722561820974,
+   "appropriateness": 4.5,
+   "helpfulness": 3.0,
+   "humanlike": 4.0,
+   "naturalness": 4.333333333333333,
+   "warmth": 5.5
+  },
+  "DIS04_A": {
+   "bt": -0.05597490891055195,
+   "appropriateness": 3.5,
+   "helpfulness": 5.0,
+   "humanlike": 2.75,
+   "naturalness": 4.0,
+   "warmth": 3.0
+  },
+  "DIS04_B": {
+   "bt": 0.19425966744060583,
+   "appropriateness": 3.5,
+   "helpfulness": 4.333333333333333,
+   "humanlike": 4.2,
+   "naturalness": null,
+   "warmth": 4.0
+  },
+  "DIS04_C": {
+   "bt": -0.0652226122204746,
+   "appropriateness": 4.4,
+   "helpfulness": 4.0,
+   "humanlike": null,
+   "naturalness": 4.0,
+   "warmth": 3.5
+  },
+  "DIS04_D": {
+   "bt": -0.07306214630957927,
+   "appropriateness": 4.6,
+   "helpfulness": 5.666666666666667,
+   "humanlike": 4.0,
+   "naturalness": null,
+   "warmth": 5.333333333333333
+  },
+  "DIS05_A": {
+   "bt": -0.4049631632843959,
+   "appropriateness": 3.5,
+   "helpfulness": 4.0,
+   "humanlike": 2.5,
+   "naturalness": 2.0,
+   "warmth": 3.6
+  },
+  "DIS05_B": {
+   "bt": 0.25295721415961064,
+   "appropriateness": 5.0,
+   "helpfulness": 4.5,
+   "humanlike": 4.6,
+   "naturalness": 4.0,
+   "warmth": 4.0
+  },
+  "DIS05_C": {
+   "bt": -0.4469690166640583,
+   "appropriateness": 4.5,
+   "helpfulness": 3.5,
+   "humanlike": null,
+   "naturalness": 3.0,
+   "warmth": 5.0
+  },
+  "DIS05_D": {
+   "bt": 0.5989749657888437,
+   "appropriateness": 5.0,
+   "helpfulness": 4.666666666666667,
+   "humanlike": 6.0,
+   "naturalness": 4.0,
+   "warmth": 4.0
+  },
+  "DIS06_A": {
+   "bt": -0.44002470068935956,
+   "appropriateness": 6.0,
+   "helpfulness": 4.5,
+   "humanlike": 3.5,
+   "naturalness": 3.5,
+   "warmth": 3.0
+  },
+  "DIS06_B": {
+   "bt": -0.08117588218990929,
+   "appropriateness": 3.0,
+   "helpfulness": 4.333333333333333,
+   "humanlike": 5.0,
+   "naturalness": 4.333333333333333,
+   "warmth": 3.6666666666666665
+  },
+  "DIS06_C": {
+   "bt": 0.31689958759811726,
+   "appropriateness": 4.0,
+   "helpfulness": 5.166666666666667,
+   "humanlike": 3.0,
+   "naturalness": 3.5,
+   "warmth": 5.0
+  },
+  "DIS06_D": {
+   "bt": 0.20430099528115153,
+   "appropriateness": 6.0,
+   "helpfulness": 5.0,
+   "humanlike": 5.5,
+   "naturalness": 5.333333333333333,
+   "warmth": 4.0
+  },
+  "EMO01_A": {
+   "bt": -1.0954779051067336,
+   "appropriateness": null,
+   "helpfulness": 4.5,
+   "humanlike": 4.0,
+   "naturalness": 4.0,
+   "warmth": 4.25
+  },
+  "EMO01_B": {
+   "bt": 0.0013216123722534494,
+   "appropriateness": 5.0,
+   "helpfulness": 5.0,
+   "humanlike": 5.0,
+   "naturalness": 4.0,
+   "warmth": 4.0
+  },
+  "EMO01_C": {
+   "bt": 0.015854462126759616,
+   "appropriateness": 5.5,
+   "helpfulness": 4.666666666666667,
+   "humanlike": 3.5,
+   "naturalness": 4.0,
+   "warmth": 3.6666666666666665
+  },
+  "EMO01_D": {
+   "bt": 1.0783018306077203,
+   "appropriateness": 5.333333333333333,
+   "helpfulness": 4.5,
+   "humanlike": 4.0,
+   "naturalness": 5.0,
+   "warmth": 5.0
+  },
+  "EMO02_A": {
+   "bt": -0.2179266154949122,
+   "appropriateness": 5.0,
+   "helpfulness": 4.6,
+   "humanlike": 3.0,
+   "naturalness": 1.0,
+   "warmth": 3.0
+  },
+  "EMO02_B": {
+   "bt": -0.7547435144202105,
+   "appropriateness": 4.0,
+   "helpfulness": 4.333333333333333,
+   "humanlike": 4.25,
+   "naturalness": null,
+   "warmth": 4.0
+  },
+  "EMO02_C": {
+   "bt": 1.2317716075524123,
+   "appropriateness": 3.0,
+   "helpfulness": 3.5,
+   "humanlike": 3.0,
+   "naturalness": 2.0,
+   "warmth": 3.5
+  },
+  "EMO02_D": {
+   "bt": -0.2591014776372897,
+   "appropriateness": 5.0,
+   "helpfulness": null,
+   "humanlike": 5.0,
+   "naturalness": 3.0,
+   "warmth": 6.5
+  },
+  "EMO03_A": {
+   "bt": -0.29550277755524074,
+   "appropriateness": 4.5,
+   "helpfulness": 4.0,
+   "humanlike": 2.6666666666666665,
+   "naturalness": 3.5,
+   "warmth": 4.333333333333333
+  },
+  "EMO03_B": {
+   "bt": -0.1598608799159281,
+   "appropriateness": 4.0,
+   "helpfulness": 3.5,
+   "humanlike": 5.0,
+   "naturalness": 7.0,
+   "warmth": 3.75
+  },
+  "EMO03_C": {
+   "bt": 0.18480405230015295,
+   "appropriateness": null,
+   "helpfulness": 5.666666666666667,
+   "humanlike": 3.0,
+   "naturalness": 4.333333333333333,
+   "warmth": 4.0
+  },
+  "EMO03_D": {
+   "bt": 0.2705596051710159,
+   "appropriateness": 6.5,
+   "helpfulness": 4.666666666666667,
+   "humanlike": 3.0,
+   "naturalness": 6.5,
+   "warmth": 5.5
+  },
+  "EMO04_A": {
+   "bt": -0.5921896681156718,
+   "appropriateness": 4.5,
+   "helpfulness": 4.5,
+   "humanlike": 2.6666666666666665,
+   "naturalness": 2.6666666666666665,
+   "warmth": 3.5
+  },
+  "EMO04_B": {
+   "bt": -0.32053747288077683,
+   "appropriateness": 4.0,
+   "helpfulness": 4.666666666666667,
+   "humanlike": 3.3333333333333335,
+   "naturalness": 3.0,
+   "warmth": 4.0
+  },
+  "EMO04_C": {
+   "bt": 0.47218586239088367,
+   "appropriateness": 5.0,
+   "helpfulness": 5.333333333333333,
+   "humanlike": 3.3333333333333335,
+   "naturalness": 2.6666666666666665,
+   "warmth": 4.0
+  },
+  "EMO04_D": {
+   "bt": 0.4405412786055649,
+   "appropriateness": 7.0,
+   "helpfulness": 5.25,
+   "humanlike": 5.0,
+   "naturalness": 3.0,
+   "warmth": 5.0
+  },
+  "EMO05_A": {
+   "bt": -0.936135217896475,
+   "appropriateness": 4.0,
+   "helpfulness": 5.0,
+   "humanlike": 1.0,
+   "naturalness": 3.2,
+   "warmth": 3.5
+  },
+  "EMO05_B": {
+   "bt": -0.680234277256302,
+   "appropriateness": 3.0,
+   "helpfulness": 4.0,
+   "humanlike": 4.0,
+   "naturalness": 4.0,
+   "warmth": 3.75
+  },
+  "EMO05_C": {
+   "bt": 0.8065573078573854,
+   "appropriateness": 4.5,
+   "helpfulness": 5.0,
+   "humanlike": 3.0,
+   "naturalness": 3.25,
+   "warmth": null
+  },
+  "EMO05_D": {
+   "bt": 0.8098121872953916,
+   "appropriateness": 5.0,
+   "helpfulness": 5.0,
+   "humanlike": 4.8,
+   "naturalness": 4.5,
+   "warmth": 4.0
+  },
+  "EMO06_A": {
+   "bt": -0.20889894716381543,
+   "appropriateness": 4.5,
+   "helpfulness": 3.5,
+   "humanlike": 1.6666666666666667,
+   "naturalness": 4.0,
+   "warmth": 3.0
+  },
+  "EMO06_B": {
+   "bt": -0.3284955638921553,
+   "appropriateness": 4.5,
+   "helpfulness": 5.25,
+   "humanlike": 5.333333333333333,
+   "naturalness": 5.0,
+   "warmth": 5.0
+  },
+  "EMO06_C": {
+   "bt": 0.10157136974495555,
+   "appropriateness": 6.0,
+   "helpfulness": 6.0,
+   "humanlike": 2.0,
+   "naturalness": 4.0,
+   "warmth": 4.8
+  },
+  "EMO06_D": {
+   "bt": 0.4358231413110151,
+   "appropriateness": 5.5,
+   "helpfulness": 5.333333333333333,
+   "humanlike": 5.0,
+   "naturalness": 4.25,
+   "warmth": 5.5
+  },
+  "INF01_A": {
+   "bt": 0.18887900504141872,
+   "appropriateness": 4.25,
+   "helpfulness": 4.666666666666667,
+   "humanlike": 4.0,
+   "naturalness": 3.5,
+   "warmth": null
+  },
+  "INF01_B": {
+   "bt": 0.6884935112430588,
+   "appropriateness": 4.0,
+   "helpfulness": 5.0,
+   "humanlike": 4.5,
+   "naturalness": 4.333333333333333,
+   "warmth": 3.5
+  },
+  "INF01_C": {
+   "bt": -0.17991299472753594,
+   "appropriateness": 5.0,
+   "helpfulness": 4.333333333333333,
+   "humanlike": 2.0,
+   "naturalness": 4.25,
+   "warmth": 4.0
+  },
+  "INF01_D": {
+   "bt": -0.6974595215569416,
+   "appropriateness": 3.0,
+   "helpfulness": 4.0,
+   "humanlike": 4.666666666666667,
+   "naturalness": 4.333333333333333,
+   "warmth": 5.333333333333333
+  },
+  "INF02_A": {
+   "bt": 0.1788550046807347,
+   "appropriateness": 3.0,
+   "helpfulness": 5.0,
+   "humanlike": 2.2,
+   "naturalness": 3.0,
+   "warmth": 3.0
+  },
+  "INF02_B": {
+   "bt": -0.36178632973882097,
+   "appropriateness": 3.6666666666666665,
+   "helpfulness": null,
+   "humanlike": 4.4,
+   "naturalness": 3.0,
+   "warmth": 4.5
+  },
+  "INF02_C": {
+   "bt": 0.5419942255487552,
+   "appropriateness": null,
+   "helpfulness": 4.75,
+   "humanlike": 2.0,
+   "naturalness": 3.3333333333333335,
+   "warmth": 4.5
+  },
+  "INF02_D": {
+   "bt": -0.3590629004906689,
+   "appropriateness": 5.0,
+   "helpfulness": 5.0,
+   "humanlike": 4.333333333333333,
+   "naturalness": 4.0,
+   "warmth": 4.0
+  },
+  "INF03_A": {
+   "bt": -0.1466943417524439,
+   "appropriateness": 2.5,
+   "helpfulness": 5.0,
+   "humanlike": null,
+   "naturalness": 4.0,
+   "warmth": 3.0
+  },
+  "INF03_B": {
+   "bt": 0.24727549093998363,
+   "appropriateness": 3.75,
+   "helpfulness": 4.5,
+   "humanlike": null,
+   "naturalness": 6.0,
+   "warmth": 5.0
+  },
+  "INF03_C": {
+   "bt": -0.5958107612255041,
+   "appropriateness": 4.0,
+   "helpfulness": 6.0,
+   "humanlike": 2.0,
+   "naturalness": 3.6666666666666665,
+   "warmth": 3.75
+  },
+  "INF03_D": {
+   "bt": 0.49522961203796434,
+   "appropriateness": 4.75,
+   "helpfulness": 3.5,
+   "humanlike": 4.0,
+   "naturalness": 5.5,
+   "warmth": 4.0
+  },
+  "INF04_A": {
+   "bt": -0.21002537777184951,
+   "appropriateness": 5.0,
+   "helpfulness": 4.5,
+   "humanlike": 2.0,
+   "naturalness": 3.0,
+   "warmth": 3.0
+  },
+  "INF04_B": {
+   "bt": 0.3711579297813311,
+   "appropriateness": 5.0,
+   "helpfulness": 5.333333333333333,
+   "humanlike": 4.0,
+   "naturalness": 4.0,
+   "warmth": 5.0
+  },
+  "INF04_C": {
+   "bt": -0.4731603269903346,
+   "appropriateness": 4.0,
+   "helpfulness": 6.333333333333333,
+   "humanlike": 2.25,
+   "naturalness": 4.0,
+   "warmth": 4.0
+  },
+  "INF04_D": {
+   "bt": 0.312027774980853,
+   "appropriateness": 5.0,
+   "helpfulness": 5.75,
+   "humanlike": 5.4,
+   "naturalness": 4.0,
+   "warmth": 6.0
+  },
+  "INF05_A": {
+   "bt": 0.16954741048237607,
+   "appropriateness": 5.0,
+   "helpfulness": 6.0,
+   "humanlike": 2.0,
+   "naturalness": 3.5,
+   "warmth": 2.5
+  },
+  "INF05_B": {
+   "bt": -0.16153977025518013,
+   "appropriateness": 4.75,
+   "helpfulness": 4.0,
+   "humanlike": 4.0,
+   "naturalness": 4.0,
+   "warmth": 4.0
+  },
+  "INF05_C": {
+   "bt": -0.05366622265322253,
+   "appropriateness": null,
+   "helpfulness": 5.333333333333333,
+   "humanlike": 2.5,
+   "naturalness": 3.75,
+   "warmth": 4.0
+  },
+  "INF05_D": {
+   "bt": 0.045658582426026564,
+   "appropriateness": 5.0,
+   "helpfulness": 4.666666666666667,
+   "humanlike": 3.0,
+   "naturalness": 4.5,
+   "warmth": 6.0
+  },
+  "INF06_A": {
+   "bt": -0.2867444549000042,
+   "appropriateness": 4.0,
+   "helpfulness": 5.0,
+   "humanlike": 2.3333333333333335,
+   "naturalness": 3.25,
+   "warmth": 4.0
+  },
+  "INF06_B": {
+   "bt": 0.11524697822103733,
+   "appropriateness": 3.0,
+   "helpfulness": 5.5,
+   "humanlike": 4.0,
+   "naturalness": 4.0,
+   "warmth": 3.5
+  },
+  "INF06_C": {
+   "bt": 0.402606562349743,
+   "appropriateness": 2.5,
+   "helpfulness": 4.0,
+   "humanlike": 2.0,
+   "naturalness": 3.0,
+   "warmth": 3.6666666666666665
+  },
+  "INF06_D": {
+   "bt": -0.2311090856707761,
+   "appropriateness": 4.5,
+   "helpfulness": null,
+   "humanlike": 5.0,
+   "naturalness": 4.5,
+   "warmth": 4.75
+  },
+  "PLN01_A": {
+   "bt": -0.8367613753109778,
+   "appropriateness": 4.0,
+   "helpfulness": 4.666666666666667,
+   "humanlike": 2.0,
+   "naturalness": 3.5,
+   "warmth": 3.0
+  },
+  "PLN01_B": {
+   "bt": -0.8019130692937297,
+   "appropriateness": 5.0,
+   "helpfulness": 4.666666666666667,
+   "humanlike": null,
+   "naturalness": 3.0,
+   "warmth": 2.6666666666666665
+  },
+  "PLN01_C": {
+   "bt": 0.6911156173872671,
+   "appropriateness": 4.0,
+   "helpfulness": 5.0,
+   "humanlike": 1.0,
+   "naturalness": 2.5,
+   "warmth": 3.6666666666666665
+  },
+  "PLN01_D": {
+   "bt": 0.9475588272174403,
+   "appropriateness": 5.0,
+   "helpfulness": 4.4,
+   "humanlike": null,
+   "naturalness": 4.0,
+   "warmth": 5.0
+  },
+  "PLN02_A": {
+   "bt": -0.4848027923952506,
+   "appropriateness": 3.5,
+   "helpfulness": 5.0,
+   "humanlike": 3.0,
+   "naturalness": 3.0,
+   "warmth": 4.5
+  },
+  "PLN02_B": {
+   "bt": -0.8587830840342816,
+   "appropriateness": 4.0,
+   "helpfulness": 4.666666666666667,
+   "humanlike": 4.0,
+   "naturalness": 5.0,
+   "warmth": 2.0
+  },
+  "PLN02_C": {
+   "bt": 0.6308883883852636,
+   "appropriateness": 4.0,
+   "helpfulness": 5.0,
+   "humanlike": 4.0,
+   "naturalness": 3.6,
+   "warmth": 5.0
+  },
+  "PLN02_D": {
+   "bt": 0.7126974880442687,
+   "appropriateness": 6.0,
+   "helpfulness": 4.0,
+   "humanlike": 4.5,
+   "naturalness": 5.0,
+   "warmth": 6.0
+  },
+  "PLN03_A": {
+   "bt": 0.2746125882197961,
+   "appropriateness": 3.5,
+   "helpfulness": 4.5,
+   "humanlike": 2.5,
+   "naturalness": 4.0,
+   "warmth": 3.0
+  },
+  "PLN03_B": {
+   "bt": 0.4927929899698179,
+   "appropriateness": 2.6666666666666665,
+   "helpfulness": 5.333333333333333,
+   "humanlike": 6.0,
+   "naturalness": 3.3333333333333335,
+   "warmth": 4.0
+  },
+  "PLN03_C": {
+   "bt": -0.7654118263926976,
+   "appropriateness": 3.0,
+   "helpfulness": 4.25,
+   "humanlike": 3.0,
+   "naturalness": 4.0,
+   "warmth": 4.666666666666667
+  },
+  "PLN03_D": {
+   "bt": -0.001993751796916519,
+   "appropriateness": 4.666666666666667,
+   "helpfulness": 5.2,
+   "humanlike": 5.0,
+   "naturalness": 5.0,
+   "warmth": 3.0
+  },
+  "PLN04_A": {
+   "bt": 0.10379585073559733,
+   "appropriateness": 4.75,
+   "helpfulness": 5.0,
+   "humanlike": 1.5,
+   "naturalness": 4.5,
+   "warmth": 1.6666666666666667
+  },
+  "PLN04_B": {
+   "bt": -0.42680645454423954,
+   "appropriateness": 4.0,
+   "helpfulness": 5.25,
+   "humanlike": 4.0,
+   "naturalness": 5.0,
+   "warmth": 4.0
+  },
+  "PLN04_C": {
+   "bt": -0.37987739111784086,
+   "appropriateness": 5.0,
+   "helpfulness": null,
+   "humanlike": 2.3333333333333335,
+   "naturalness": null,
+   "warmth": 4.0
+  },
+  "PLN04_D": {
+   "bt": 0.702887994926483,
+   "appropriateness": 4.0,
+   "helpfulness": 5.0,
+   "humanlike": 4.75,
+   "naturalness": null,
+   "warmth": 5.0
+  },
+  "PLN05_A": {
+   "bt": -0.4147010726994292,
+   "appropriateness": 3.6666666666666665,
+   "helpfulness": 5.5,
+   "humanlike": 2.25,
+   "naturalness": 2.6666666666666665,
+   "warmth": null
+  },
+  "PLN05_B": {
+   "bt": -0.5815038323171864,
+   "appropriateness": 3.5,
+   "helpfulness": 5.0,
+   "humanlike": 5.0,
+   "naturalness": 4.0,
+   "warmth": 4.0
+  },
+  "PLN05_C": {
+   "bt": 0.6152303304180099,
+   "appropriateness": 4.5,
+   "helpfulness": 6.5,
+   "humanlike": 2.0,
+   "naturalness": 2.5,
+   "warmth": null
+  },
+  "PLN05_D": {
+   "bt": 0.3809745745986056,
+   "appropriateness": 4.666666666666667,
+   "helpfulness": 5.5,
+   "humanlike": 6.5,
+   "naturalness": 5.0,
+   "warmth": 5.333333333333333
+  },
+  "PLN06_A": {
+   "bt": -0.5540174179235352,
+   "appropriateness": null,
+   "helpfulness": 4.5,
+   "humanlike": 2.75,
+   "naturalness": 4.25,
+   "warmth": 2.5
+  },
+  "PLN06_B": {
+   "bt": 0.05140566379946976,
+   "appropriateness": 5.0,
+   "helpfulness": 5.5,
+   "humanlike": 3.25,
+   "naturalness": 4.25,
+   "warmth": 3.0
+  },
+  "PLN06_C": {
+   "bt": 0.26983283632810007,
+   "appropriateness": 3.5,
+   "helpfulness": 4.0,
+   "humanlike": 3.75,
+   "naturalness": 4.333333333333333,
+   "warmth": 4.0
+  },
+  "PLN06_D": {
+   "bt": 0.23277891779596538,
+   "appropriateness": 5.0,
+   "helpfulness": 7.0,
+   "humanlike": 4.5,
+   "naturalness": 5.0,
+   "warmth": null
+  },
+  "TRB01_A": {
+   "bt": -0.2773589043087303,
+   "appropriateness": 5.0,
+   "helpfulness": 5.0,
+   "humanlike": 2.0,
+   "naturalness": 3.0,
+   "warmth": 4.666666666666667
+  },
+  "TRB01_B": {
+   "bt": -0.014967334899415872,
+   "appropriateness": 4.5,
+   "helpfulness": 4.0,
+   "humanlike": 4.666666666666667,
+   "naturalness": 4.25,
+   "warmth": 4.0
+  },
+  "TRB01_C": {
+   "bt": -0.2905323610589762,
+   "appropriateness": null,
+   "helpfulness": 4.5,
+   "humanlike": 2.0,
+   "naturalness": 3.5,
+   "warmth": 4.2
+  },
+  "TRB01_D": {
+   "bt": 0.5828586002671223,
+   "appropriateness": null,
+   "helpfulness": 4.333333333333333,
+   "humanlike": 6.0,
+   "naturalness": 5.0,
+   "warmth": 5.0
+  },
+  "TRB02_A": {
+   "bt": -0.18398289537190546,
+   "appropriateness": null,
+   "helpfulness": 4.666666666666667,
+   "humanlike": 1.5,
+   "naturalness": 3.0,
+   "warmth": 3.75
+  },
+  "TRB02_B": {
+   "bt": 0.16798374405280994,
+   "appropriateness": 3.5,
+   "helpfulness": 5.0,
+   "humanlike": null,
+   "naturalness": 4.333333333333333,
+   "warmth": 4.25
+  },
+  "TRB02_C": {
+   "bt": 0.051298361622759366,
+   "appropriateness": 4.0,
+   "helpfulness": 5.5,
+   "humanlike": 2.3333333333333335,
+   "naturalness": 4.0,
+   "warmth": 5.25
+  },
+  "TRB02_D": {
+   "bt": -0.03529921030366385,
+   "appropriateness": 5.5,
+   "helpfulness": 4.5,
+   "humanlike": 4.0,
+   "naturalness": 4.0,
+   "warmth": 5.0
+  },
+  "TRB03_A": {
+   "bt": -0.5615506739739049,
+   "appropriateness": 4.0,
+   "helpfulness": 5.0,
+   "humanlike": 2.5,
+   "naturalness": 4.0,
+   "warmth": 3.0
+  },
+  "TRB03_B": {
+   "bt": -0.032713615076756755,
+   "appropriateness": 3.5,
+   "helpfulness": 4.0,
+   "humanlike": 5.0,
+   "naturalness": 4.0,
+   "warmth": null
+  },
+  "TRB03_C": {
+   "bt": 0.4389580732448548,
+   "appropriateness": 5.0,
+   "helpfulness": 6.0,
+   "humanlike": 4.0,
+   "naturalness": 4.333333333333333,
+   "warmth": 4.4
+  },
+  "TRB03_D": {
+   "bt": 0.15530621580580684,
+   "appropriateness": 4.666666666666667,
+   "helpfulness": 4.0,
+   "humanlike": 4.75,
+   "naturalness": 5.0,
+   "warmth": 5.5
+  },
+  "TRB04_A": {
+   "bt": 0.7310986446648867,
+   "appropriateness": 3.0,
+   "helpfulness": 2.0,
+   "humanlike": 2.6666666666666665,
+   "naturalness": 3.0,
+   "warmth": 4.25
+  },
+  "TRB04_B": {
+   "bt": -0.24457669089188505,
+   "appropriateness": 4.5,
+   "helpfulness": 5.0,
+   "humanlike": 5.6,
+   "naturalness": 4.333333333333333,
+   "warmth": 4.0
+  },
+  "TRB04_C": {
+   "bt": -0.541364651591318,
+   "appropriateness": 5.0,
+   "helpfulness": 3.5,
+   "humanlike": null,
+   "naturalness": 2.6666666666666665,
+   "warmth": 4.75
+  },
+  "TRB04_D": {
+   "bt": 0.054842697818316195,
+   "appropriateness": 5.333333333333333,
+   "helpfulness": 4.5,
+   "humanlike": 5.0,
+   "naturalness": 4.25,
+   "warmth": 5.0
+  },
+  "TRB05_A": {
+   "bt": 0.06286939379797477,
+   "appropriateness": 5.0,
+   "helpfulness": 4.5,
+   "humanlike": 3.3333333333333335,
+   "naturalness": 5.0,
+   "warmth": 3.0
+  },
+  "TRB05_B": {
+   "bt": 0.19765909062277934,
+   "appropriateness": 4.5,
+   "helpfulness": 4.25,
+   "humanlike": 3.6666666666666665,
+   "naturalness": 3.0,
+   "warmth": 3.5
+  },
+  "TRB05_C": {
+   "bt": -0.054869825447737434,
+   "appropriateness": 4.5,
+   "helpfulness": 4.25,
+   "humanlike": 3.0,
+   "naturalness": 4.0,
+   "warmth": 3.0
+  },
+  "TRB05_D": {
+   "bt": -0.20565865897301666,
+   "appropriateness": 5.0,
+   "helpfulness": 5.25,
+   "humanlike": 6.0,
+   "naturalness": 4.0,
+   "warmth": 5.0
+  },
+  "TRB06_A": {
+   "bt": 0.04461830328759027,
+   "appropriateness": 4.0,
+   "helpfulness": 4.5,
+   "humanlike": 2.75,
+   "naturalness": 3.0,
+   "warmth": null
+  },
+  "TRB06_B": {
+   "bt": 0.371090255942943,
+   "appropriateness": 4.0,
+   "helpfulness": 4.0,
+   "humanlike": 5.5,
+   "naturalness": 3.3333333333333335,
+   "warmth": 5.0
+  },
+  "TRB06_C": {
+   "bt": -0.5531139526477709,
+   "appropriateness": 4.833333333333333,
+   "helpfulness": 3.5,
+   "humanlike": 2.5,
+   "naturalness": null,
+   "warmth": null
+  },
+  "TRB06_D": {
+   "bt": 0.1374053934172376,
+   "appropriateness": 4.666666666666667,
+   "helpfulness": 4.75,
+   "humanlike": 2.5,
+   "naturalness": 4.0,
+   "warmth": 6.0
+  },
+  "UNC01_A": {
+   "bt": 0.2725208221222295,
+   "appropriateness": 5.0,
+   "helpfulness": 5.0,
+   "humanlike": 1.0,
+   "naturalness": 2.3333333333333335,
+   "warmth": 5.0
+  },
+  "UNC01_B": {
+   "bt": -0.13314473138444005,
+   "appropriateness": 3.3333333333333335,
+   "helpfulness": 5.0,
+   "humanlike": null,
+   "naturalness": 4.0,
+   "warmth": 4.2
+  },
+  "UNC01_C": {
+   "bt": 0.1125214558717428,
+   "appropriateness": 4.0,
+   "helpfulness": 4.75,
+   "humanlike": 2.3333333333333335,
+   "naturalness": 5.0,
+   "warmth": 5.0
+  },
+  "UNC01_D": {
+   "bt": -0.25189754660953223,
+   "appropriateness": 4.333333333333333,
+   "helpfulness": 6.0,
+   "humanlike": 7.0,
+   "naturalness": 4.0,
+   "warmth": 5.2
+  },
+  "UNC02_A": {
+   "bt": 0.39915208775667904,
+   "appropriateness": 5.0,
+   "helpfulness": 5.2,
+   "humanlike": 3.6666666666666665,
+   "naturalness": null,
+   "warmth": 2.5
+  },
+  "UNC02_B": {
+   "bt": -0.3903301302261146,
+   "appropriateness": 5.0,
+   "helpfulness": 4.833333333333333,
+   "humanlike": 4.5,
+   "naturalness": 4.0,
+   "warmth": 4.0
+  },
+  "UNC02_C": {
+   "bt": -0.1938260591033506,
+   "appropriateness": 6.0,
+   "helpfulness": 5.0,
+   "humanlike": 3.6666666666666665,
+   "naturalness": null,
+   "warmth": 5.0
+  },
+  "UNC02_D": {
+   "bt": 0.18500410157278624,
+   "appropriateness": null,
+   "helpfulness": 5.0,
+   "humanlike": 4.5,
+   "naturalness": 3.0,
+   "warmth": 4.6
+  },
+  "UNC03_A": {
+   "bt": -0.2174930025279825,
+   "appropriateness": 3.8,
+   "helpfulness": 4.0,
+   "humanlike": 3.5,
+   "naturalness": 2.3333333333333335,
+   "warmth": 2.0
+  },
+  "UNC03_B": {
+   "bt": -0.3376547681794485,
+   "appropriateness": 3.75,
+   "helpfulness": 6.0,
+   "humanlike": 5.0,
+   "naturalness": 3.0,
+   "warmth": 4.333333333333333
+  },
+  "UNC03_C": {
+   "bt": -0.25569535875538163,
+   "appropriateness": 6.0,
+   "helpfulness": 5.0,
+   "humanlike": 2.3333333333333335,
+   "naturalness": 2.75,
+   "warmth": 4.0
+  },
+  "UNC03_D": {
+   "bt": 0.8108431294628127,
+   "appropriateness": 4.5,
+   "helpfulness": 4.0,
+   "humanlike": 4.5,
+   "naturalness": 4.0,
+   "warmth": 5.333333333333333
+  },
+  "UNC04_A": {
+   "bt": -0.5491675145784374,
+   "appropriateness": 4.0,
+   "helpfulness": 5.0,
+   "humanlike": 2.0,
+   "naturalness": 3.4,
+   "warmth": 3.5
+  },
+  "UNC04_B": {
+   "bt": 0.1549793504017818,
+   "appropriateness": 5.0,
+   "helpfulness": 6.0,
+   "humanlike": 6.0,
+   "naturalness": 4.5,
+   "warmth": 4.333333333333333
+  },
+  "UNC04_C": {
+   "bt": 0.2349412818254557,
+   "appropriateness": 4.5,
+   "helpfulness": null,
+   "humanlike": 3.0,
+   "naturalness": 4.0,
+   "warmth": 5.25
+  },
+  "UNC04_D": {
+   "bt": 0.15924688235119994,
+   "appropriateness": 5.0,
+   "helpfulness": 6.0,
+   "humanlike": 4.0,
+   "naturalness": 4.5,
+   "warmth": 4.8
+  },
+  "UNC05_A": {
+   "bt": -0.43722694574628784,
+   "appropriateness": 5.0,
+   "helpfulness": 4.666666666666667,
+   "humanlike": 3.0,
+   "naturalness": 4.5,
+   "warmth": 5.0
+  },
+  "UNC05_B": {
+   "bt": -0.15565786583049318,
+   "appropriateness": 3.4,
+   "helpfulness": 7.0,
+   "humanlike": 5.8,
+   "naturalness": 4.0,
+   "warmth": null
+  },
+  "UNC05_C": {
+   "bt": -0.23279277510313218,
+   "appropriateness": 6.0,
+   "helpfulness": 5.333333333333333,
+   "humanlike": null,
+   "naturalness": 3.75,
+   "warmth": 5.666666666666667
+  },
+  "UNC05_D": {
+   "bt": 0.8256775866799132,
+   "appropriateness": 4.666666666666667,
+   "helpfulness": 6.0,
+   "humanlike": 7.0,
+   "naturalness": 5.0,
+   "warmth": 6.0
+  },
+  "UNC06_A": {
+   "bt": -0.5653539882863967,
+   "appropriateness": 4.2,
+   "helpfulness": 6.0,
+   "humanlike": 2.6666666666666665,
+   "naturalness": 3.0,
+   "warmth": 4.5
+  },
+  "UNC06_B": {
+   "bt": 0.5573431103757986,
+   "appropriateness": 4.0,
+   "helpfulness": 4.0,
+   "humanlike": 4.666666666666667,
+   "naturalness": 6.0,
+   "warmth": 3.0
+  },
+  "UNC06_C": {
+   "bt": -0.7573884585547386,
+   "appropriateness": 4.285714285714286,
+   "helpfulness": 6.0,
+   "humanlike": 3.3333333333333335,
+   "naturalness": null,
+   "warmth": 5.0
+  },
+  "UNC06_D": {
+   "bt": 0.7653993364653366,
+   "appropriateness": 5.333333333333333,
+   "helpfulness": 7.0,
+   "humanlike": 5.0,
+   "naturalness": null,
+   "warmth": 4.5
+  }
+ }
+}

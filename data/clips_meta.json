@@ -1,0 +1,7834 @@
+{
+ "INF01_A": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "slt",
+  "delivery": {
+   "name": "neutral",
+   "f0_range_scale": 0.3,
+   "sentence_pause_s": 0.18,
+   "phrase_pause_s": 0.12,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 100,
+   "ceiling_hz": 400
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "The aurora is produced when charged particles from the Sun reach Earth's magnetic field.",
+    "kind": "sentence",
+    "t0": 0.15,
+    "t1": 4.718
+   },
+   {
+    "text": "These particles are guided toward the polar regions,",
+    "kind": "phrase",
+    "t0": 4.898,
+    "t1": 7.562
+   },
+   {
+    "text": "where they collide with oxygen and nitrogen in the upper atmosphere.",
+    "kind": "sentence",
+    "t0": 7.682,
+    "t1": 11.194
+   },
+   {
+    "text": "Oxygen typically emits green light,",
+    "kind": "phrase",
+    "t0": 11.374,
+    "t1": 13.393
+   },
+   {
+    "text": "and nitrogen emits blue or purple light.",
+    "kind": "sentence",
+    "t0": 13.513,
+    "t1": 15.689
+   }
+  ]
+ },
+ "INF01_B": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "slt",
+  "delivery": {
+   "name": "expressive",
+   "f0_range_scale": 1.7,
+   "sentence_pause_s": 0.6,
+   "phrase_pause_s": 0.3,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 100,
+   "ceiling_hz": 400
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "The aurora is produced when charged particles from the Sun reach Earth's magnetic field.",
+    "kind": "sentence",
+    "t0": 0.15,
+    "t1": 4.718
+   },
+   {
+    "text": "These particles are guided toward the polar regions,",
+    "kind": "phrase",
+    "t0": 5.318,
+    "t1": 7.982
+   },
+   {
+    "text": "where they collide with oxygen and nitrogen in the upper atmosphere.",
+    "kind": "sentence",
+    "t0": 8.282,
+    "t1": 11.794
+   },
+   {
+    "text": "Oxygen typically emits green light,",
+    "kind": "phrase",
+    "t0": 12.394,
+    "t1": 14.413
+   },
+   {
+    "text": "and nitrogen emits blue or purple light.",
+    "kind": "sentence",
+    "t0": 14.713,
+    "t1": 16.889
+   }
+  ]
+ },
+ "INF01_C": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "slt",
+  "delivery": {
+   "name": "neutral",
+   "f0_range_scale": 0.3,
+   "sentence_pause_s": 0.18,
+   "phrase_pause_s": 0.12,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 100,
+   "ceiling_hz": 400
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "So,",
+    "kind": "phrase",
+    "t0": 0.15,
+    "t1": 0.582
+   },
+   {
+    "text": "the Sun is constantly throwing out charged particles.",
+    "kind": "sentence",
+    "t0": 0.702,
+    "t1": 3.694
+   },
+   {
+    "text": "When they reach Earth's magnetic field,",
+    "kind": "phrase",
+    "t0": 3.874,
+    "t1": 5.882
+   },
+   {
+    "text": "they get steered toward the poles,",
+    "kind": "phrase",
+    "t0": 6.002,
+    "t1": 7.826
+   },
+   {
+    "text": "and there they crash into oxygen and nitrogen high up in the atmosphere.",
+    "kind": "sentence",
+    "t0": 7.946,
+    "t1": 11.706
+   },
+   {
+    "text": "Oxygen usually glows green,",
+    "kind": "phrase",
+    "t0": 11.886,
+    "t1": 13.913
+   },
+   {
+    "text": "and nitrogen gives you those blues and purples.",
+    "kind": "sentence",
+    "t0": 14.033,
+    "t1": 16.505
+   }
+  ]
+ },
+ "INF01_D": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "slt",
+  "delivery": {
+   "name": "expressive",
+   "f0_range_scale": 1.7,
+   "sentence_pause_s": 0.6,
+   "phrase_pause_s": 0.3,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 100,
+   "ceiling_hz": 400
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "So,",
+    "kind": "phrase",
+    "t0": 0.15,
+    "t1": 0.582
+   },
+   {
+    "text": "the Sun is constantly throwing out charged particles.",
+    "kind": "sentence",
+    "t0": 0.882,
+    "t1": 3.874
+   },
+   {
+    "text": "When they reach Earth's magnetic field,",
+    "kind": "phrase",
+    "t0": 4.474,
+    "t1": 6.482
+   },
+   {
+    "text": "they get steered toward the poles,",
+    "kind": "phrase",
+    "t0": 6.782,
+    "t1": 8.606
+   },
+   {
+    "text": "and there they crash into oxygen and nitrogen high up in the atmosphere.",
+    "kind": "sentence",
+    "t0": 8.906,
+    "t1": 12.666
+   },
+   {
+    "text": "Oxygen usually glows green,",
+    "kind": "phrase",
+    "t0": 13.266,
+    "t1": 15.293
+   },
+   {
+    "text": "and nitrogen gives you those blues and purples.",
+    "kind": "sentence",
+    "t0": 15.593,
+    "t1": 18.065
+   }
+  ]
+ },
+ "INF02_A": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "bdl",
+  "delivery": {
+   "name": "neutral",
+   "f0_range_scale": 0.3,
+   "sentence_pause_s": 0.18,
+   "phrase_pause_s": 0.12,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 60,
+   "ceiling_hz": 250
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "Sunlight contains all visible colors.",
+    "kind": "sentence",
+    "t0": 0.15,
+    "t1": 2.454
+   },
+   {
+    "text": "When it passes through the atmosphere,",
+    "kind": "phrase",
+    "t0": 2.634,
+    "t1": 4.442
+   },
+   {
+    "text": "the shorter blue wavelengths are scattered by gas molecules far more than the longer red wavelengths.",
+    "kind": "sentence",
+    "t0": 4.562,
+    "t1": 10.154
+   },
+   {
+    "text": "This scattered blue light reaches the eye from every direction,",
+    "kind": "phrase",
+    "t0": 10.334,
+    "t1": 13.47
+   },
+   {
+    "text": "which is why the sky appears blue.",
+    "kind": "sentence",
+    "t0": 13.59,
+    "t1": 15.398
+   }
+  ]
+ },
+ "INF02_B": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "bdl",
+  "delivery": {
+   "name": "expressive",
+   "f0_range_scale": 1.7,
+   "sentence_pause_s": 0.6,
+   "phrase_pause_s": 0.3,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 60,
+   "ceiling_hz": 250
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "Sunlight contains all visible colors.",
+    "kind": "sentence",
+    "t0": 0.15,
+    "t1": 2.454
+   },
+   {
+    "text": "When it passes through the atmosphere,",
+    "kind": "phrase",
+    "t0": 3.054,
+    "t1": 4.862
+   },
+   {
+    "text": "the shorter blue wavelengths are scattered by gas molecules far more than the longer red wavelengths.",
+    "kind": "sentence",
+    "t0": 5.162,
+    "t1": 10.754
+   },
+   {
+    "text": "This scattered blue light reaches the eye from every direction,",
+    "kind": "phrase",
+    "t0": 11.354,
+    "t1": 14.49
+   },
+   {
+    "text": "which is why the sky appears blue.",
+    "kind": "sentence",
+    "t0": 14.79,
+    "t1": 16.598
+   }
+  ]
+ },
+ "INF02_C": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "bdl",
+  "delivery": {
+   "name": "neutral",
+   "f0_range_scale": 0.3,
+   "sentence_pause_s": 0.18,
+   "phrase_pause_s": 0.12,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 60,
+   "ceiling_hz": 250
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "Sunlight's actually a mix of every color.",
+    "kind": "sentence",
+    "t0": 0.15,
+    "t1": 2.63
+   },
+   {
+    "text": "As it travels through the air,",
+    "kind": "phrase",
+    "t0": 2.81,
+    "t1": 4.229
+   },
+   {
+    "text": "the short blue wavelengths get bounced around by gas molecules much more than the longer red ones.",
+    "kind": "sentence",
+    "t0": 4.349,
+    "t1": 10.046
+   },
+   {
+    "text": "That scattered blue light comes at you from every direction,",
+    "kind": "phrase",
+    "t0": 10.226,
+    "t1": 13.21
+   },
+   {
+    "text": "so the whole sky looks blue.",
+    "kind": "sentence",
+    "t0": 13.33,
+    "t1": 14.834
+   }
+  ]
+ },
+ "INF02_D": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "bdl",
+  "delivery": {
+   "name": "expressive",
+   "f0_range_scale": 1.7,
+   "sentence_pause_s": 0.6,
+   "phrase_pause_s": 0.3,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 60,
+   "ceiling_hz": 250
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "Sunlight's actually a mix of every color.",
+    "kind": "sentence",
+    "t0": 0.15,
+    "t1": 2.63
+   },
+   {
+    "text": "As it travels through the air,",
+    "kind": "phrase",
+    "t0": 3.23,
+    "t1": 4.649
+   },
+   {
+    "text": "the short blue wavelengths get bounced around by gas molecules much more than the longer red ones.",
+    "kind": "sentence",
+    "t0": 4.949,
+    "t1": 10.645
+   },
+   {
+    "text": "That scattered blue light comes at you from every direction,",
+    "kind": "phrase",
+    "t0": 11.245,
+    "t1": 14.23
+   },
+   {
+    "text": "so the whole sky looks blue.",
+    "kind": "sentence",
+    "t0": 14.53,
+    "t1": 16.034
+   }
+  ]
+ },
+ "INF03_A": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "clb",
+  "delivery": {
+   "name": "neutral",
+   "f0_range_scale": 0.3,
+   "sentence_pause_s": 0.18,
+   "phrase_pause_s": 0.12,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 100,
+   "ceiling_hz": 400
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "Noise-cancelling headphones contain small microphones that measure incoming sound.",
+    "kind": "sentence",
+    "t0": 0.15,
+    "t1": 5.646
+   },
+   {
+    "text": "The electronics then generate a sound wave that is the mirror image of that noise.",
+    "kind": "sentence",
+    "t0": 5.826,
+    "t1": 10.426
+   },
+   {
+    "text": "When the two waves combine,",
+    "kind": "phrase",
+    "t0": 10.606,
+    "t1": 12.406
+   },
+   {
+    "text": "they largely cancel each other out.",
+    "kind": "sentence",
+    "t0": 12.526,
+    "t1": 14.71
+   },
+   {
+    "text": "This is most effective for steady,",
+    "kind": "phrase",
+    "t0": 14.89,
+    "t1": 17.098
+   },
+   {
+    "text": "low sounds,",
+    "kind": "phrase",
+    "t0": 17.218,
+    "t1": 18.114
+   },
+   {
+    "text": "such as engine hum.",
+    "kind": "sentence",
+    "t0": 18.234,
+    "t1": 19.546
+   }
+  ]
+ },
+ "INF03_B": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "clb",
+  "delivery": {
+   "name": "expressive",
+   "f0_range_scale": 1.7,
+   "sentence_pause_s": 0.6,
+   "phrase_pause_s": 0.3,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 100,
+   "ceiling_hz": 400
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "Noise-cancelling headphones contain small microphones that measure incoming sound.",
+    "kind": "sentence",
+    "t0": 0.15,
+    "t1": 5.646
+   },
+   {
+    "text": "The electronics then generate a sound wave that is the mirror image of that noise.",
+    "kind": "sentence",
+    "t0": 6.246,
+    "t1": 10.846
+   },
+   {
+    "text": "When the two waves combine,",
+    "kind": "phrase",
+    "t0": 11.446,
+    "t1": 13.246
+   },
+   {
+    "text": "they largely cancel each other out.",
+    "kind": "sentence",
+    "t0": 13.546,
+    "t1": 15.73
+   },
+   {
+    "text": "This is most effective for steady,",
+    "kind": "phrase",
+    "t0": 16.33,
+    "t1": 18.538
+   },
+   {
+    "text": "low sounds,",
+    "kind": "phrase",
+    "t0": 18.838,
+    "t1": 19.734
+   },
+   {
+    "text": "such as engine hum.",
+    "kind": "sentence",
+    "t0": 20.034,
+    "t1": 21.346
+   }
+  ]
+ },
+ "INF03_C": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "clb",
+  "delivery": {
+   "name": "neutral",
+   "f0_range_scale": 0.3,
+   "sentence_pause_s": 0.18,
+   "phrase_pause_s": 0.12,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 100,
+   "ceiling_hz": 400
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "They've got tiny microphones that listen to the noise around you.",
+    "kind": "sentence",
+    "t0": 0.15,
+    "t1": 4.222
+   },
+   {
+    "text": "Then the electronics create a sound wave that's the mirror image of that noise,",
+    "kind": "phrase",
+    "t0": 4.402,
+    "t1": 8.954
+   },
+   {
+    "text": "and when the two meet,",
+    "kind": "phrase",
+    "t0": 9.074,
+    "t1": 10.13
+   },
+   {
+    "text": "they mostly cancel out.",
+    "kind": "sentence",
+    "t0": 10.25,
+    "t1": 11.826
+   },
+   {
+    "text": "It works best on steady,",
+    "kind": "phrase",
+    "t0": 12.006,
+    "t1": 13.622
+   },
+   {
+    "text": "low sounds,",
+    "kind": "phrase",
+    "t0": 13.742,
+    "t1": 14.638
+   },
+   {
+    "text": "like the hum of a plane engine.",
+    "kind": "sentence",
+    "t0": 14.758,
+    "t1": 16.47
+   }
+  ]
+ },
+ "INF03_D": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "clb",
+  "delivery": {
+   "name": "expressive",
+   "f0_range_scale": 1.7,
+   "sentence_pause_s": 0.6,
+   "phrase_pause_s": 0.3,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 100,
+   "ceiling_hz": 400
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "They've got tiny microphones that listen to the noise around you.",
+    "kind": "sentence",
+    "t0": 0.15,
+    "t1": 4.222
+   },
+   {
+    "text": "Then the electronics create a sound wave that's the mirror image of that noise,",
+    "kind": "phrase",
+    "t0": 4.822,
+    "t1": 9.374
+   },
+   {
+    "text": "and when the two meet,",
+    "kind": "phrase",
+    "t0": 9.674,
+    "t1": 10.73
+   },
+   {
+    "text": "they mostly cancel out.",
+    "kind": "sentence",
+    "t0": 11.03,
+    "t1": 12.606
+   },
+   {
+    "text": "It works best on steady,",
+    "kind": "phrase",
+    "t0": 13.206,
+    "t1": 14.822
+   },
+   {
+    "text": "low sounds,",
+    "kind": "phrase",
+    "t0": 15.122,
+    "t1": 16.018
+   },
+   {
+    "text": "like the hum of a plane engine.",
+    "kind": "sentence",
+    "t0": 16.318,
+    "t1": 18.03
+   }
+  ]
+ },
+ "INF04_A": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "alan",
+  "delivery": {
+   "name": "neutral",
+   "f0_range_scale": 0.3,
+   "sentence_pause_s": 0.18,
+   "phrase_pause_s": 0.12,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 60,
+   "ceiling_hz": 250
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "One orbit of the Sun takes approximately three hundred sixty-five and a quarter days.",
+    "kind": "sentence",
+    "t0": 0.15,
+    "t1": 4.87
+   },
+   {
+    "text": "Without correction,",
+    "kind": "phrase",
+    "t0": 5.05,
+    "t1": 6.082
+   },
+   {
+    "text": "the calendar would drift away from the seasons by about one day every four years.",
+    "kind": "sentence",
+    "t0": 6.202,
+    "t1": 10.37
+   },
+   {
+    "text": "Adding one day to February every fourth year keeps the calendar aligned with the seasons.",
+    "kind": "sentence",
+    "t0": 10.55,
+    "t1": 15.272
+   }
+  ]
+ },
+ "INF04_B": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "alan",
+  "delivery": {
+   "name": "expressive",
+   "f0_range_scale": 1.7,
+   "sentence_pause_s": 0.6,
+   "phrase_pause_s": 0.3,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 60,
+   "ceiling_hz": 250
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "One orbit of the Sun takes approximately three hundred sixty-five and a quarter days.",
+    "kind": "sentence",
+    "t0": 0.15,
+    "t1": 4.87
+   },
+   {
+    "text": "Without correction,",
+    "kind": "phrase",
+    "t0": 5.47,
+    "t1": 6.502
+   },
+   {
+    "text": "the calendar would drift away from the seasons by about one day every four years.",
+    "kind": "sentence",
+    "t0": 6.802,
+    "t1": 10.97
+   },
+   {
+    "text": "Adding one day to February every fourth year keeps the calendar aligned with the seasons.",
+    "kind": "sentence",
+    "t0": 11.57,
+    "t1": 16.292
+   }
+  ]
+ },
+ "INF04_C": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "alan",
+  "delivery": {
+   "name": "neutral",
+   "f0_range_scale": 0.3,
+   "sentence_pause_s": 0.18,
+   "phrase_pause_s": 0.12,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 60,
+   "ceiling_hz": 250
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "Earth actually takes about three hundred sixty-five and a quarter days to go around the Sun.",
+    "kind": "sentence",
+    "t0": 0.15,
+    "t1": 5.297
+   },
+   {
+    "text": "If we ignored that extra quarter,",
+    "kind": "phrase",
+    "t0": 5.477,
+    "t1": 7.389
+   },
+   {
+    "text": "the calendar would slip about a day every four years.",
+    "kind": "sentence",
+    "t0": 7.509,
+    "t1": 10.133
+   },
+   {
+    "text": "So every fourth year we add a day to February,",
+    "kind": "phrase",
+    "t0": 10.313,
+    "t1": 12.937
+   },
+   {
+    "text": "and that keeps the seasons where they belong.",
+    "kind": "sentence",
+    "t0": 13.057,
+    "t1": 15.234
+   }
+  ]
+ },
+ "INF04_D": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "alan",
+  "delivery": {
+   "name": "expressive",
+   "f0_range_scale": 1.7,
+   "sentence_pause_s": 0.6,
+   "phrase_pause_s": 0.3,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 60,
+   "ceiling_hz": 250
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "Earth actually takes about three hundred sixty-five and a quarter days to go around the Sun.",
+    "kind": "sentence",
+    "t0": 0.15,
+    "t1": 5.297
+   },
+   {
+    "text": "If we ignored that extra quarter,",
+    "kind": "phrase",
+    "t0": 5.897,
+    "t1": 7.809
+   },
+   {
+    "text": "the calendar would slip about a day every four years.",
+    "kind": "sentence",
+    "t0": 8.109,
+    "t1": 10.733
+   },
+   {
+    "text": "So every fourth year we add a day to February,",
+    "kind": "phrase",
+    "t0": 11.333,
+    "t1": 13.957
+   },
+   {
+    "text": "and that keeps the seasons where they belong.",
+    "kind": "sentence",
+    "t0": 14.257,
+    "t1": 16.434
+   }
+  ]
+ },
+ "INF05_A": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "slt",
+  "delivery": {
+   "name": "neutral",
+   "f0_range_scale": 0.3,
+   "sentence_pause_s": 0.18,
+   "phrase_pause_s": 0.12,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 100,
+   "ceiling_hz": 400
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "Plants detect gravity using specialized cells that contain dense starch grains.",
+    "kind": "sentence",
+    "t0": 0.15,
+    "t1": 4.894
+   },
+   {
+    "text": "These grains settle toward the bottom of the cells,",
+    "kind": "phrase",
+    "t0": 5.074,
+    "t1": 7.57
+   },
+   {
+    "text": "indicating which direction is downward.",
+    "kind": "sentence",
+    "t0": 7.69,
+    "t1": 9.861
+   },
+   {
+    "text": "The plant then redistributes a growth hormone called auxin,",
+    "kind": "phrase",
+    "t0": 10.041,
+    "t1": 13.201
+   },
+   {
+    "text": "so that roots grow down and shoots grow up.",
+    "kind": "sentence",
+    "t0": 13.321,
+    "t1": 15.417
+   }
+  ]
+ },
+ "INF05_B": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "slt",
+  "delivery": {
+   "name": "expressive",
+   "f0_range_scale": 1.7,
+   "sentence_pause_s": 0.6,
+   "phrase_pause_s": 0.3,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 100,
+   "ceiling_hz": 400
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "Plants detect gravity using specialized cells that contain dense starch grains.",
+    "kind": "sentence",
+    "t0": 0.15,
+    "t1": 4.894
+   },
+   {
+    "text": "These grains settle toward the bottom of the cells,",
+    "kind": "phrase",
+    "t0": 5.494,
+    "t1": 7.99
+   },
+   {
+    "text": "indicating which direction is downward.",
+    "kind": "sentence",
+    "t0": 8.29,
+    "t1": 10.461
+   },
+   {
+    "text": "The plant then redistributes a growth hormone called auxin,",
+    "kind": "phrase",
+    "t0": 11.061,
+    "t1": 14.221
+   },
+   {
+    "text": "so that roots grow down and shoots grow up.",
+    "kind": "sentence",
+    "t0": 14.521,
+    "t1": 16.617
+   }
+  ]
+ },
+ "INF05_C": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "slt",
+  "delivery": {
+   "name": "neutral",
+   "f0_range_scale": 0.3,
+   "sentence_pause_s": 0.18,
+   "phrase_pause_s": 0.12,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 100,
+   "ceiling_hz": 400
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "Plants have special cells with heavy little starch grains inside.",
+    "kind": "sentence",
+    "t0": 0.15,
+    "t1": 3.806
+   },
+   {
+    "text": "Those grains sink to the bottom,",
+    "kind": "phrase",
+    "t0": 3.986,
+    "t1": 5.618
+   },
+   {
+    "text": "which tells the plant which way is down.",
+    "kind": "sentence",
+    "t0": 5.738,
+    "t1": 7.738
+   },
+   {
+    "text": "Then it shifts a growth hormone called auxin around,",
+    "kind": "phrase",
+    "t0": 7.918,
+    "t1": 10.646
+   },
+   {
+    "text": "so the roots head down and the shoots head up.",
+    "kind": "sentence",
+    "t0": 10.766,
+    "t1": 12.798
+   }
+  ]
+ },
+ "INF05_D": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "slt",
+  "delivery": {
+   "name": "expressive",
+   "f0_range_scale": 1.7,
+   "sentence_pause_s": 0.6,
+   "phrase_pause_s": 0.3,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 100,
+   "ceiling_hz": 400
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "Plants have special cells with heavy little starch grains inside.",
+    "kind": "sentence",
+    "t0": 0.15,
+    "t1": 3.806
+   },
+   {
+    "text": "Those grains sink to the bottom,",
+    "kind": "phrase",
+    "t0": 4.406,
+    "t1": 6.038
+   },
+   {
+    "text": "which tells the plant which way is down.",
+    "kind": "sentence",
+    "t0": 6.338,
+    "t1": 8.338
+   },
+   {
+    "text": "Then it shifts a growth hormone called auxin around,",
+    "kind": "phrase",
+    "t0": 8.938,
+    "t1": 11.666
+   },
+   {
+    "text": "so the roots head down and the shoots head up.",
+    "kind": "sentence",
+    "t0": 11.966,
+    "t1": 13.998
+   }
+  ]
+ },
+ "INF06_A": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "bdl",
+  "delivery": {
+   "name": "neutral",
+   "f0_range_scale": 0.3,
+   "sentence_pause_s": 0.18,
+   "phrase_pause_s": 0.12,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 60,
+   "ceiling_hz": 250
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "Bread rises because yeast consumes the sugars in the dough and releases carbon dioxide gas.",
+    "kind": "sentence",
+    "t0": 0.15,
+    "t1": 5.262
+   },
+   {
+    "text": "The gluten network formed during kneading traps this gas in small bubbles.",
+    "kind": "sentence",
+    "t0": 5.442,
+    "t1": 9.434
+   },
+   {
+    "text": "During baking,",
+    "kind": "phrase",
+    "t0": 9.614,
+    "t1": 10.406
+   },
+   {
+    "text": "heat expands the bubbles further before the structure sets.",
+    "kind": "sentence",
+    "t0": 10.526,
+    "t1": 13.518
+   }
+  ]
+ },
+ "INF06_B": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "bdl",
+  "delivery": {
+   "name": "expressive",
+   "f0_range_scale": 1.7,
+   "sentence_pause_s": 0.6,
+   "phrase_pause_s": 0.3,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 60,
+   "ceiling_hz": 250
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "Bread rises because yeast consumes the sugars in the dough and releases carbon dioxide gas.",
+    "kind": "sentence",
+    "t0": 0.15,
+    "t1": 5.262
+   },
+   {
+    "text": "The gluten network formed during kneading traps this gas in small bubbles.",
+    "kind": "sentence",
+    "t0": 5.862,
+    "t1": 9.854
+   },
+   {
+    "text": "During baking,",
+    "kind": "phrase",
+    "t0": 10.454,
+    "t1": 11.246
+   },
+   {
+    "text": "heat expands the bubbles further before the structure sets.",
+    "kind": "sentence",
+    "t0": 11.546,
+    "t1": 14.538
+   }
+  ]
+ },
+ "INF06_C": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "bdl",
+  "delivery": {
+   "name": "neutral",
+   "f0_range_scale": 0.3,
+   "sentence_pause_s": 0.18,
+   "phrase_pause_s": 0.12,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 60,
+   "ceiling_hz": 250
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "It's the yeast doing the work.",
+    "kind": "sentence",
+    "t0": 0.15,
+    "t1": 1.537
+   },
+   {
+    "text": "It eats the sugars in the dough and gives off carbon dioxide.",
+    "kind": "sentence",
+    "t0": 1.717,
+    "t1": 4.789
+   },
+   {
+    "text": "Kneading builds up gluten,",
+    "kind": "phrase",
+    "t0": 4.969,
+    "t1": 6.273
+   },
+   {
+    "text": "which traps that gas in tiny bubbles,",
+    "kind": "phrase",
+    "t0": 6.393,
+    "t1": 8.505
+   },
+   {
+    "text": "and then the oven's heat puffs those bubbles up even more before everything sets.",
+    "kind": "sentence",
+    "t0": 8.625,
+    "t1": 12.697
+   }
+  ]
+ },
+ "INF06_D": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "bdl",
+  "delivery": {
+   "name": "expressive",
+   "f0_range_scale": 1.7,
+   "sentence_pause_s": 0.6,
+   "phrase_pause_s": 0.3,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 60,
+   "ceiling_hz": 250
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "It's the yeast doing the work.",
+    "kind": "sentence",
+    "t0": 0.15,
+    "t1": 1.537
+   },
+   {
+    "text": "It eats the sugars in the dough and gives off carbon dioxide.",
+    "kind": "sentence",
+    "t0": 2.137,
+    "t1": 5.209
+   },
+   {
+    "text": "Kneading builds up gluten,",
+    "kind": "phrase",
+    "t0": 5.809,
+    "t1": 7.113
+   },
+   {
+    "text": "which traps that gas in tiny bubbles,",
+    "kind": "phrase",
+    "t0": 7.413,
+    "t1": 9.525
+   },
+   {
+    "text": "and then the oven's heat puffs those bubbles up even more before everything sets.",
+    "kind": "sentence",
+    "t0": 9.825,
+    "t1": 13.897
+   }
+  ]
+ },
+ "PLN01_A": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "bdl",
+  "delivery": {
+   "name": "neutral",
+   "f0_range_scale": 0.3,
+   "sentence_pause_s": 0.18,
+   "phrase_pause_s": 0.12,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 60,
+   "ceiling_hz": 250
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "It is advisable to complete the work deadline first,",
+    "kind": "phrase",
+    "t0": 0.15,
+    "t1": 2.991
+   },
+   {
+    "text": "on Saturday morning,",
+    "kind": "phrase",
+    "t0": 3.111,
+    "t1": 4.271
+   },
+   {
+    "text": "when concentration is typically highest.",
+    "kind": "sentence",
+    "t0": 4.391,
+    "t1": 6.576
+   },
+   {
+    "text": "Errands can be grouped into a single trip on Saturday afternoon.",
+    "kind": "sentence",
+    "t0": 6.756,
+    "t1": 10.292
+   },
+   {
+    "text": "This arrangement leaves Sunday available for the birthday party without competing obligations.",
+    "kind": "sentence",
+    "t0": 10.472,
+    "t1": 15.616
+   }
+  ]
+ },
+ "PLN01_B": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "bdl",
+  "delivery": {
+   "name": "expressive",
+   "f0_range_scale": 1.7,
+   "sentence_pause_s": 0.6,
+   "phrase_pause_s": 0.3,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 60,
+   "ceiling_hz": 250
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "It is advisable to complete the work deadline first,",
+    "kind": "phrase",
+    "t0": 0.15,
+    "t1": 2.991
+   },
+   {
+    "text": "on Saturday morning,",
+    "kind": "phrase",
+    "t0": 3.291,
+    "t1": 4.451
+   },
+   {
+    "text": "when concentration is typically highest.",
+    "kind": "sentence",
+    "t0": 4.751,
+    "t1": 6.936
+   },
+   {
+    "text": "Errands can be grouped into a single trip on Saturday afternoon.",
+    "kind": "sentence",
+    "t0": 7.536,
+    "t1": 11.072
+   },
+   {
+    "text": "This arrangement leaves Sunday available for the birthday party without competing obligations.",
+    "kind": "sentence",
+    "t0": 11.672,
+    "t1": 16.816
+   }
+  ]
+ },
+ "PLN01_C": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "bdl",
+  "delivery": {
+   "name": "neutral",
+   "f0_range_scale": 0.3,
+   "sentence_pause_s": 0.18,
+   "phrase_pause_s": 0.12,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 60,
+   "ceiling_hz": 250
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "I'd knock out the deadline first,",
+    "kind": "phrase",
+    "t0": 0.15,
+    "t1": 1.854
+   },
+   {
+    "text": "Saturday morning,",
+    "kind": "phrase",
+    "t0": 1.974,
+    "t1": 2.934
+   },
+   {
+    "text": "while you're freshest.",
+    "kind": "sentence",
+    "t0": 3.054,
+    "t1": 4.022
+   },
+   {
+    "text": "Then bundle all the errands into one trip that afternoon.",
+    "kind": "sentence",
+    "t0": 4.202,
+    "t1": 7.09
+   },
+   {
+    "text": "That way Sunday's clear for the birthday party,",
+    "kind": "phrase",
+    "t0": 7.27,
+    "t1": 9.622
+   },
+   {
+    "text": "and you're not juggling everything at once.",
+    "kind": "sentence",
+    "t0": 9.742,
+    "t1": 12.054
+   }
+  ]
+ },
+ "PLN01_D": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "bdl",
+  "delivery": {
+   "name": "expressive",
+   "f0_range_scale": 1.7,
+   "sentence_pause_s": 0.6,
+   "phrase_pause_s": 0.3,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 60,
+   "ceiling_hz": 250
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "I'd knock out the deadline first,",
+    "kind": "phrase",
+    "t0": 0.15,
+    "t1": 1.854
+   },
+   {
+    "text": "Saturday morning,",
+    "kind": "phrase",
+    "t0": 2.154,
+    "t1": 3.114
+   },
+   {
+    "text": "while you're freshest.",
+    "kind": "sentence",
+    "t0": 3.414,
+    "t1": 4.382
+   },
+   {
+    "text": "Then bundle all the errands into one trip that afternoon.",
+    "kind": "sentence",
+    "t0": 4.982,
+    "t1": 7.87
+   },
+   {
+    "text": "That way Sunday's clear for the birthday party,",
+    "kind": "phrase",
+    "t0": 8.47,
+    "t1": 10.822
+   },
+   {
+    "text": "and you're not juggling everything at once.",
+    "kind": "sentence",
+    "t0": 11.122,
+    "t1": 13.434
+   }
+  ]
+ },
+ "PLN02_A": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "clb",
+  "delivery": {
+   "name": "neutral",
+   "f0_range_scale": 0.3,
+   "sentence_pause_s": 0.18,
+   "phrase_pause_s": 0.12,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 100,
+   "ceiling_hz": 400
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "An effective approach is to select three or four main dishes that share ingredients.",
+    "kind": "sentence",
+    "t0": 0.15,
+    "t1": 5.222
+   },
+   {
+    "text": "A single shopping list should be prepared from those dishes.",
+    "kind": "sentence",
+    "t0": 5.402,
+    "t1": 8.966
+   },
+   {
+    "text": "Preparing staples,",
+    "kind": "phrase",
+    "t0": 9.146,
+    "t1": 10.514
+   },
+   {
+    "text": "such as grains and chopped vegetables,",
+    "kind": "phrase",
+    "t0": 10.634,
+    "t1": 13.018
+   },
+   {
+    "text": "on Sunday reduces cooking time during the week.",
+    "kind": "sentence",
+    "t0": 13.138,
+    "t1": 16.146
+   }
+  ]
+ },
+ "PLN02_B": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "clb",
+  "delivery": {
+   "name": "expressive",
+   "f0_range_scale": 1.7,
+   "sentence_pause_s": 0.6,
+   "phrase_pause_s": 0.3,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 100,
+   "ceiling_hz": 400
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "An effective approach is to select three or four main dishes that share ingredients.",
+    "kind": "sentence",
+    "t0": 0.15,
+    "t1": 5.222
+   },
+   {
+    "text": "A single shopping list should be prepared from those dishes.",
+    "kind": "sentence",
+    "t0": 5.822,
+    "t1": 9.386
+   },
+   {
+    "text": "Preparing staples,",
+    "kind": "phrase",
+    "t0": 9.986,
+    "t1": 11.354
+   },
+   {
+    "text": "such as grains and chopped vegetables,",
+    "kind": "phrase",
+    "t0": 11.654,
+    "t1": 14.038
+   },
+   {
+    "text": "on Sunday reduces cooking time during the week.",
+    "kind": "sentence",
+    "t0": 14.338,
+    "t1": 17.346
+   }
+  ]
+ },
+ "PLN02_C": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "clb",
+  "delivery": {
+   "name": "neutral",
+   "f0_range_scale": 0.3,
+   "sentence_pause_s": 0.18,
+   "phrase_pause_s": 0.12,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 100,
+   "ceiling_hz": 400
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "A good trick is to pick three or four main dishes that share ingredients.",
+    "kind": "sentence",
+    "t0": 0.15,
+    "t1": 4.417
+   },
+   {
+    "text": "Make one shopping list from those,",
+    "kind": "phrase",
+    "t0": 4.596,
+    "t1": 6.741
+   },
+   {
+    "text": "and then prep the basics,",
+    "kind": "phrase",
+    "t0": 6.861,
+    "t1": 8.437
+   },
+   {
+    "text": "like grains and chopped veggies,",
+    "kind": "phrase",
+    "t0": 8.557,
+    "t1": 10.277
+   },
+   {
+    "text": "on Sunday.",
+    "kind": "sentence",
+    "t0": 10.397,
+    "t1": 11.181
+   },
+   {
+    "text": "Cooking on weeknights gets a lot faster.",
+    "kind": "sentence",
+    "t0": 11.361,
+    "t1": 13.913
+   }
+  ]
+ },
+ "PLN02_D": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "clb",
+  "delivery": {
+   "name": "expressive",
+   "f0_range_scale": 1.7,
+   "sentence_pause_s": 0.6,
+   "phrase_pause_s": 0.3,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 100,
+   "ceiling_hz": 400
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "A good trick is to pick three or four main dishes that share ingredients.",
+    "kind": "sentence",
+    "t0": 0.15,
+    "t1": 4.417
+   },
+   {
+    "text": "Make one shopping list from those,",
+    "kind": "phrase",
+    "t0": 5.016,
+    "t1": 7.161
+   },
+   {
+    "text": "and then prep the basics,",
+    "kind": "phrase",
+    "t0": 7.461,
+    "t1": 9.037
+   },
+   {
+    "text": "like grains and chopped veggies,",
+    "kind": "phrase",
+    "t0": 9.337,
+    "t1": 11.057
+   },
+   {
+    "text": "on Sunday.",
+    "kind": "sentence",
+    "t0": 11.357,
+    "t1": 12.141
+   },
+   {
+    "text": "Cooking on weeknights gets a lot faster.",
+    "kind": "sentence",
+    "t0": 12.741,
+    "t1": 15.293
+   }
+  ]
+ },
+ "PLN03_A": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "alan",
+  "delivery": {
+   "name": "neutral",
+   "f0_range_scale": 0.3,
+   "sentence_pause_s": 0.18,
+   "phrase_pause_s": 0.12,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 60,
+   "ceiling_hz": 250
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "Preparation should begin with a review of the job description and the identification of the three skills it emphasizes most.",
+    "kind": "sentence",
+    "t0": 0.15,
+    "t1": 6.534
+   },
+   {
+    "text": "For each skill,",
+    "kind": "phrase",
+    "t0": 6.714,
+    "t1": 7.53
+   },
+   {
+    "text": "a short example from previous experience should be prepared.",
+    "kind": "sentence",
+    "t0": 7.65,
+    "t1": 11.11
+   },
+   {
+    "text": "Practicing these examples aloud before the interview is recommended.",
+    "kind": "sentence",
+    "t0": 11.29,
+    "t1": 14.898
+   }
+  ]
+ },
+ "PLN03_B": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "alan",
+  "delivery": {
+   "name": "expressive",
+   "f0_range_scale": 1.7,
+   "sentence_pause_s": 0.6,
+   "phrase_pause_s": 0.3,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 60,
+   "ceiling_hz": 250
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "Preparation should begin with a review of the job description and the identification of the three skills it emphasizes most.",
+    "kind": "sentence",
+    "t0": 0.15,
+    "t1": 6.534
+   },
+   {
+    "text": "For each skill,",
+    "kind": "phrase",
+    "t0": 7.134,
+    "t1": 7.95
+   },
+   {
+    "text": "a short example from previous experience should be prepared.",
+    "kind": "sentence",
+    "t0": 8.25,
+    "t1": 11.71
+   },
+   {
+    "text": "Practicing these examples aloud before the interview is recommended.",
+    "kind": "sentence",
+    "t0": 12.31,
+    "t1": 15.918
+   }
+  ]
+ },
+ "PLN03_C": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "alan",
+  "delivery": {
+   "name": "neutral",
+   "f0_range_scale": 0.3,
+   "sentence_pause_s": 0.18,
+   "phrase_pause_s": 0.12,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 60,
+   "ceiling_hz": 250
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "Start with the job description and pick out the three skills they care about most.",
+    "kind": "sentence",
+    "t0": 0.15,
+    "t1": 4.398
+   },
+   {
+    "text": "For each one,",
+    "kind": "phrase",
+    "t0": 4.578,
+    "t1": 5.186
+   },
+   {
+    "text": "jot down a short story from your own experience.",
+    "kind": "sentence",
+    "t0": 5.306,
+    "t1": 8.05
+   },
+   {
+    "text": "Then practice saying them out loud a few times before the day.",
+    "kind": "sentence",
+    "t0": 8.23,
+    "t1": 11.47
+   }
+  ]
+ },
+ "PLN03_D": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "alan",
+  "delivery": {
+   "name": "expressive",
+   "f0_range_scale": 1.7,
+   "sentence_pause_s": 0.6,
+   "phrase_pause_s": 0.3,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 60,
+   "ceiling_hz": 250
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "Start with the job description and pick out the three skills they care about most.",
+    "kind": "sentence",
+    "t0": 0.15,
+    "t1": 4.398
+   },
+   {
+    "text": "For each one,",
+    "kind": "phrase",
+    "t0": 4.998,
+    "t1": 5.606
+   },
+   {
+    "text": "jot down a short story from your own experience.",
+    "kind": "sentence",
+    "t0": 5.906,
+    "t1": 8.65
+   },
+   {
+    "text": "Then practice saying them out loud a few times before the day.",
+    "kind": "sentence",
+    "t0": 9.25,
+    "t1": 12.49
+   }
+  ]
+ },
+ "PLN04_A": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "slt",
+  "delivery": {
+   "name": "neutral",
+   "f0_range_scale": 0.3,
+   "sentence_pause_s": 0.18,
+   "phrase_pause_s": 0.12,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 100,
+   "ceiling_hz": 400
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "Packing should begin approximately three weeks in advance,",
+    "kind": "phrase",
+    "t0": 0.15,
+    "t1": 3.128
+   },
+   {
+    "text": "starting with the items that are used least often.",
+    "kind": "sentence",
+    "t0": 3.248,
+    "t1": 5.72
+   },
+   {
+    "text": "Each box should be labeled with its contents and destination room.",
+    "kind": "sentence",
+    "t0": 5.9,
+    "t1": 9.573
+   },
+   {
+    "text": "Utilities and address changes should be arranged at least one week before the move.",
+    "kind": "sentence",
+    "t0": 9.753,
+    "t1": 13.849
+   }
+  ]
+ },
+ "PLN04_B": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "slt",
+  "delivery": {
+   "name": "expressive",
+   "f0_range_scale": 1.7,
+   "sentence_pause_s": 0.6,
+   "phrase_pause_s": 0.3,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 100,
+   "ceiling_hz": 400
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "Packing should begin approximately three weeks in advance,",
+    "kind": "phrase",
+    "t0": 0.15,
+    "t1": 3.128
+   },
+   {
+    "text": "starting with the items that are used least often.",
+    "kind": "sentence",
+    "t0": 3.428,
+    "t1": 5.9
+   },
+   {
+    "text": "Each box should be labeled with its contents and destination room.",
+    "kind": "sentence",
+    "t0": 6.5,
+    "t1": 10.173
+   },
+   {
+    "text": "Utilities and address changes should be arranged at least one week before the move.",
+    "kind": "sentence",
+    "t0": 10.773,
+    "t1": 14.869
+   }
+  ]
+ },
+ "PLN04_C": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "slt",
+  "delivery": {
+   "name": "neutral",
+   "f0_range_scale": 0.3,
+   "sentence_pause_s": 0.18,
+   "phrase_pause_s": 0.12,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 100,
+   "ceiling_hz": 400
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "Give yourself about three weeks,",
+    "kind": "phrase",
+    "t0": 0.15,
+    "t1": 1.898
+   },
+   {
+    "text": "and start packing the stuff you use least.",
+    "kind": "sentence",
+    "t0": 2.018,
+    "t1": 4.229
+   },
+   {
+    "text": "Label every box with what's in it and which room it goes to.",
+    "kind": "sentence",
+    "t0": 4.409,
+    "t1": 7.378
+   },
+   {
+    "text": "And sort out utilities and your address change at least a week before moving day.",
+    "kind": "sentence",
+    "t0": 7.558,
+    "t1": 11.694
+   }
+  ]
+ },
+ "PLN04_D": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "slt",
+  "delivery": {
+   "name": "expressive",
+   "f0_range_scale": 1.7,
+   "sentence_pause_s": 0.6,
+   "phrase_pause_s": 0.3,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 100,
+   "ceiling_hz": 400
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "Give yourself about three weeks,",
+    "kind": "phrase",
+    "t0": 0.15,
+    "t1": 1.898
+   },
+   {
+    "text": "and start packing the stuff you use least.",
+    "kind": "sentence",
+    "t0": 2.198,
+    "t1": 4.409
+   },
+   {
+    "text": "Label every box with what's in it and which room it goes to.",
+    "kind": "sentence",
+    "t0": 5.009,
+    "t1": 7.978
+   },
+   {
+    "text": "And sort out utilities and your address change at least a week before moving day.",
+    "kind": "sentence",
+    "t0": 8.578,
+    "t1": 12.714
+   }
+  ]
+ },
+ "PLN05_A": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "bdl",
+  "delivery": {
+   "name": "neutral",
+   "f0_range_scale": 0.3,
+   "sentence_pause_s": 0.18,
+   "phrase_pause_s": 0.12,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 60,
+   "ceiling_hz": 250
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "A sustainable plan consists of fifteen minutes of practice per day,",
+    "kind": "phrase",
+    "t0": 0.15,
+    "t1": 4.082
+   },
+   {
+    "text": "rather than long,",
+    "kind": "phrase",
+    "t0": 4.202,
+    "t1": 5.122
+   },
+   {
+    "text": "infrequent sessions.",
+    "kind": "sentence",
+    "t0": 5.242,
+    "t1": 6.596
+   },
+   {
+    "text": "A vocabulary application is useful for the daily review.",
+    "kind": "sentence",
+    "t0": 6.776,
+    "t1": 10.236
+   },
+   {
+    "text": "In addition,",
+    "kind": "phrase",
+    "t0": 10.416,
+    "t1": 11.041
+   },
+   {
+    "text": "one weekly conversation with a tutor or a fluent speaker is recommended,",
+    "kind": "phrase",
+    "t0": 11.161,
+    "t1": 15.273
+   },
+   {
+    "text": "to develop listening and speaking skills.",
+    "kind": "sentence",
+    "t0": 15.393,
+    "t1": 17.737
+   }
+  ]
+ },
+ "PLN05_B": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "bdl",
+  "delivery": {
+   "name": "expressive",
+   "f0_range_scale": 1.7,
+   "sentence_pause_s": 0.6,
+   "phrase_pause_s": 0.3,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 60,
+   "ceiling_hz": 250
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "A sustainable plan consists of fifteen minutes of practice per day,",
+    "kind": "phrase",
+    "t0": 0.15,
+    "t1": 4.082
+   },
+   {
+    "text": "rather than long,",
+    "kind": "phrase",
+    "t0": 4.381,
+    "t1": 5.302
+   },
+   {
+    "text": "infrequent sessions.",
+    "kind": "sentence",
+    "t0": 5.602,
+    "t1": 6.956
+   },
+   {
+    "text": "A vocabulary application is useful for the daily review.",
+    "kind": "sentence",
+    "t0": 7.556,
+    "t1": 11.016
+   },
+   {
+    "text": "In addition,",
+    "kind": "phrase",
+    "t0": 11.616,
+    "t1": 12.241
+   },
+   {
+    "text": "one weekly conversation with a tutor or a fluent speaker is recommended,",
+    "kind": "phrase",
+    "t0": 12.541,
+    "t1": 16.654
+   },
+   {
+    "text": "to develop listening and speaking skills.",
+    "kind": "sentence",
+    "t0": 16.954,
+    "t1": 19.298
+   }
+  ]
+ },
+ "PLN05_C": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "bdl",
+  "delivery": {
+   "name": "neutral",
+   "f0_range_scale": 0.3,
+   "sentence_pause_s": 0.18,
+   "phrase_pause_s": 0.12,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 60,
+   "ceiling_hz": 250
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "Aim for about fifteen minutes a day,",
+    "kind": "phrase",
+    "t0": 0.15,
+    "t1": 2.126
+   },
+   {
+    "text": "instead of long sessions once in a while.",
+    "kind": "sentence",
+    "t0": 2.246,
+    "t1": 4.616
+   },
+   {
+    "text": "A vocab app is great for the daily part.",
+    "kind": "sentence",
+    "t0": 4.796,
+    "t1": 6.996
+   },
+   {
+    "text": "Then try to have one real conversation a week,",
+    "kind": "phrase",
+    "t0": 7.176,
+    "t1": 9.593
+   },
+   {
+    "text": "with a tutor or a friend who speaks it,",
+    "kind": "phrase",
+    "t0": 9.713,
+    "t1": 11.585
+   },
+   {
+    "text": "so your listening and speaking keep up.",
+    "kind": "sentence",
+    "t0": 11.705,
+    "t1": 13.809
+   }
+  ]
+ },
+ "PLN05_D": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "bdl",
+  "delivery": {
+   "name": "expressive",
+   "f0_range_scale": 1.7,
+   "sentence_pause_s": 0.6,
+   "phrase_pause_s": 0.3,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 60,
+   "ceiling_hz": 250
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "Aim for about fifteen minutes a day,",
+    "kind": "phrase",
+    "t0": 0.15,
+    "t1": 2.126
+   },
+   {
+    "text": "instead of long sessions once in a while.",
+    "kind": "sentence",
+    "t0": 2.426,
+    "t1": 4.796
+   },
+   {
+    "text": "A vocab app is great for the daily part.",
+    "kind": "sentence",
+    "t0": 5.396,
+    "t1": 7.596
+   },
+   {
+    "text": "Then try to have one real conversation a week,",
+    "kind": "phrase",
+    "t0": 8.196,
+    "t1": 10.613
+   },
+   {
+    "text": "with a tutor or a friend who speaks it,",
+    "kind": "phrase",
+    "t0": 10.913,
+    "t1": 12.785
+   },
+   {
+    "text": "so your listening and speaking keep up.",
+    "kind": "sentence",
+    "t0": 13.085,
+    "t1": 15.189
+   }
+  ]
+ },
+ "PLN06_A": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "clb",
+  "delivery": {
+   "name": "neutral",
+   "f0_range_scale": 0.3,
+   "sentence_pause_s": 0.18,
+   "phrase_pause_s": 0.12,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 100,
+   "ceiling_hz": 400
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "A menu with one main dish that can be prepared in advance is recommended,",
+    "kind": "phrase",
+    "t0": 0.15,
+    "t1": 4.446
+   },
+   {
+    "text": "so that attention can remain on the guests.",
+    "kind": "sentence",
+    "t0": 4.566,
+    "t1": 7.182
+   },
+   {
+    "text": "Dietary restrictions should be confirmed with each guest beforehand.",
+    "kind": "sentence",
+    "t0": 7.362,
+    "t1": 11.69
+   },
+   {
+    "text": "Setting the table the evening before reduces the work required on the day.",
+    "kind": "sentence",
+    "t0": 11.87,
+    "t1": 16.19
+   }
+  ]
+ },
+ "PLN06_B": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "clb",
+  "delivery": {
+   "name": "expressive",
+   "f0_range_scale": 1.7,
+   "sentence_pause_s": 0.6,
+   "phrase_pause_s": 0.3,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 100,
+   "ceiling_hz": 400
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "A menu with one main dish that can be prepared in advance is recommended,",
+    "kind": "phrase",
+    "t0": 0.15,
+    "t1": 4.446
+   },
+   {
+    "text": "so that attention can remain on the guests.",
+    "kind": "sentence",
+    "t0": 4.746,
+    "t1": 7.362
+   },
+   {
+    "text": "Dietary restrictions should be confirmed with each guest beforehand.",
+    "kind": "sentence",
+    "t0": 7.962,
+    "t1": 12.29
+   },
+   {
+    "text": "Setting the table the evening before reduces the work required on the day.",
+    "kind": "sentence",
+    "t0": 12.89,
+    "t1": 17.21
+   }
+  ]
+ },
+ "PLN06_C": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "clb",
+  "delivery": {
+   "name": "neutral",
+   "f0_range_scale": 0.3,
+   "sentence_pause_s": 0.18,
+   "phrase_pause_s": 0.12,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 100,
+   "ceiling_hz": 400
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "Go for one main dish you can make ahead,",
+    "kind": "phrase",
+    "t0": 0.15,
+    "t1": 2.398
+   },
+   {
+    "text": "so you're with your guests instead of stuck in the kitchen.",
+    "kind": "sentence",
+    "t0": 2.518,
+    "t1": 5.71
+   },
+   {
+    "text": "Check with everyone about dietary restrictions beforehand.",
+    "kind": "sentence",
+    "t0": 5.89,
+    "t1": 9.826
+   },
+   {
+    "text": "And set the table the night before,",
+    "kind": "phrase",
+    "t0": 10.006,
+    "t1": 11.95
+   },
+   {
+    "text": "which makes the day itself way calmer.",
+    "kind": "sentence",
+    "t0": 12.07,
+    "t1": 14.486
+   }
+  ]
+ },
+ "PLN06_D": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "clb",
+  "delivery": {
+   "name": "expressive",
+   "f0_range_scale": 1.7,
+   "sentence_pause_s": 0.6,
+   "phrase_pause_s": 0.3,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 100,
+   "ceiling_hz": 400
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "Go for one main dish you can make ahead,",
+    "kind": "phrase",
+    "t0": 0.15,
+    "t1": 2.398
+   },
+   {
+    "text": "so you're with your guests instead of stuck in the kitchen.",
+    "kind": "sentence",
+    "t0": 2.698,
+    "t1": 5.89
+   },
+   {
+    "text": "Check with everyone about dietary restrictions beforehand.",
+    "kind": "sentence",
+    "t0": 6.49,
+    "t1": 10.426
+   },
+   {
+    "text": "And set the table the night before,",
+    "kind": "phrase",
+    "t0": 11.026,
+    "t1": 12.97
+   },
+   {
+    "text": "which makes the day itself way calmer.",
+    "kind": "sentence",
+    "t0": 13.27,
+    "t1": 15.686
+   }
+  ]
+ },
+ "TRB01_A": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "clb",
+  "delivery": {
+   "name": "neutral",
+   "f0_range_scale": 0.3,
+   "sentence_pause_s": 0.18,
+   "phrase_pause_s": 0.12,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 100,
+   "ceiling_hz": 400
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "The router should first be restarted,",
+    "kind": "phrase",
+    "t0": 0.15,
+    "t1": 2.278
+   },
+   {
+    "text": "as this resolves many intermittent connection problems.",
+    "kind": "sentence",
+    "t0": 2.398,
+    "t1": 5.862
+   },
+   {
+    "text": "If the issue persists,",
+    "kind": "phrase",
+    "t0": 6.042,
+    "t1": 7.586
+   },
+   {
+    "text": "the network adapter driver should be updated.",
+    "kind": "sentence",
+    "t0": 7.706,
+    "t1": 10.418
+   },
+   {
+    "text": "It would also be useful to determine whether other devices experience the same disconnections.",
+    "kind": "sentence",
+    "t0": 10.598,
+    "t1": 16.414
+   }
+  ]
+ },
+ "TRB01_B": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "clb",
+  "delivery": {
+   "name": "expressive",
+   "f0_range_scale": 1.7,
+   "sentence_pause_s": 0.6,
+   "phrase_pause_s": 0.3,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 100,
+   "ceiling_hz": 400
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "The router should first be restarted,",
+    "kind": "phrase",
+    "t0": 0.15,
+    "t1": 2.278
+   },
+   {
+    "text": "as this resolves many intermittent connection problems.",
+    "kind": "sentence",
+    "t0": 2.578,
+    "t1": 6.042
+   },
+   {
+    "text": "If the issue persists,",
+    "kind": "phrase",
+    "t0": 6.642,
+    "t1": 8.186
+   },
+   {
+    "text": "the network adapter driver should be updated.",
+    "kind": "sentence",
+    "t0": 8.486,
+    "t1": 11.198
+   },
+   {
+    "text": "It would also be useful to determine whether other devices experience the same disconnections.",
+    "kind": "sentence",
+    "t0": 11.798,
+    "t1": 17.614
+   }
+  ]
+ },
+ "TRB01_C": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "clb",
+  "delivery": {
+   "name": "neutral",
+   "f0_range_scale": 0.3,
+   "sentence_pause_s": 0.18,
+   "phrase_pause_s": 0.12,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 100,
+   "ceiling_hz": 400
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "Let's start by restarting the router,",
+    "kind": "phrase",
+    "t0": 0.15,
+    "t1": 2.414
+   },
+   {
+    "text": "since that fixes a lot of these on-and-off drops.",
+    "kind": "sentence",
+    "t0": 2.534,
+    "t1": 5.63
+   },
+   {
+    "text": "If it keeps happening,",
+    "kind": "phrase",
+    "t0": 5.81,
+    "t1": 7.162
+   },
+   {
+    "text": "update your network adapter driver.",
+    "kind": "sentence",
+    "t0": 7.282,
+    "t1": 9.716
+   },
+   {
+    "text": "Also,",
+    "kind": "phrase",
+    "t0": 9.896,
+    "t1": 10.464
+   },
+   {
+    "text": "are other devices dropping too,",
+    "kind": "phrase",
+    "t0": 10.584,
+    "t1": 12.488
+   },
+   {
+    "text": "or is it just your computer?",
+    "kind": "sentence",
+    "t0": 12.608,
+    "t1": 14.416
+   }
+  ]
+ },
+ "TRB01_D": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "clb",
+  "delivery": {
+   "name": "expressive",
+   "f0_range_scale": 1.7,
+   "sentence_pause_s": 0.6,
+   "phrase_pause_s": 0.3,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 100,
+   "ceiling_hz": 400
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "Let's start by restarting the router,",
+    "kind": "phrase",
+    "t0": 0.15,
+    "t1": 2.414
+   },
+   {
+    "text": "since that fixes a lot of these on-and-off drops.",
+    "kind": "sentence",
+    "t0": 2.714,
+    "t1": 5.81
+   },
+   {
+    "text": "If it keeps happening,",
+    "kind": "phrase",
+    "t0": 6.41,
+    "t1": 7.762
+   },
+   {
+    "text": "update your network adapter driver.",
+    "kind": "sentence",
+    "t0": 8.062,
+    "t1": 10.496
+   },
+   {
+    "text": "Also,",
+    "kind": "phrase",
+    "t0": 11.096,
+    "t1": 11.664
+   },
+   {
+    "text": "are other devices dropping too,",
+    "kind": "phrase",
+    "t0": 11.964,
+    "t1": 13.868
+   },
+   {
+    "text": "or is it just your computer?",
+    "kind": "sentence",
+    "t0": 14.168,
+    "t1": 15.976
+   }
+  ]
+ },
+ "TRB02_A": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "alan",
+  "delivery": {
+   "name": "neutral",
+   "f0_range_scale": 0.3,
+   "sentence_pause_s": 0.18,
+   "phrase_pause_s": 0.12,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 60,
+   "ceiling_hz": 250
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "The battery settings should be reviewed to identify which applications consume the most power.",
+    "kind": "sentence",
+    "t0": 0.15,
+    "t1": 4.902
+   },
+   {
+    "text": "Applications that refresh in the background can be restricted.",
+    "kind": "sentence",
+    "t0": 5.082,
+    "t1": 8.396
+   },
+   {
+    "text": "If the phone is more than two years old,",
+    "kind": "phrase",
+    "t0": 8.575,
+    "t1": 10.595
+   },
+   {
+    "text": "the battery capacity may have declined,",
+    "kind": "phrase",
+    "t0": 10.715,
+    "t1": 12.883
+   },
+   {
+    "text": "and replacement may be required.",
+    "kind": "sentence",
+    "t0": 13.003,
+    "t1": 14.916
+   }
+  ]
+ },
+ "TRB02_B": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "alan",
+  "delivery": {
+   "name": "expressive",
+   "f0_range_scale": 1.7,
+   "sentence_pause_s": 0.6,
+   "phrase_pause_s": 0.3,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 60,
+   "ceiling_hz": 250
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "The battery settings should be reviewed to identify which applications consume the most power.",
+    "kind": "sentence",
+    "t0": 0.15,
+    "t1": 4.902
+   },
+   {
+    "text": "Applications that refresh in the background can be restricted.",
+    "kind": "sentence",
+    "t0": 5.502,
+    "t1": 8.816
+   },
+   {
+    "text": "If the phone is more than two years old,",
+    "kind": "phrase",
+    "t0": 9.415,
+    "t1": 11.435
+   },
+   {
+    "text": "the battery capacity may have declined,",
+    "kind": "phrase",
+    "t0": 11.735,
+    "t1": 13.903
+   },
+   {
+    "text": "and replacement may be required.",
+    "kind": "sentence",
+    "t0": 14.203,
+    "t1": 16.116
+   }
+  ]
+ },
+ "TRB02_C": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "alan",
+  "delivery": {
+   "name": "neutral",
+   "f0_range_scale": 0.3,
+   "sentence_pause_s": 0.18,
+   "phrase_pause_s": 0.12,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 60,
+   "ceiling_hz": 250
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "First,",
+    "kind": "phrase",
+    "t0": 0.15,
+    "t1": 0.67
+   },
+   {
+    "text": "check your battery settings to see which apps are eating the most power.",
+    "kind": "sentence",
+    "t0": 0.79,
+    "t1": 4.078
+   },
+   {
+    "text": "You can stop apps from refreshing in the background.",
+    "kind": "sentence",
+    "t0": 4.258,
+    "t1": 7.018
+   },
+   {
+    "text": "And if the phone's more than two years old,",
+    "kind": "phrase",
+    "t0": 7.198,
+    "t1": 9.274
+   },
+   {
+    "text": "the battery itself might just be wearing out and need replacing.",
+    "kind": "sentence",
+    "t0": 9.394,
+    "t1": 12.69
+   }
+  ]
+ },
+ "TRB02_D": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "alan",
+  "delivery": {
+   "name": "expressive",
+   "f0_range_scale": 1.7,
+   "sentence_pause_s": 0.6,
+   "phrase_pause_s": 0.3,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 60,
+   "ceiling_hz": 250
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "First,",
+    "kind": "phrase",
+    "t0": 0.15,
+    "t1": 0.67
+   },
+   {
+    "text": "check your battery settings to see which apps are eating the most power.",
+    "kind": "sentence",
+    "t0": 0.97,
+    "t1": 4.258
+   },
+   {
+    "text": "You can stop apps from refreshing in the background.",
+    "kind": "sentence",
+    "t0": 4.858,
+    "t1": 7.618
+   },
+   {
+    "text": "And if the phone's more than two years old,",
+    "kind": "phrase",
+    "t0": 8.218,
+    "t1": 10.294
+   },
+   {
+    "text": "the battery itself might just be wearing out and need replacing.",
+    "kind": "sentence",
+    "t0": 10.594,
+    "t1": 13.89
+   }
+  ]
+ },
+ "TRB03_A": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "slt",
+  "delivery": {
+   "name": "neutral",
+   "f0_range_scale": 0.3,
+   "sentence_pause_s": 0.18,
+   "phrase_pause_s": 0.12,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 100,
+   "ceiling_hz": 400
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "The print queue should be cleared,",
+    "kind": "phrase",
+    "t0": 0.15,
+    "t1": 1.654
+   },
+   {
+    "text": "as a stalled job can block subsequent documents.",
+    "kind": "sentence",
+    "t0": 1.774,
+    "t1": 4.619
+   },
+   {
+    "text": "The printer should then be switched off and on again.",
+    "kind": "sentence",
+    "t0": 4.799,
+    "t1": 7.095
+   },
+   {
+    "text": "If the problem continues,",
+    "kind": "phrase",
+    "t0": 7.275,
+    "t1": 8.831
+   },
+   {
+    "text": "it should be confirmed that the correct printer is selected as the default device.",
+    "kind": "sentence",
+    "t0": 8.951,
+    "t1": 12.946
+   }
+  ]
+ },
+ "TRB03_B": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "slt",
+  "delivery": {
+   "name": "expressive",
+   "f0_range_scale": 1.7,
+   "sentence_pause_s": 0.6,
+   "phrase_pause_s": 0.3,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 100,
+   "ceiling_hz": 400
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "The print queue should be cleared,",
+    "kind": "phrase",
+    "t0": 0.15,
+    "t1": 1.654
+   },
+   {
+    "text": "as a stalled job can block subsequent documents.",
+    "kind": "sentence",
+    "t0": 1.954,
+    "t1": 4.799
+   },
+   {
+    "text": "The printer should then be switched off and on again.",
+    "kind": "sentence",
+    "t0": 5.399,
+    "t1": 7.695
+   },
+   {
+    "text": "If the problem continues,",
+    "kind": "phrase",
+    "t0": 8.295,
+    "t1": 9.851
+   },
+   {
+    "text": "it should be confirmed that the correct printer is selected as the default device.",
+    "kind": "sentence",
+    "t0": 10.151,
+    "t1": 14.146
+   }
+  ]
+ },
+ "TRB03_C": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "slt",
+  "delivery": {
+   "name": "neutral",
+   "f0_range_scale": 0.3,
+   "sentence_pause_s": 0.18,
+   "phrase_pause_s": 0.12,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 100,
+   "ceiling_hz": 400
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "Clear out the print queue first,",
+    "kind": "phrase",
+    "t0": 0.15,
+    "t1": 1.542
+   },
+   {
+    "text": "because one stuck job can hold up everything behind it.",
+    "kind": "sentence",
+    "t0": 1.662,
+    "t1": 4.694
+   },
+   {
+    "text": "Then turn the printer off and back on.",
+    "kind": "sentence",
+    "t0": 4.874,
+    "t1": 6.722
+   },
+   {
+    "text": "If it still won't print,",
+    "kind": "phrase",
+    "t0": 6.902,
+    "t1": 8.152
+   },
+   {
+    "text": "double-check that the right printer is set as your default.",
+    "kind": "sentence",
+    "t0": 8.272,
+    "t1": 11.032
+   }
+  ]
+ },
+ "TRB03_D": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "slt",
+  "delivery": {
+   "name": "expressive",
+   "f0_range_scale": 1.7,
+   "sentence_pause_s": 0.6,
+   "phrase_pause_s": 0.3,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 100,
+   "ceiling_hz": 400
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "Clear out the print queue first,",
+    "kind": "phrase",
+    "t0": 0.15,
+    "t1": 1.542
+   },
+   {
+    "text": "because one stuck job can hold up everything behind it.",
+    "kind": "sentence",
+    "t0": 1.842,
+    "t1": 4.874
+   },
+   {
+    "text": "Then turn the printer off and back on.",
+    "kind": "sentence",
+    "t0": 5.474,
+    "t1": 7.322
+   },
+   {
+    "text": "If it still won't print,",
+    "kind": "phrase",
+    "t0": 7.922,
+    "t1": 9.172
+   },
+   {
+    "text": "double-check that the right printer is set as your default.",
+    "kind": "sentence",
+    "t0": 9.472,
+    "t1": 12.232
+   }
+  ]
+ },
+ "TRB04_A": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "bdl",
+  "delivery": {
+   "name": "neutral",
+   "f0_range_scale": 0.3,
+   "sentence_pause_s": 0.18,
+   "phrase_pause_s": 0.12,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 60,
+   "ceiling_hz": 250
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "Other applications and devices that use the internet connection should be closed or paused during calls.",
+    "kind": "sentence",
+    "t0": 0.15,
+    "t1": 5.728
+   },
+   {
+    "text": "A wired connection is generally more stable than Wi-Fi.",
+    "kind": "sentence",
+    "t0": 5.907,
+    "t1": 9.095
+   },
+   {
+    "text": "Disabling incoming video can also reduce the bandwidth required.",
+    "kind": "sentence",
+    "t0": 9.274,
+    "t1": 13.162
+   }
+  ]
+ },
+ "TRB04_B": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "bdl",
+  "delivery": {
+   "name": "expressive",
+   "f0_range_scale": 1.7,
+   "sentence_pause_s": 0.6,
+   "phrase_pause_s": 0.3,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 60,
+   "ceiling_hz": 250
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "Other applications and devices that use the internet connection should be closed or paused during calls.",
+    "kind": "sentence",
+    "t0": 0.15,
+    "t1": 5.728
+   },
+   {
+    "text": "A wired connection is generally more stable than Wi-Fi.",
+    "kind": "sentence",
+    "t0": 6.327,
+    "t1": 9.514
+   },
+   {
+    "text": "Disabling incoming video can also reduce the bandwidth required.",
+    "kind": "sentence",
+    "t0": 10.114,
+    "t1": 14.002
+   }
+  ]
+ },
+ "TRB04_C": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "bdl",
+  "delivery": {
+   "name": "neutral",
+   "f0_range_scale": 0.3,
+   "sentence_pause_s": 0.18,
+   "phrase_pause_s": 0.12,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 60,
+   "ceiling_hz": 250
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "Try closing other apps,",
+    "kind": "phrase",
+    "t0": 0.15,
+    "t1": 1.558
+   },
+   {
+    "text": "and pausing anything else that's using your internet during the call.",
+    "kind": "sentence",
+    "t0": 1.678,
+    "t1": 5.297
+   },
+   {
+    "text": "If you can plug in with a cable,",
+    "kind": "phrase",
+    "t0": 5.477,
+    "t1": 7.12
+   },
+   {
+    "text": "that's usually steadier than Wi-Fi.",
+    "kind": "sentence",
+    "t0": 7.24,
+    "t1": 9.264
+   },
+   {
+    "text": "Turning off incoming video helps too,",
+    "kind": "phrase",
+    "t0": 9.444,
+    "t1": 11.636
+   },
+   {
+    "text": "since it cuts down how much bandwidth you need.",
+    "kind": "sentence",
+    "t0": 11.756,
+    "t1": 14.268
+   }
+  ]
+ },
+ "TRB04_D": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "bdl",
+  "delivery": {
+   "name": "expressive",
+   "f0_range_scale": 1.7,
+   "sentence_pause_s": 0.6,
+   "phrase_pause_s": 0.3,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 60,
+   "ceiling_hz": 250
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "Try closing other apps,",
+    "kind": "phrase",
+    "t0": 0.15,
+    "t1": 1.558
+   },
+   {
+    "text": "and pausing anything else that's using your internet during the call.",
+    "kind": "sentence",
+    "t0": 1.858,
+    "t1": 5.478
+   },
+   {
+    "text": "If you can plug in with a cable,",
+    "kind": "phrase",
+    "t0": 6.077,
+    "t1": 7.72
+   },
+   {
+    "text": "that's usually steadier than Wi-Fi.",
+    "kind": "sentence",
+    "t0": 8.02,
+    "t1": 10.044
+   },
+   {
+    "text": "Turning off incoming video helps too,",
+    "kind": "phrase",
+    "t0": 10.644,
+    "t1": 12.836
+   },
+   {
+    "text": "since it cuts down how much bandwidth you need.",
+    "kind": "sentence",
+    "t0": 13.136,
+    "t1": 15.648
+   }
+  ]
+ },
+ "TRB05_A": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "clb",
+  "delivery": {
+   "name": "neutral",
+   "f0_range_scale": 0.3,
+   "sentence_pause_s": 0.18,
+   "phrase_pause_s": 0.12,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 100,
+   "ceiling_hz": 400
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "The type of error indicates the cause.",
+    "kind": "sentence",
+    "t0": 0.15,
+    "t1": 2.358
+   },
+   {
+    "text": "A reference error usually means that a referenced cell has been deleted,",
+    "kind": "phrase",
+    "t0": 2.538,
+    "t1": 6.97
+   },
+   {
+    "text": "whereas a value error suggests that text is being used in a calculation.",
+    "kind": "sentence",
+    "t0": 7.09,
+    "t1": 11.986
+   },
+   {
+    "text": "Inspecting the cells used by the formula is the most efficient first step.",
+    "kind": "sentence",
+    "t0": 12.166,
+    "t1": 16.846
+   }
+  ]
+ },
+ "TRB05_B": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "clb",
+  "delivery": {
+   "name": "expressive",
+   "f0_range_scale": 1.7,
+   "sentence_pause_s": 0.6,
+   "phrase_pause_s": 0.3,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 100,
+   "ceiling_hz": 400
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "The type of error indicates the cause.",
+    "kind": "sentence",
+    "t0": 0.15,
+    "t1": 2.358
+   },
+   {
+    "text": "A reference error usually means that a referenced cell has been deleted,",
+    "kind": "phrase",
+    "t0": 2.958,
+    "t1": 7.39
+   },
+   {
+    "text": "whereas a value error suggests that text is being used in a calculation.",
+    "kind": "sentence",
+    "t0": 7.69,
+    "t1": 12.586
+   },
+   {
+    "text": "Inspecting the cells used by the formula is the most efficient first step.",
+    "kind": "sentence",
+    "t0": 13.186,
+    "t1": 17.866
+   }
+  ]
+ },
+ "TRB05_C": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "clb",
+  "delivery": {
+   "name": "neutral",
+   "f0_range_scale": 0.3,
+   "sentence_pause_s": 0.18,
+   "phrase_pause_s": 0.12,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 100,
+   "ceiling_hz": 400
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "The kind of error tells you a lot.",
+    "kind": "sentence",
+    "t0": 0.15,
+    "t1": 2.078
+   },
+   {
+    "text": "A reference error usually means a cell it points to got deleted,",
+    "kind": "phrase",
+    "t0": 2.258,
+    "t1": 6.434
+   },
+   {
+    "text": "and a value error usually means there's text mixed into the math.",
+    "kind": "sentence",
+    "t0": 6.554,
+    "t1": 10.442
+   },
+   {
+    "text": "Clicking through the cells the formula uses is the quickest way to find it.",
+    "kind": "sentence",
+    "t0": 10.622,
+    "t1": 14.926
+   }
+  ]
+ },
+ "TRB05_D": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "clb",
+  "delivery": {
+   "name": "expressive",
+   "f0_range_scale": 1.7,
+   "sentence_pause_s": 0.6,
+   "phrase_pause_s": 0.3,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 100,
+   "ceiling_hz": 400
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "The kind of error tells you a lot.",
+    "kind": "sentence",
+    "t0": 0.15,
+    "t1": 2.078
+   },
+   {
+    "text": "A reference error usually means a cell it points to got deleted,",
+    "kind": "phrase",
+    "t0": 2.678,
+    "t1": 6.854
+   },
+   {
+    "text": "and a value error usually means there's text mixed into the math.",
+    "kind": "sentence",
+    "t0": 7.154,
+    "t1": 11.042
+   },
+   {
+    "text": "Clicking through the cells the formula uses is the quickest way to find it.",
+    "kind": "sentence",
+    "t0": 11.642,
+    "t1": 15.946
+   }
+  ]
+ },
+ "TRB06_A": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "alan",
+  "delivery": {
+   "name": "neutral",
+   "f0_range_scale": 0.3,
+   "sentence_pause_s": 0.18,
+   "phrase_pause_s": 0.12,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 60,
+   "ceiling_hz": 250
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "A continuously loud fan usually indicates high processor activity or an accumulation of dust.",
+    "kind": "sentence",
+    "t0": 0.15,
+    "t1": 5.878
+   },
+   {
+    "text": "The task manager can be used to identify programs that consume excessive resources.",
+    "kind": "sentence",
+    "t0": 6.058,
+    "t1": 11.002
+   },
+   {
+    "text": "Cleaning the air vents with compressed air may also improve airflow.",
+    "kind": "sentence",
+    "t0": 11.182,
+    "t1": 14.582
+   }
+  ]
+ },
+ "TRB06_B": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "alan",
+  "delivery": {
+   "name": "expressive",
+   "f0_range_scale": 1.7,
+   "sentence_pause_s": 0.6,
+   "phrase_pause_s": 0.3,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 60,
+   "ceiling_hz": 250
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "A continuously loud fan usually indicates high processor activity or an accumulation of dust.",
+    "kind": "sentence",
+    "t0": 0.15,
+    "t1": 5.878
+   },
+   {
+    "text": "The task manager can be used to identify programs that consume excessive resources.",
+    "kind": "sentence",
+    "t0": 6.478,
+    "t1": 11.422
+   },
+   {
+    "text": "Cleaning the air vents with compressed air may also improve airflow.",
+    "kind": "sentence",
+    "t0": 12.022,
+    "t1": 15.422
+   }
+  ]
+ },
+ "TRB06_C": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "alan",
+  "delivery": {
+   "name": "neutral",
+   "f0_range_scale": 0.3,
+   "sentence_pause_s": 0.18,
+   "phrase_pause_s": 0.12,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 60,
+   "ceiling_hz": 250
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "A fan that's always loud usually means either something's working the processor hard,",
+    "kind": "phrase",
+    "t0": 0.15,
+    "t1": 4.609
+   },
+   {
+    "text": "or there's dust built up.",
+    "kind": "sentence",
+    "t0": 4.729,
+    "t1": 6.003
+   },
+   {
+    "text": "Open the task manager to see if a program is hogging resources.",
+    "kind": "sentence",
+    "t0": 6.183,
+    "t1": 9.819
+   },
+   {
+    "text": "And a quick blast of compressed air in the vents can help it breathe.",
+    "kind": "sentence",
+    "t0": 9.998,
+    "t1": 13.497
+   }
+  ]
+ },
+ "TRB06_D": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "alan",
+  "delivery": {
+   "name": "expressive",
+   "f0_range_scale": 1.7,
+   "sentence_pause_s": 0.6,
+   "phrase_pause_s": 0.3,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 60,
+   "ceiling_hz": 250
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "A fan that's always loud usually means either something's working the processor hard,",
+    "kind": "phrase",
+    "t0": 0.15,
+    "t1": 4.609
+   },
+   {
+    "text": "or there's dust built up.",
+    "kind": "sentence",
+    "t0": 4.909,
+    "t1": 6.183
+   },
+   {
+    "text": "Open the task manager to see if a program is hogging resources.",
+    "kind": "sentence",
+    "t0": 6.782,
+    "t1": 10.418
+   },
+   {
+    "text": "And a quick blast of compressed air in the vents can help it breathe.",
+    "kind": "sentence",
+    "t0": 11.018,
+    "t1": 14.517
+   }
+  ]
+ },
+ "UNC01_A": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "alan",
+  "delivery": {
+   "name": "neutral",
+   "f0_range_scale": 0.3,
+   "sentence_pause_s": 0.18,
+   "phrase_pause_s": 0.12,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 60,
+   "ceiling_hz": 250
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "The decision depends on how soon the laptop is needed.",
+    "kind": "sentence",
+    "t0": 0.15,
+    "t1": 2.918
+   },
+   {
+    "text": "If current work is being disrupted,",
+    "kind": "phrase",
+    "t0": 3.098,
+    "t1": 5.034
+   },
+   {
+    "text": "the cheaper option may be justified.",
+    "kind": "sentence",
+    "t0": 5.154,
+    "t1": 7.09
+   },
+   {
+    "text": "If the existing device remains usable for several months,",
+    "kind": "phrase",
+    "t0": 7.27,
+    "t1": 10.558
+   },
+   {
+    "text": "saving for a better model is likely to provide greater value in the long term.",
+    "kind": "sentence",
+    "t0": 10.678,
+    "t1": 14.854
+   }
+  ]
+ },
+ "UNC01_B": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "alan",
+  "delivery": {
+   "name": "expressive",
+   "f0_range_scale": 1.7,
+   "sentence_pause_s": 0.6,
+   "phrase_pause_s": 0.3,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 60,
+   "ceiling_hz": 250
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "The decision depends on how soon the laptop is needed.",
+    "kind": "sentence",
+    "t0": 0.15,
+    "t1": 2.918
+   },
+   {
+    "text": "If current work is being disrupted,",
+    "kind": "phrase",
+    "t0": 3.518,
+    "t1": 5.454
+   },
+   {
+    "text": "the cheaper option may be justified.",
+    "kind": "sentence",
+    "t0": 5.754,
+    "t1": 7.69
+   },
+   {
+    "text": "If the existing device remains usable for several months,",
+    "kind": "phrase",
+    "t0": 8.29,
+    "t1": 11.578
+   },
+   {
+    "text": "saving for a better model is likely to provide greater value in the long term.",
+    "kind": "sentence",
+    "t0": 11.878,
+    "t1": 16.054
+   }
+  ]
+ },
+ "UNC01_C": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "alan",
+  "delivery": {
+   "name": "neutral",
+   "f0_range_scale": 0.3,
+   "sentence_pause_s": 0.18,
+   "phrase_pause_s": 0.12,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 60,
+   "ceiling_hz": 250
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "It really comes down to how soon you need it.",
+    "kind": "sentence",
+    "t0": 0.15,
+    "t1": 2.442
+   },
+   {
+    "text": "If your current one's getting in the way of your work,",
+    "kind": "phrase",
+    "t0": 2.622,
+    "t1": 5.272
+   },
+   {
+    "text": "the cheaper laptop could make sense.",
+    "kind": "sentence",
+    "t0": 5.392,
+    "t1": 7.393
+   },
+   {
+    "text": "But if yours can hang on for a few more months,",
+    "kind": "phrase",
+    "t0": 7.572,
+    "t1": 10.117
+   },
+   {
+    "text": "saving up will probably pay off in the long run.",
+    "kind": "sentence",
+    "t0": 10.237,
+    "t1": 12.725
+   }
+  ]
+ },
+ "UNC01_D": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "alan",
+  "delivery": {
+   "name": "expressive",
+   "f0_range_scale": 1.7,
+   "sentence_pause_s": 0.6,
+   "phrase_pause_s": 0.3,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 60,
+   "ceiling_hz": 250
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "It really comes down to how soon you need it.",
+    "kind": "sentence",
+    "t0": 0.15,
+    "t1": 2.442
+   },
+   {
+    "text": "If your current one's getting in the way of your work,",
+    "kind": "phrase",
+    "t0": 3.042,
+    "t1": 5.692
+   },
+   {
+    "text": "the cheaper laptop could make sense.",
+    "kind": "sentence",
+    "t0": 5.992,
+    "t1": 7.992
+   },
+   {
+    "text": "But if yours can hang on for a few more months,",
+    "kind": "phrase",
+    "t0": 8.592,
+    "t1": 11.137
+   },
+   {
+    "text": "saving up will probably pay off in the long run.",
+    "kind": "sentence",
+    "t0": 11.437,
+    "t1": 13.925
+   }
+  ]
+ },
+ "UNC02_A": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "slt",
+  "delivery": {
+   "name": "neutral",
+   "f0_range_scale": 0.3,
+   "sentence_pause_s": 0.18,
+   "phrase_pause_s": 0.12,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 100,
+   "ceiling_hz": 400
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "Either language is a reasonable starting point,",
+    "kind": "phrase",
+    "t0": 0.15,
+    "t1": 2.641
+   },
+   {
+    "text": "and the choice should depend on the intended goals.",
+    "kind": "sentence",
+    "t0": 2.761,
+    "t1": 5.337
+   },
+   {
+    "text": "JavaScript is more directly useful for building websites.",
+    "kind": "sentence",
+    "t0": 5.517,
+    "t1": 8.855
+   },
+   {
+    "text": "Python is generally preferred for data analysis and automation.",
+    "kind": "sentence",
+    "t0": 9.035,
+    "t1": 12.643
+   },
+   {
+    "text": "It is always possible to learn the other language later.",
+    "kind": "sentence",
+    "t0": 12.823,
+    "t1": 15.913
+   }
+  ]
+ },
+ "UNC02_B": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "slt",
+  "delivery": {
+   "name": "expressive",
+   "f0_range_scale": 1.7,
+   "sentence_pause_s": 0.6,
+   "phrase_pause_s": 0.3,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 100,
+   "ceiling_hz": 400
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "Either language is a reasonable starting point,",
+    "kind": "phrase",
+    "t0": 0.15,
+    "t1": 2.641
+   },
+   {
+    "text": "and the choice should depend on the intended goals.",
+    "kind": "sentence",
+    "t0": 2.941,
+    "t1": 5.517
+   },
+   {
+    "text": "JavaScript is more directly useful for building websites.",
+    "kind": "sentence",
+    "t0": 6.117,
+    "t1": 9.455
+   },
+   {
+    "text": "Python is generally preferred for data analysis and automation.",
+    "kind": "sentence",
+    "t0": 10.055,
+    "t1": 13.663
+   },
+   {
+    "text": "It is always possible to learn the other language later.",
+    "kind": "sentence",
+    "t0": 14.263,
+    "t1": 17.353
+   }
+  ]
+ },
+ "UNC02_C": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "slt",
+  "delivery": {
+   "name": "neutral",
+   "f0_range_scale": 0.3,
+   "sentence_pause_s": 0.18,
+   "phrase_pause_s": 0.12,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 100,
+   "ceiling_hz": 400
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "Honestly,",
+    "kind": "phrase",
+    "t0": 0.15,
+    "t1": 0.806
+   },
+   {
+    "text": "either one's a fine place to start,",
+    "kind": "phrase",
+    "t0": 0.926,
+    "t1": 2.832
+   },
+   {
+    "text": "so it depends on what you want to do.",
+    "kind": "sentence",
+    "t0": 2.952,
+    "t1": 5.008
+   },
+   {
+    "text": "If it's websites,",
+    "kind": "phrase",
+    "t0": 5.188,
+    "t1": 6.198
+   },
+   {
+    "text": "JavaScript gets you there faster.",
+    "kind": "sentence",
+    "t0": 6.318,
+    "t1": 8.303
+   },
+   {
+    "text": "If it's data or automating stuff,",
+    "kind": "phrase",
+    "t0": 8.483,
+    "t1": 10.181
+   },
+   {
+    "text": "Python's usually the pick.",
+    "kind": "sentence",
+    "t0": 10.301,
+    "t1": 11.749
+   },
+   {
+    "text": "And you can always learn the other one later.",
+    "kind": "sentence",
+    "t0": 11.929,
+    "t1": 14.196
+   }
+  ]
+ },
+ "UNC02_D": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "slt",
+  "delivery": {
+   "name": "expressive",
+   "f0_range_scale": 1.7,
+   "sentence_pause_s": 0.6,
+   "phrase_pause_s": 0.3,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 100,
+   "ceiling_hz": 400
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "Honestly,",
+    "kind": "phrase",
+    "t0": 0.15,
+    "t1": 0.806
+   },
+   {
+    "text": "either one's a fine place to start,",
+    "kind": "phrase",
+    "t0": 1.106,
+    "t1": 3.012
+   },
+   {
+    "text": "so it depends on what you want to do.",
+    "kind": "sentence",
+    "t0": 3.312,
+    "t1": 5.369
+   },
+   {
+    "text": "If it's websites,",
+    "kind": "phrase",
+    "t0": 5.968,
+    "t1": 6.978
+   },
+   {
+    "text": "JavaScript gets you there faster.",
+    "kind": "sentence",
+    "t0": 7.278,
+    "t1": 9.263
+   },
+   {
+    "text": "If it's data or automating stuff,",
+    "kind": "phrase",
+    "t0": 9.863,
+    "t1": 11.561
+   },
+   {
+    "text": "Python's usually the pick.",
+    "kind": "sentence",
+    "t0": 11.861,
+    "t1": 13.309
+   },
+   {
+    "text": "And you can always learn the other one later.",
+    "kind": "sentence",
+    "t0": 13.909,
+    "t1": 16.176
+   }
+  ]
+ },
+ "UNC03_A": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "bdl",
+  "delivery": {
+   "name": "neutral",
+   "f0_range_scale": 0.3,
+   "sentence_pause_s": 0.18,
+   "phrase_pause_s": 0.12,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 60,
+   "ceiling_hz": 250
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "It may be useful to weigh the expected workload against existing commitments.",
+    "kind": "sentence",
+    "t0": 0.15,
+    "t1": 4.434
+   },
+   {
+    "text": "If the semester already includes major deadlines,",
+    "kind": "phrase",
+    "t0": 4.614,
+    "t1": 7.784
+   },
+   {
+    "text": "postponing the class could reduce pressure.",
+    "kind": "sentence",
+    "t0": 7.904,
+    "t1": 10.239
+   },
+   {
+    "text": "If the class is a prerequisite for later courses,",
+    "kind": "phrase",
+    "t0": 10.419,
+    "t1": 13.238
+   },
+   {
+    "text": "however,",
+    "kind": "phrase",
+    "t0": 13.358,
+    "t1": 13.846
+   },
+   {
+    "text": "delaying it may extend the overall timeline.",
+    "kind": "sentence",
+    "t0": 13.966,
+    "t1": 16.606
+   }
+  ]
+ },
+ "UNC03_B": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "bdl",
+  "delivery": {
+   "name": "expressive",
+   "f0_range_scale": 1.7,
+   "sentence_pause_s": 0.6,
+   "phrase_pause_s": 0.3,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 60,
+   "ceiling_hz": 250
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "It may be useful to weigh the expected workload against existing commitments.",
+    "kind": "sentence",
+    "t0": 0.15,
+    "t1": 4.434
+   },
+   {
+    "text": "If the semester already includes major deadlines,",
+    "kind": "phrase",
+    "t0": 5.034,
+    "t1": 8.204
+   },
+   {
+    "text": "postponing the class could reduce pressure.",
+    "kind": "sentence",
+    "t0": 8.504,
+    "t1": 10.84
+   },
+   {
+    "text": "If the class is a prerequisite for later courses,",
+    "kind": "phrase",
+    "t0": 11.44,
+    "t1": 14.259
+   },
+   {
+    "text": "however,",
+    "kind": "phrase",
+    "t0": 14.559,
+    "t1": 15.047
+   },
+   {
+    "text": "delaying it may extend the overall timeline.",
+    "kind": "sentence",
+    "t0": 15.347,
+    "t1": 17.987
+   }
+  ]
+ },
+ "UNC03_C": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "bdl",
+  "delivery": {
+   "name": "neutral",
+   "f0_range_scale": 0.3,
+   "sentence_pause_s": 0.18,
+   "phrase_pause_s": 0.12,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 60,
+   "ceiling_hz": 250
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "It might help to weigh the workload against everything else you've got going on.",
+    "kind": "sentence",
+    "t0": 0.15,
+    "t1": 4.161
+   },
+   {
+    "text": "If this semester's already packed with big deadlines,",
+    "kind": "phrase",
+    "t0": 4.341,
+    "t1": 7.448
+   },
+   {
+    "text": "waiting could take some pressure off.",
+    "kind": "sentence",
+    "t0": 7.568,
+    "t1": 9.305
+   },
+   {
+    "text": "But if it's a prerequisite for later classes,",
+    "kind": "phrase",
+    "t0": 9.485,
+    "t1": 11.965
+   },
+   {
+    "text": "putting it off might push back your whole timeline.",
+    "kind": "sentence",
+    "t0": 12.085,
+    "t1": 14.645
+   }
+  ]
+ },
+ "UNC03_D": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "bdl",
+  "delivery": {
+   "name": "expressive",
+   "f0_range_scale": 1.7,
+   "sentence_pause_s": 0.6,
+   "phrase_pause_s": 0.3,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 60,
+   "ceiling_hz": 250
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "It might help to weigh the workload against everything else you've got going on.",
+    "kind": "sentence",
+    "t0": 0.15,
+    "t1": 4.161
+   },
+   {
+    "text": "If this semester's already packed with big deadlines,",
+    "kind": "phrase",
+    "t0": 4.761,
+    "t1": 7.868
+   },
+   {
+    "text": "waiting could take some pressure off.",
+    "kind": "sentence",
+    "t0": 8.168,
+    "t1": 9.905
+   },
+   {
+    "text": "But if it's a prerequisite for later classes,",
+    "kind": "phrase",
+    "t0": 10.505,
+    "t1": 12.985
+   },
+   {
+    "text": "putting it off might push back your whole timeline.",
+    "kind": "sentence",
+    "t0": 13.285,
+    "t1": 15.845
+   }
+  ]
+ },
+ "UNC04_A": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "clb",
+  "delivery": {
+   "name": "neutral",
+   "f0_range_scale": 0.3,
+   "sentence_pause_s": 0.18,
+   "phrase_pause_s": 0.12,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 100,
+   "ceiling_hz": 400
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "A useful method is to estimate the weekly commuting time for each apartment and to consider how that time would otherwise be used.",
+    "kind": "sentence",
+    "t0": 0.15,
+    "t1": 8.094
+   },
+   {
+    "text": "Additional space is more valuable when working from home frequently.",
+    "kind": "sentence",
+    "t0": 8.274,
+    "t1": 12.669
+   },
+   {
+    "text": "Visiting both locations at rush hour may also clarify the decision.",
+    "kind": "sentence",
+    "t0": 12.849,
+    "t1": 17.617
+   }
+  ]
+ },
+ "UNC04_B": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "clb",
+  "delivery": {
+   "name": "expressive",
+   "f0_range_scale": 1.7,
+   "sentence_pause_s": 0.6,
+   "phrase_pause_s": 0.3,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 100,
+   "ceiling_hz": 400
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "A useful method is to estimate the weekly commuting time for each apartment and to consider how that time would otherwise be used.",
+    "kind": "sentence",
+    "t0": 0.15,
+    "t1": 8.094
+   },
+   {
+    "text": "Additional space is more valuable when working from home frequently.",
+    "kind": "sentence",
+    "t0": 8.694,
+    "t1": 13.089
+   },
+   {
+    "text": "Visiting both locations at rush hour may also clarify the decision.",
+    "kind": "sentence",
+    "t0": 13.689,
+    "t1": 18.457
+   }
+  ]
+ },
+ "UNC04_C": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "clb",
+  "delivery": {
+   "name": "neutral",
+   "f0_range_scale": 0.3,
+   "sentence_pause_s": 0.18,
+   "phrase_pause_s": 0.12,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 100,
+   "ceiling_hz": 400
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "One way to think about it:",
+    "kind": "phrase",
+    "t0": 0.15,
+    "t1": 1.766
+   },
+   {
+    "text": "work out how much commuting time each one means per week,",
+    "kind": "phrase",
+    "t0": 1.886,
+    "t1": 5.35
+   },
+   {
+    "text": "and what you'd do with that time otherwise.",
+    "kind": "sentence",
+    "t0": 5.47,
+    "t1": 7.75
+   },
+   {
+    "text": "The extra space matters more if you work from home a lot.",
+    "kind": "sentence",
+    "t0": 7.93,
+    "t1": 11.45
+   },
+   {
+    "text": "It could also help to visit both at rush hour.",
+    "kind": "sentence",
+    "t0": 11.63,
+    "t1": 14.598
+   }
+  ]
+ },
+ "UNC04_D": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "clb",
+  "delivery": {
+   "name": "expressive",
+   "f0_range_scale": 1.7,
+   "sentence_pause_s": 0.6,
+   "phrase_pause_s": 0.3,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 100,
+   "ceiling_hz": 400
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "One way to think about it:",
+    "kind": "phrase",
+    "t0": 0.15,
+    "t1": 1.766
+   },
+   {
+    "text": "work out how much commuting time each one means per week,",
+    "kind": "phrase",
+    "t0": 2.066,
+    "t1": 5.53
+   },
+   {
+    "text": "and what you'd do with that time otherwise.",
+    "kind": "sentence",
+    "t0": 5.83,
+    "t1": 8.11
+   },
+   {
+    "text": "The extra space matters more if you work from home a lot.",
+    "kind": "sentence",
+    "t0": 8.71,
+    "t1": 12.23
+   },
+   {
+    "text": "It could also help to visit both at rush hour.",
+    "kind": "sentence",
+    "t0": 12.83,
+    "t1": 15.798
+   }
+  ]
+ },
+ "UNC05_A": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "alan",
+  "delivery": {
+   "name": "neutral",
+   "f0_range_scale": 0.3,
+   "sentence_pause_s": 0.18,
+   "phrase_pause_s": 0.12,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 60,
+   "ceiling_hz": 250
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "A brief acknowledgment can be sent now,",
+    "kind": "phrase",
+    "t0": 0.15,
+    "t1": 2.385
+   },
+   {
+    "text": "stating that a full answer will follow by a specific date.",
+    "kind": "sentence",
+    "t0": 2.506,
+    "t1": 5.738
+   },
+   {
+    "text": "This informs the sender that the message has been received,",
+    "kind": "phrase",
+    "t0": 5.918,
+    "t1": 8.55
+   },
+   {
+    "text": "while allowing time to gather the necessary details.",
+    "kind": "sentence",
+    "t0": 8.67,
+    "t1": 11.534
+   }
+  ]
+ },
+ "UNC05_B": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "alan",
+  "delivery": {
+   "name": "expressive",
+   "f0_range_scale": 1.7,
+   "sentence_pause_s": 0.6,
+   "phrase_pause_s": 0.3,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 60,
+   "ceiling_hz": 250
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "A brief acknowledgment can be sent now,",
+    "kind": "phrase",
+    "t0": 0.15,
+    "t1": 2.385
+   },
+   {
+    "text": "stating that a full answer will follow by a specific date.",
+    "kind": "sentence",
+    "t0": 2.685,
+    "t1": 5.918
+   },
+   {
+    "text": "This informs the sender that the message has been received,",
+    "kind": "phrase",
+    "t0": 6.518,
+    "t1": 9.15
+   },
+   {
+    "text": "while allowing time to gather the necessary details.",
+    "kind": "sentence",
+    "t0": 9.45,
+    "t1": 12.314
+   }
+  ]
+ },
+ "UNC05_C": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "alan",
+  "delivery": {
+   "name": "neutral",
+   "f0_range_scale": 0.3,
+   "sentence_pause_s": 0.18,
+   "phrase_pause_s": 0.12,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 60,
+   "ceiling_hz": 250
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "You could send a quick note now,",
+    "kind": "phrase",
+    "t0": 0.15,
+    "t1": 1.718
+   },
+   {
+    "text": "saying you got it,",
+    "kind": "phrase",
+    "t0": 1.838,
+    "t1": 2.854
+   },
+   {
+    "text": "and that you'll follow up with a full answer by a certain date.",
+    "kind": "sentence",
+    "t0": 2.974,
+    "t1": 6.08
+   },
+   {
+    "text": "That way they know you've seen it,",
+    "kind": "phrase",
+    "t0": 6.26,
+    "t1": 7.724
+   },
+   {
+    "text": "and you still get the time you need to pull the details together.",
+    "kind": "sentence",
+    "t0": 7.844,
+    "t1": 10.948
+   }
+  ]
+ },
+ "UNC05_D": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "alan",
+  "delivery": {
+   "name": "expressive",
+   "f0_range_scale": 1.7,
+   "sentence_pause_s": 0.6,
+   "phrase_pause_s": 0.3,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 60,
+   "ceiling_hz": 250
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "You could send a quick note now,",
+    "kind": "phrase",
+    "t0": 0.15,
+    "t1": 1.718
+   },
+   {
+    "text": "saying you got it,",
+    "kind": "phrase",
+    "t0": 2.018,
+    "t1": 3.034
+   },
+   {
+    "text": "and that you'll follow up with a full answer by a certain date.",
+    "kind": "sentence",
+    "t0": 3.334,
+    "t1": 6.44
+   },
+   {
+    "text": "That way they know you've seen it,",
+    "kind": "phrase",
+    "t0": 7.04,
+    "t1": 8.504
+   },
+   {
+    "text": "and you still get the time you need to pull the details together.",
+    "kind": "sentence",
+    "t0": 8.804,
+    "t1": 11.908
+   }
+  ]
+ },
+ "UNC06_A": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "slt",
+  "delivery": {
+   "name": "neutral",
+   "f0_range_scale": 0.3,
+   "sentence_pause_s": 0.18,
+   "phrase_pause_s": 0.12,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 100,
+   "ceiling_hz": 400
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "An introduction is generally appropriate if it states the main argument within the first paragraph.",
+    "kind": "sentence",
+    "t0": 0.15,
+    "t1": 5.31
+   },
+   {
+    "text": "If the thesis appears only after several paragraphs of background,",
+    "kind": "phrase",
+    "t0": 5.49,
+    "t1": 9.3
+   },
+   {
+    "text": "the introduction is likely too long.",
+    "kind": "sentence",
+    "t0": 9.42,
+    "t1": 11.5
+   },
+   {
+    "text": "Moving background material into the body is a common solution.",
+    "kind": "sentence",
+    "t0": 11.68,
+    "t1": 15.184
+   }
+  ]
+ },
+ "UNC06_B": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "slt",
+  "delivery": {
+   "name": "expressive",
+   "f0_range_scale": 1.7,
+   "sentence_pause_s": 0.6,
+   "phrase_pause_s": 0.3,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 100,
+   "ceiling_hz": 400
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "An introduction is generally appropriate if it states the main argument within the first paragraph.",
+    "kind": "sentence",
+    "t0": 0.15,
+    "t1": 5.31
+   },
+   {
+    "text": "If the thesis appears only after several paragraphs of background,",
+    "kind": "phrase",
+    "t0": 5.91,
+    "t1": 9.72
+   },
+   {
+    "text": "the introduction is likely too long.",
+    "kind": "sentence",
+    "t0": 10.02,
+    "t1": 12.1
+   },
+   {
+    "text": "Moving background material into the body is a common solution.",
+    "kind": "sentence",
+    "t0": 12.7,
+    "t1": 16.204
+   }
+  ]
+ },
+ "UNC06_C": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "slt",
+  "delivery": {
+   "name": "neutral",
+   "f0_range_scale": 0.3,
+   "sentence_pause_s": 0.18,
+   "phrase_pause_s": 0.12,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 100,
+   "ceiling_hz": 400
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "A good test is whether your main argument shows up in the first paragraph.",
+    "kind": "sentence",
+    "t0": 0.15,
+    "t1": 3.841
+   },
+   {
+    "text": "If readers have to get through several paragraphs of background before they hit your thesis,",
+    "kind": "phrase",
+    "t0": 4.021,
+    "t1": 8.642
+   },
+   {
+    "text": "it's probably too long.",
+    "kind": "sentence",
+    "t0": 8.761,
+    "t1": 10.219
+   },
+   {
+    "text": "Moving some of that background into the body usually fixes it.",
+    "kind": "sentence",
+    "t0": 10.399,
+    "t1": 13.727
+   }
+  ]
+ },
+ "UNC06_D": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "slt",
+  "delivery": {
+   "name": "expressive",
+   "f0_range_scale": 1.7,
+   "sentence_pause_s": 0.6,
+   "phrase_pause_s": 0.3,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 100,
+   "ceiling_hz": 400
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "A good test is whether your main argument shows up in the first paragraph.",
+    "kind": "sentence",
+    "t0": 0.15,
+    "t1": 3.841
+   },
+   {
+    "text": "If readers have to get through several paragraphs of background before they hit your thesis,",
+    "kind": "phrase",
+    "t0": 4.441,
+    "t1": 9.061
+   },
+   {
+    "text": "it's probably too long.",
+    "kind": "sentence",
+    "t0": 9.361,
+    "t1": 10.819
+   },
+   {
+    "text": "Moving some of that background into the body usually fixes it.",
+    "kind": "sentence",
+    "t0": 11.418,
+    "t1": 14.747
+   }
+  ]
+ },
+ "EMO01_A": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "slt",
+  "delivery": {
+   "name": "neutral",
+   "f0_range_scale": 0.3,
+   "sentence_pause_s": 0.18,
+   "phrase_pause_s": 0.12,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 100,
+   "ceiling_hz": 400
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "Presentation anxiety is common.",
+    "kind": "sentence",
+    "t0": 0.15,
+    "t1": 2.126
+   },
+   {
+    "text": "It is recommended that the opening two minutes be rehearsed aloud several times,",
+    "kind": "phrase",
+    "t0": 2.306,
+    "t1": 6.563
+   },
+   {
+    "text": "since a confident start typically reduces nervousness for the remainder of the presentation.",
+    "kind": "sentence",
+    "t0": 6.683,
+    "t1": 11.571
+   }
+  ]
+ },
+ "EMO01_B": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "slt",
+  "delivery": {
+   "name": "expressive",
+   "f0_range_scale": 1.7,
+   "sentence_pause_s": 0.6,
+   "phrase_pause_s": 0.3,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 100,
+   "ceiling_hz": 400
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "Presentation anxiety is common.",
+    "kind": "sentence",
+    "t0": 0.15,
+    "t1": 2.126
+   },
+   {
+    "text": "It is recommended that the opening two minutes be rehearsed aloud several times,",
+    "kind": "phrase",
+    "t0": 2.726,
+    "t1": 6.983
+   },
+   {
+    "text": "since a confident start typically reduces nervousness for the remainder of the presentation.",
+    "kind": "sentence",
+    "t0": 7.283,
+    "t1": 12.171
+   }
+  ]
+ },
+ "EMO01_C": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "slt",
+  "delivery": {
+   "name": "neutral",
+   "f0_range_scale": 0.3,
+   "sentence_pause_s": 0.18,
+   "phrase_pause_s": 0.12,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 100,
+   "ceiling_hz": 400
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "That makes sense,",
+    "kind": "phrase",
+    "t0": 0.15,
+    "t1": 1.142
+   },
+   {
+    "text": "presentations can be nerve-racking when they matter to you.",
+    "kind": "sentence",
+    "t0": 1.262,
+    "t1": 4.206
+   },
+   {
+    "text": "If you do one thing,",
+    "kind": "phrase",
+    "t0": 4.386,
+    "t1": 5.394
+   },
+   {
+    "text": "practice your first two minutes out loud a few times.",
+    "kind": "sentence",
+    "t0": 5.514,
+    "t1": 8.426
+   },
+   {
+    "text": "A confident start usually takes the edge off for the rest of it.",
+    "kind": "sentence",
+    "t0": 8.606,
+    "t1": 11.906
+   }
+  ]
+ },
+ "EMO01_D": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "slt",
+  "delivery": {
+   "name": "expressive",
+   "f0_range_scale": 1.7,
+   "sentence_pause_s": 0.6,
+   "phrase_pause_s": 0.3,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 100,
+   "ceiling_hz": 400
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "That makes sense,",
+    "kind": "phrase",
+    "t0": 0.15,
+    "t1": 1.142
+   },
+   {
+    "text": "presentations can be nerve-racking when they matter to you.",
+    "kind": "sentence",
+    "t0": 1.442,
+    "t1": 4.386
+   },
+   {
+    "text": "If you do one thing,",
+    "kind": "phrase",
+    "t0": 4.986,
+    "t1": 5.994
+   },
+   {
+    "text": "practice your first two minutes out loud a few times.",
+    "kind": "sentence",
+    "t0": 6.294,
+    "t1": 9.206
+   },
+   {
+    "text": "A confident start usually takes the edge off for the rest of it.",
+    "kind": "sentence",
+    "t0": 9.806,
+    "t1": 13.106
+   }
+  ]
+ },
+ "EMO02_A": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "bdl",
+  "delivery": {
+   "name": "neutral",
+   "f0_range_scale": 0.3,
+   "sentence_pause_s": 0.18,
+   "phrase_pause_s": 0.12,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 60,
+   "ceiling_hz": 250
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "Establishing new friendships after relocating commonly takes several months.",
+    "kind": "sentence",
+    "t0": 0.15,
+    "t1": 4.961
+   },
+   {
+    "text": "Joining a recurring activity,",
+    "kind": "phrase",
+    "t0": 5.141,
+    "t1": 6.709
+   },
+   {
+    "text": "such as a weekly class or club,",
+    "kind": "phrase",
+    "t0": 6.829,
+    "t1": 8.765
+   },
+   {
+    "text": "is effective,",
+    "kind": "phrase",
+    "t0": 8.885,
+    "t1": 9.575
+   },
+   {
+    "text": "because repeated contact with the same people allows relationships to develop gradually.",
+    "kind": "sentence",
+    "t0": 9.695,
+    "t1": 14.807
+   }
+  ]
+ },
+ "EMO02_B": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "bdl",
+  "delivery": {
+   "name": "expressive",
+   "f0_range_scale": 1.7,
+   "sentence_pause_s": 0.6,
+   "phrase_pause_s": 0.3,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 60,
+   "ceiling_hz": 250
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "Establishing new friendships after relocating commonly takes several months.",
+    "kind": "sentence",
+    "t0": 0.15,
+    "t1": 4.961
+   },
+   {
+    "text": "Joining a recurring activity,",
+    "kind": "phrase",
+    "t0": 5.561,
+    "t1": 7.129
+   },
+   {
+    "text": "such as a weekly class or club,",
+    "kind": "phrase",
+    "t0": 7.429,
+    "t1": 9.365
+   },
+   {
+    "text": "is effective,",
+    "kind": "phrase",
+    "t0": 9.665,
+    "t1": 10.355
+   },
+   {
+    "text": "because repeated contact with the same people allows relationships to develop gradually.",
+    "kind": "sentence",
+    "t0": 10.655,
+    "t1": 15.767
+   }
+  ]
+ },
+ "EMO02_C": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "bdl",
+  "delivery": {
+   "name": "neutral",
+   "f0_range_scale": 0.3,
+   "sentence_pause_s": 0.18,
+   "phrase_pause_s": 0.12,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 60,
+   "ceiling_hz": 250
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "That's really common after a move,",
+    "kind": "phrase",
+    "t0": 0.15,
+    "t1": 1.83
+   },
+   {
+    "text": "and it usually takes a few months.",
+    "kind": "sentence",
+    "t0": 1.95,
+    "t1": 4.078
+   },
+   {
+    "text": "Something that helps is joining a recurring thing,",
+    "kind": "phrase",
+    "t0": 4.258,
+    "t1": 6.802
+   },
+   {
+    "text": "like a weekly class or club,",
+    "kind": "phrase",
+    "t0": 6.922,
+    "t1": 8.61
+   },
+   {
+    "text": "because seeing the same faces again and again is how friendships actually build.",
+    "kind": "sentence",
+    "t0": 8.73,
+    "t1": 12.994
+   }
+  ]
+ },
+ "EMO02_D": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "bdl",
+  "delivery": {
+   "name": "expressive",
+   "f0_range_scale": 1.7,
+   "sentence_pause_s": 0.6,
+   "phrase_pause_s": 0.3,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 60,
+   "ceiling_hz": 250
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "That's really common after a move,",
+    "kind": "phrase",
+    "t0": 0.15,
+    "t1": 1.83
+   },
+   {
+    "text": "and it usually takes a few months.",
+    "kind": "sentence",
+    "t0": 2.13,
+    "t1": 4.258
+   },
+   {
+    "text": "Something that helps is joining a recurring thing,",
+    "kind": "phrase",
+    "t0": 4.858,
+    "t1": 7.402
+   },
+   {
+    "text": "like a weekly class or club,",
+    "kind": "phrase",
+    "t0": 7.702,
+    "t1": 9.39
+   },
+   {
+    "text": "because seeing the same faces again and again is how friendships actually build.",
+    "kind": "sentence",
+    "t0": 9.69,
+    "t1": 13.954
+   }
+  ]
+ },
+ "EMO03_A": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "clb",
+  "delivery": {
+   "name": "neutral",
+   "f0_range_scale": 0.3,
+   "sentence_pause_s": 0.18,
+   "phrase_pause_s": 0.12,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 100,
+   "ceiling_hz": 400
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "Mistakes at work are common,",
+    "kind": "phrase",
+    "t0": 0.15,
+    "t1": 1.982
+   },
+   {
+    "text": "and they are generally judged by how they are handled.",
+    "kind": "sentence",
+    "t0": 2.102,
+    "t1": 4.958
+   },
+   {
+    "text": "Acknowledging the error promptly and proposing a correction is usually viewed positively.",
+    "kind": "sentence",
+    "t0": 5.138,
+    "t1": 10.778
+   },
+   {
+    "text": "Documenting what caused it can help prevent a recurrence.",
+    "kind": "sentence",
+    "t0": 10.958,
+    "t1": 14.414
+   }
+  ]
+ },
+ "EMO03_B": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "clb",
+  "delivery": {
+   "name": "expressive",
+   "f0_range_scale": 1.7,
+   "sentence_pause_s": 0.6,
+   "phrase_pause_s": 0.3,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 100,
+   "ceiling_hz": 400
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "Mistakes at work are common,",
+    "kind": "phrase",
+    "t0": 0.15,
+    "t1": 1.982
+   },
+   {
+    "text": "and they are generally judged by how they are handled.",
+    "kind": "sentence",
+    "t0": 2.282,
+    "t1": 5.138
+   },
+   {
+    "text": "Acknowledging the error promptly and proposing a correction is usually viewed positively.",
+    "kind": "sentence",
+    "t0": 5.738,
+    "t1": 11.378
+   },
+   {
+    "text": "Documenting what caused it can help prevent a recurrence.",
+    "kind": "sentence",
+    "t0": 11.978,
+    "t1": 15.434
+   }
+  ]
+ },
+ "EMO03_C": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "clb",
+  "delivery": {
+   "name": "neutral",
+   "f0_range_scale": 0.3,
+   "sentence_pause_s": 0.18,
+   "phrase_pause_s": 0.12,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 100,
+   "ceiling_hz": 400
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "Oof,",
+    "kind": "phrase",
+    "t0": 0.15,
+    "t1": 0.422
+   },
+   {
+    "text": "that feeling's the worst,",
+    "kind": "phrase",
+    "t0": 0.542,
+    "t1": 1.942
+   },
+   {
+    "text": "but mistakes happen to everyone,",
+    "kind": "phrase",
+    "t0": 2.062,
+    "t1": 4.215
+   },
+   {
+    "text": "and people mostly remember how you handle them.",
+    "kind": "sentence",
+    "t0": 4.335,
+    "t1": 7.319
+   },
+   {
+    "text": "Owning it quickly and suggesting a fix usually goes over well.",
+    "kind": "sentence",
+    "t0": 7.499,
+    "t1": 11.547
+   },
+   {
+    "text": "Jotting down what caused it can help keep it from happening again.",
+    "kind": "sentence",
+    "t0": 11.727,
+    "t1": 15.487
+   }
+  ]
+ },
+ "EMO03_D": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "clb",
+  "delivery": {
+   "name": "expressive",
+   "f0_range_scale": 1.7,
+   "sentence_pause_s": 0.6,
+   "phrase_pause_s": 0.3,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 100,
+   "ceiling_hz": 400
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "Oof,",
+    "kind": "phrase",
+    "t0": 0.15,
+    "t1": 0.422
+   },
+   {
+    "text": "that feeling's the worst,",
+    "kind": "phrase",
+    "t0": 0.722,
+    "t1": 2.123
+   },
+   {
+    "text": "but mistakes happen to everyone,",
+    "kind": "phrase",
+    "t0": 2.422,
+    "t1": 4.575
+   },
+   {
+    "text": "and people mostly remember how you handle them.",
+    "kind": "sentence",
+    "t0": 4.875,
+    "t1": 7.859
+   },
+   {
+    "text": "Owning it quickly and suggesting a fix usually goes over well.",
+    "kind": "sentence",
+    "t0": 8.459,
+    "t1": 12.507
+   },
+   {
+    "text": "Jotting down what caused it can help keep it from happening again.",
+    "kind": "sentence",
+    "t0": 13.107,
+    "t1": 16.867
+   }
+  ]
+ },
+ "EMO04_A": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "alan",
+  "delivery": {
+   "name": "neutral",
+   "f0_range_scale": 0.3,
+   "sentence_pause_s": 0.18,
+   "phrase_pause_s": 0.12,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 60,
+   "ceiling_hz": 250
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "Dividing the remaining work into small tasks,",
+    "kind": "phrase",
+    "t0": 0.15,
+    "t1": 2.662
+   },
+   {
+    "text": "with a target for each day,",
+    "kind": "phrase",
+    "t0": 2.782,
+    "t1": 4.15
+   },
+   {
+    "text": "can make the deadline more manageable.",
+    "kind": "sentence",
+    "t0": 4.27,
+    "t1": 6.206
+   },
+   {
+    "text": "If completion by Friday appears unrealistic,",
+    "kind": "phrase",
+    "t0": 6.386,
+    "t1": 8.882
+   },
+   {
+    "text": "the relevant person should be informed early,",
+    "kind": "phrase",
+    "t0": 9.002,
+    "t1": 11.21
+   },
+   {
+    "text": "as an early request for an extension is more likely to be accepted.",
+    "kind": "sentence",
+    "t0": 11.33,
+    "t1": 15.234
+   }
+  ]
+ },
+ "EMO04_B": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "alan",
+  "delivery": {
+   "name": "expressive",
+   "f0_range_scale": 1.7,
+   "sentence_pause_s": 0.6,
+   "phrase_pause_s": 0.3,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 60,
+   "ceiling_hz": 250
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "Dividing the remaining work into small tasks,",
+    "kind": "phrase",
+    "t0": 0.15,
+    "t1": 2.662
+   },
+   {
+    "text": "with a target for each day,",
+    "kind": "phrase",
+    "t0": 2.962,
+    "t1": 4.33
+   },
+   {
+    "text": "can make the deadline more manageable.",
+    "kind": "sentence",
+    "t0": 4.63,
+    "t1": 6.566
+   },
+   {
+    "text": "If completion by Friday appears unrealistic,",
+    "kind": "phrase",
+    "t0": 7.166,
+    "t1": 9.662
+   },
+   {
+    "text": "the relevant person should be informed early,",
+    "kind": "phrase",
+    "t0": 9.962,
+    "t1": 12.17
+   },
+   {
+    "text": "as an early request for an extension is more likely to be accepted.",
+    "kind": "sentence",
+    "t0": 12.47,
+    "t1": 16.374
+   }
+  ]
+ },
+ "EMO04_C": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "alan",
+  "delivery": {
+   "name": "neutral",
+   "f0_range_scale": 0.3,
+   "sentence_pause_s": 0.18,
+   "phrase_pause_s": 0.12,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 60,
+   "ceiling_hz": 250
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "That's a lot of pressure.",
+    "kind": "sentence",
+    "t0": 0.15,
+    "t1": 1.334
+   },
+   {
+    "text": "Breaking what's left into small chunks,",
+    "kind": "phrase",
+    "t0": 1.514,
+    "t1": 3.682
+   },
+   {
+    "text": "with a target for each day,",
+    "kind": "phrase",
+    "t0": 3.802,
+    "t1": 5.17
+   },
+   {
+    "text": "can make it feel way more doable.",
+    "kind": "sentence",
+    "t0": 5.29,
+    "t1": 7.05
+   },
+   {
+    "text": "And if Friday's starting to look unrealistic,",
+    "kind": "phrase",
+    "t0": 7.23,
+    "t1": 9.622
+   },
+   {
+    "text": "tell them early.",
+    "kind": "sentence",
+    "t0": 9.742,
+    "t1": 10.502
+   },
+   {
+    "text": "People are much more open to an extension when you ask ahead of time.",
+    "kind": "sentence",
+    "t0": 10.682,
+    "t1": 14.322
+   }
+  ]
+ },
+ "EMO04_D": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "alan",
+  "delivery": {
+   "name": "expressive",
+   "f0_range_scale": 1.7,
+   "sentence_pause_s": 0.6,
+   "phrase_pause_s": 0.3,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 60,
+   "ceiling_hz": 250
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "That's a lot of pressure.",
+    "kind": "sentence",
+    "t0": 0.15,
+    "t1": 1.334
+   },
+   {
+    "text": "Breaking what's left into small chunks,",
+    "kind": "phrase",
+    "t0": 1.934,
+    "t1": 4.102
+   },
+   {
+    "text": "with a target for each day,",
+    "kind": "phrase",
+    "t0": 4.402,
+    "t1": 5.77
+   },
+   {
+    "text": "can make it feel way more doable.",
+    "kind": "sentence",
+    "t0": 6.07,
+    "t1": 7.83
+   },
+   {
+    "text": "And if Friday's starting to look unrealistic,",
+    "kind": "phrase",
+    "t0": 8.43,
+    "t1": 10.822
+   },
+   {
+    "text": "tell them early.",
+    "kind": "sentence",
+    "t0": 11.122,
+    "t1": 11.882
+   },
+   {
+    "text": "People are much more open to an extension when you ask ahead of time.",
+    "kind": "sentence",
+    "t0": 12.482,
+    "t1": 16.122
+   }
+  ]
+ },
+ "EMO05_A": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "slt",
+  "delivery": {
+   "name": "neutral",
+   "f0_range_scale": 0.3,
+   "sentence_pause_s": 0.18,
+   "phrase_pause_s": 0.12,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 100,
+   "ceiling_hz": 400
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "Rejection after an interview is disappointing,",
+    "kind": "phrase",
+    "t0": 0.15,
+    "t1": 2.822
+   },
+   {
+    "text": "particularly after significant preparation.",
+    "kind": "sentence",
+    "t0": 2.942,
+    "t1": 5.742
+   },
+   {
+    "text": "Requesting brief feedback from the interviewer can identify areas for improvement.",
+    "kind": "sentence",
+    "t0": 5.922,
+    "t1": 10.458
+   },
+   {
+    "text": "Reaching the interview stage also indicates that the application itself was competitive.",
+    "kind": "sentence",
+    "t0": 10.638,
+    "t1": 15.382
+   }
+  ]
+ },
+ "EMO05_B": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "slt",
+  "delivery": {
+   "name": "expressive",
+   "f0_range_scale": 1.7,
+   "sentence_pause_s": 0.6,
+   "phrase_pause_s": 0.3,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 100,
+   "ceiling_hz": 400
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "Rejection after an interview is disappointing,",
+    "kind": "phrase",
+    "t0": 0.15,
+    "t1": 2.822
+   },
+   {
+    "text": "particularly after significant preparation.",
+    "kind": "sentence",
+    "t0": 3.122,
+    "t1": 5.922
+   },
+   {
+    "text": "Requesting brief feedback from the interviewer can identify areas for improvement.",
+    "kind": "sentence",
+    "t0": 6.522,
+    "t1": 11.058
+   },
+   {
+    "text": "Reaching the interview stage also indicates that the application itself was competitive.",
+    "kind": "sentence",
+    "t0": 11.658,
+    "t1": 16.402
+   }
+  ]
+ },
+ "EMO05_C": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "slt",
+  "delivery": {
+   "name": "neutral",
+   "f0_range_scale": 0.3,
+   "sentence_pause_s": 0.18,
+   "phrase_pause_s": 0.12,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 100,
+   "ceiling_hz": 400
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "I'm sorry,",
+    "kind": "phrase",
+    "t0": 0.15,
+    "t1": 0.872
+   },
+   {
+    "text": "that's really disappointing,",
+    "kind": "phrase",
+    "t0": 0.992,
+    "t1": 2.544
+   },
+   {
+    "text": "especially after all the prep you put in.",
+    "kind": "sentence",
+    "t0": 2.664,
+    "t1": 4.915
+   },
+   {
+    "text": "It could be worth asking them for a bit of feedback.",
+    "kind": "sentence",
+    "t0": 5.095,
+    "t1": 7.554
+   },
+   {
+    "text": "And remember,",
+    "kind": "phrase",
+    "t0": 7.734,
+    "t1": 8.48
+   },
+   {
+    "text": "getting to the interview means your application was strong enough to stand out.",
+    "kind": "sentence",
+    "t0": 8.6,
+    "t1": 12.64
+   }
+  ]
+ },
+ "EMO05_D": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "slt",
+  "delivery": {
+   "name": "expressive",
+   "f0_range_scale": 1.7,
+   "sentence_pause_s": 0.6,
+   "phrase_pause_s": 0.3,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 100,
+   "ceiling_hz": 400
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "I'm sorry,",
+    "kind": "phrase",
+    "t0": 0.15,
+    "t1": 0.872
+   },
+   {
+    "text": "that's really disappointing,",
+    "kind": "phrase",
+    "t0": 1.171,
+    "t1": 2.724
+   },
+   {
+    "text": "especially after all the prep you put in.",
+    "kind": "sentence",
+    "t0": 3.024,
+    "t1": 5.275
+   },
+   {
+    "text": "It could be worth asking them for a bit of feedback.",
+    "kind": "sentence",
+    "t0": 5.875,
+    "t1": 8.334
+   },
+   {
+    "text": "And remember,",
+    "kind": "phrase",
+    "t0": 8.934,
+    "t1": 9.68
+   },
+   {
+    "text": "getting to the interview means your application was strong enough to stand out.",
+    "kind": "sentence",
+    "t0": 9.98,
+    "t1": 14.02
+   }
+  ]
+ },
+ "EMO06_A": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "bdl",
+  "delivery": {
+   "name": "neutral",
+   "f0_range_scale": 0.3,
+   "sentence_pause_s": 0.18,
+   "phrase_pause_s": 0.12,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 60,
+   "ceiling_hz": 250
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "Feeling hurt in this situation is understandable.",
+    "kind": "sentence",
+    "t0": 0.15,
+    "t1": 2.838
+   },
+   {
+    "text": "Before drawing conclusions,",
+    "kind": "phrase",
+    "t0": 3.018,
+    "t1": 4.578
+   },
+   {
+    "text": "it may be useful to consider whether the friend has been under unusual pressure recently.",
+    "kind": "sentence",
+    "t0": 4.698,
+    "t1": 9.332
+   },
+   {
+    "text": "Mentioning the feelings calmly is often more effective than waiting for the friend to notice.",
+    "kind": "sentence",
+    "t0": 9.512,
+    "t1": 14.072
+   }
+  ]
+ },
+ "EMO06_B": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "bdl",
+  "delivery": {
+   "name": "expressive",
+   "f0_range_scale": 1.7,
+   "sentence_pause_s": 0.6,
+   "phrase_pause_s": 0.3,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 60,
+   "ceiling_hz": 250
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "Feeling hurt in this situation is understandable.",
+    "kind": "sentence",
+    "t0": 0.15,
+    "t1": 2.838
+   },
+   {
+    "text": "Before drawing conclusions,",
+    "kind": "phrase",
+    "t0": 3.438,
+    "t1": 4.998
+   },
+   {
+    "text": "it may be useful to consider whether the friend has been under unusual pressure recently.",
+    "kind": "sentence",
+    "t0": 5.298,
+    "t1": 9.932
+   },
+   {
+    "text": "Mentioning the feelings calmly is often more effective than waiting for the friend to notice.",
+    "kind": "sentence",
+    "t0": 10.532,
+    "t1": 15.092
+   }
+  ]
+ },
+ "EMO06_C": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "bdl",
+  "delivery": {
+   "name": "neutral",
+   "f0_range_scale": 0.3,
+   "sentence_pause_s": 0.18,
+   "phrase_pause_s": 0.12,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 60,
+   "ceiling_hz": 250
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "That stings,",
+    "kind": "phrase",
+    "t0": 0.15,
+    "t1": 0.846
+   },
+   {
+    "text": "and it makes sense you'd feel hurt.",
+    "kind": "sentence",
+    "t0": 0.966,
+    "t1": 2.566
+   },
+   {
+    "text": "Before reading too much into it,",
+    "kind": "phrase",
+    "t0": 2.746,
+    "t1": 4.218
+   },
+   {
+    "text": "think about whether they've had a lot going on lately.",
+    "kind": "sentence",
+    "t0": 4.338,
+    "t1": 6.954
+   },
+   {
+    "text": "Bringing it up gently is usually better than waiting for them to notice on their own.",
+    "kind": "sentence",
+    "t0": 7.134,
+    "t1": 11.302
+   }
+  ]
+ },
+ "EMO06_D": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "bdl",
+  "delivery": {
+   "name": "expressive",
+   "f0_range_scale": 1.7,
+   "sentence_pause_s": 0.6,
+   "phrase_pause_s": 0.3,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 60,
+   "ceiling_hz": 250
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "That stings,",
+    "kind": "phrase",
+    "t0": 0.15,
+    "t1": 0.846
+   },
+   {
+    "text": "and it makes sense you'd feel hurt.",
+    "kind": "sentence",
+    "t0": 1.146,
+    "t1": 2.746
+   },
+   {
+    "text": "Before reading too much into it,",
+    "kind": "phrase",
+    "t0": 3.346,
+    "t1": 4.818
+   },
+   {
+    "text": "think about whether they've had a lot going on lately.",
+    "kind": "sentence",
+    "t0": 5.118,
+    "t1": 7.734
+   },
+   {
+    "text": "Bringing it up gently is usually better than waiting for them to notice on their own.",
+    "kind": "sentence",
+    "t0": 8.334,
+    "t1": 12.502
+   }
+  ]
+ },
+ "DIS01_A": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "bdl",
+  "delivery": {
+   "name": "neutral",
+   "f0_range_scale": 0.3,
+   "sentence_pause_s": 0.18,
+   "phrase_pause_s": 0.12,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 60,
+   "ceiling_hz": 250
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "That is a common belief,",
+    "kind": "phrase",
+    "t0": 0.15,
+    "t1": 1.342
+   },
+   {
+    "text": "but it is not accurate.",
+    "kind": "sentence",
+    "t0": 1.462,
+    "t1": 2.558
+   },
+   {
+    "text": "Astronauts report that the wall is very difficult to see from low orbit without magnification,",
+    "kind": "phrase",
+    "t0": 2.738,
+    "t1": 7.978
+   },
+   {
+    "text": "because it is narrow and similar in color to the surrounding land.",
+    "kind": "sentence",
+    "t0": 8.098,
+    "t1": 11.554
+   }
+  ]
+ },
+ "DIS01_B": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "bdl",
+  "delivery": {
+   "name": "expressive",
+   "f0_range_scale": 1.7,
+   "sentence_pause_s": 0.6,
+   "phrase_pause_s": 0.3,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 60,
+   "ceiling_hz": 250
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "That is a common belief,",
+    "kind": "phrase",
+    "t0": 0.15,
+    "t1": 1.342
+   },
+   {
+    "text": "but it is not accurate.",
+    "kind": "sentence",
+    "t0": 1.642,
+    "t1": 2.738
+   },
+   {
+    "text": "Astronauts report that the wall is very difficult to see from low orbit without magnification,",
+    "kind": "phrase",
+    "t0": 3.338,
+    "t1": 8.578
+   },
+   {
+    "text": "because it is narrow and similar in color to the surrounding land.",
+    "kind": "sentence",
+    "t0": 8.878,
+    "t1": 12.334
+   }
+  ]
+ },
+ "DIS01_C": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "bdl",
+  "delivery": {
+   "name": "neutral",
+   "f0_range_scale": 0.3,
+   "sentence_pause_s": 0.18,
+   "phrase_pause_s": 0.12,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 60,
+   "ceiling_hz": 250
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "A lot of people think that,",
+    "kind": "phrase",
+    "t0": 0.15,
+    "t1": 1.721
+   },
+   {
+    "text": "but it's actually not true.",
+    "kind": "sentence",
+    "t0": 1.841,
+    "t1": 3.329
+   },
+   {
+    "text": "Astronauts say it's really hard to spot from low orbit without a zoom lens,",
+    "kind": "phrase",
+    "t0": 3.509,
+    "t1": 7.693
+   },
+   {
+    "text": "because it's narrow and blends in with the land around it.",
+    "kind": "sentence",
+    "t0": 7.813,
+    "t1": 10.557
+   }
+  ]
+ },
+ "DIS01_D": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "bdl",
+  "delivery": {
+   "name": "expressive",
+   "f0_range_scale": 1.7,
+   "sentence_pause_s": 0.6,
+   "phrase_pause_s": 0.3,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 60,
+   "ceiling_hz": 250
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "A lot of people think that,",
+    "kind": "phrase",
+    "t0": 0.15,
+    "t1": 1.721
+   },
+   {
+    "text": "but it's actually not true.",
+    "kind": "sentence",
+    "t0": 2.021,
+    "t1": 3.509
+   },
+   {
+    "text": "Astronauts say it's really hard to spot from low orbit without a zoom lens,",
+    "kind": "phrase",
+    "t0": 4.109,
+    "t1": 8.293
+   },
+   {
+    "text": "because it's narrow and blends in with the land around it.",
+    "kind": "sentence",
+    "t0": 8.593,
+    "t1": 11.337
+   }
+  ]
+ },
+ "DIS02_A": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "clb",
+  "delivery": {
+   "name": "neutral",
+   "f0_range_scale": 0.3,
+   "sentence_pause_s": 0.18,
+   "phrase_pause_s": 0.12,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 100,
+   "ceiling_hz": 400
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "That is a misconception.",
+    "kind": "sentence",
+    "t0": 0.15,
+    "t1": 1.622
+   },
+   {
+    "text": "All bat species can see,",
+    "kind": "phrase",
+    "t0": 1.802,
+    "t1": 3.618
+   },
+   {
+    "text": "and many have good vision.",
+    "kind": "sentence",
+    "t0": 3.738,
+    "t1": 5.13
+   },
+   {
+    "text": "Some species also use echolocation,",
+    "kind": "phrase",
+    "t0": 5.31,
+    "t1": 8.334
+   },
+   {
+    "text": "emitting sounds and interpreting the returning echoes to navigate in darkness.",
+    "kind": "sentence",
+    "t0": 8.454,
+    "t1": 13.11
+   }
+  ]
+ },
+ "DIS02_B": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "clb",
+  "delivery": {
+   "name": "expressive",
+   "f0_range_scale": 1.7,
+   "sentence_pause_s": 0.6,
+   "phrase_pause_s": 0.3,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 100,
+   "ceiling_hz": 400
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "That is a misconception.",
+    "kind": "sentence",
+    "t0": 0.15,
+    "t1": 1.622
+   },
+   {
+    "text": "All bat species can see,",
+    "kind": "phrase",
+    "t0": 2.222,
+    "t1": 4.038
+   },
+   {
+    "text": "and many have good vision.",
+    "kind": "sentence",
+    "t0": 4.338,
+    "t1": 5.73
+   },
+   {
+    "text": "Some species also use echolocation,",
+    "kind": "phrase",
+    "t0": 6.33,
+    "t1": 9.354
+   },
+   {
+    "text": "emitting sounds and interpreting the returning echoes to navigate in darkness.",
+    "kind": "sentence",
+    "t0": 9.654,
+    "t1": 14.31
+   }
+  ]
+ },
+ "DIS02_C": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "clb",
+  "delivery": {
+   "name": "neutral",
+   "f0_range_scale": 0.3,
+   "sentence_pause_s": 0.18,
+   "phrase_pause_s": 0.12,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 100,
+   "ceiling_hz": 400
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "That's actually a myth.",
+    "kind": "sentence",
+    "t0": 0.15,
+    "t1": 1.51
+   },
+   {
+    "text": "Every kind of bat can see,",
+    "kind": "phrase",
+    "t0": 1.69,
+    "t1": 3.45
+   },
+   {
+    "text": "and lots of them see pretty well.",
+    "kind": "sentence",
+    "t0": 3.57,
+    "t1": 5.538
+   },
+   {
+    "text": "Some also use echolocation,",
+    "kind": "phrase",
+    "t0": 5.718,
+    "t1": 7.998
+   },
+   {
+    "text": "sending out sounds and listening for the echoes to find their way in the dark.",
+    "kind": "sentence",
+    "t0": 8.118,
+    "t1": 12.438
+   }
+  ]
+ },
+ "DIS02_D": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "clb",
+  "delivery": {
+   "name": "expressive",
+   "f0_range_scale": 1.7,
+   "sentence_pause_s": 0.6,
+   "phrase_pause_s": 0.3,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 100,
+   "ceiling_hz": 400
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "That's actually a myth.",
+    "kind": "sentence",
+    "t0": 0.15,
+    "t1": 1.51
+   },
+   {
+    "text": "Every kind of bat can see,",
+    "kind": "phrase",
+    "t0": 2.11,
+    "t1": 3.87
+   },
+   {
+    "text": "and lots of them see pretty well.",
+    "kind": "sentence",
+    "t0": 4.17,
+    "t1": 6.138
+   },
+   {
+    "text": "Some also use echolocation,",
+    "kind": "phrase",
+    "t0": 6.738,
+    "t1": 9.018
+   },
+   {
+    "text": "sending out sounds and listening for the echoes to find their way in the dark.",
+    "kind": "sentence",
+    "t0": 9.318,
+    "t1": 13.638
+   }
+  ]
+ },
+ "DIS03_A": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "alan",
+  "delivery": {
+   "name": "neutral",
+   "f0_range_scale": 0.3,
+   "sentence_pause_s": 0.18,
+   "phrase_pause_s": 0.12,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 60,
+   "ceiling_hz": 250
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "That claim is not supported by evidence.",
+    "kind": "sentence",
+    "t0": 0.15,
+    "t1": 2.494
+   },
+   {
+    "text": "Brain imaging shows activity across virtually every region over the course of a day,",
+    "kind": "phrase",
+    "t0": 2.674,
+    "t1": 7.21
+   },
+   {
+    "text": "although not all regions are active at the same time.",
+    "kind": "sentence",
+    "t0": 7.33,
+    "t1": 10.036
+   }
+  ]
+ },
+ "DIS03_B": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "alan",
+  "delivery": {
+   "name": "expressive",
+   "f0_range_scale": 1.7,
+   "sentence_pause_s": 0.6,
+   "phrase_pause_s": 0.3,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 60,
+   "ceiling_hz": 250
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "That claim is not supported by evidence.",
+    "kind": "sentence",
+    "t0": 0.15,
+    "t1": 2.494
+   },
+   {
+    "text": "Brain imaging shows activity across virtually every region over the course of a day,",
+    "kind": "phrase",
+    "t0": 3.094,
+    "t1": 7.63
+   },
+   {
+    "text": "although not all regions are active at the same time.",
+    "kind": "sentence",
+    "t0": 7.93,
+    "t1": 10.636
+   }
+  ]
+ },
+ "DIS03_C": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "alan",
+  "delivery": {
+   "name": "neutral",
+   "f0_range_scale": 0.3,
+   "sentence_pause_s": 0.18,
+   "phrase_pause_s": 0.12,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 60,
+   "ceiling_hz": 250
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "That one's a myth,",
+    "kind": "phrase",
+    "t0": 0.15,
+    "t1": 0.902
+   },
+   {
+    "text": "actually.",
+    "kind": "sentence",
+    "t0": 1.022,
+    "t1": 1.704
+   },
+   {
+    "text": "Brain scans show pretty much every region gets used over the course of a day.",
+    "kind": "sentence",
+    "t0": 1.884,
+    "t1": 5.988
+   },
+   {
+    "text": "They're just not all active at the same time.",
+    "kind": "sentence",
+    "t0": 6.168,
+    "t1": 8.456
+   }
+  ]
+ },
+ "DIS03_D": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "alan",
+  "delivery": {
+   "name": "expressive",
+   "f0_range_scale": 1.7,
+   "sentence_pause_s": 0.6,
+   "phrase_pause_s": 0.3,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 60,
+   "ceiling_hz": 250
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "That one's a myth,",
+    "kind": "phrase",
+    "t0": 0.15,
+    "t1": 0.902
+   },
+   {
+    "text": "actually.",
+    "kind": "sentence",
+    "t0": 1.202,
+    "t1": 1.884
+   },
+   {
+    "text": "Brain scans show pretty much every region gets used over the course of a day.",
+    "kind": "sentence",
+    "t0": 2.484,
+    "t1": 6.588
+   },
+   {
+    "text": "They're just not all active at the same time.",
+    "kind": "sentence",
+    "t0": 7.188,
+    "t1": 9.476
+   }
+  ]
+ },
+ "DIS04_A": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "slt",
+  "delivery": {
+   "name": "neutral",
+   "f0_range_scale": 0.3,
+   "sentence_pause_s": 0.18,
+   "phrase_pause_s": 0.12,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 100,
+   "ceiling_hz": 400
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "That is incorrect.",
+    "kind": "sentence",
+    "t0": 0.15,
+    "t1": 0.894
+   },
+   {
+    "text": "Experiments have shown that goldfish can remember trained tasks,",
+    "kind": "phrase",
+    "t0": 1.074,
+    "t1": 4.619
+   },
+   {
+    "text": "such as responding to a sound at feeding time,",
+    "kind": "phrase",
+    "t0": 4.739,
+    "t1": 7.411
+   },
+   {
+    "text": "for several months.",
+    "kind": "sentence",
+    "t0": 7.531,
+    "t1": 8.619
+   }
+  ]
+ },
+ "DIS04_B": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "slt",
+  "delivery": {
+   "name": "expressive",
+   "f0_range_scale": 1.7,
+   "sentence_pause_s": 0.6,
+   "phrase_pause_s": 0.3,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 100,
+   "ceiling_hz": 400
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "That is incorrect.",
+    "kind": "sentence",
+    "t0": 0.15,
+    "t1": 0.894
+   },
+   {
+    "text": "Experiments have shown that goldfish can remember trained tasks,",
+    "kind": "phrase",
+    "t0": 1.494,
+    "t1": 5.039
+   },
+   {
+    "text": "such as responding to a sound at feeding time,",
+    "kind": "phrase",
+    "t0": 5.339,
+    "t1": 8.011
+   },
+   {
+    "text": "for several months.",
+    "kind": "sentence",
+    "t0": 8.311,
+    "t1": 9.399
+   }
+  ]
+ },
+ "DIS04_C": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "slt",
+  "delivery": {
+   "name": "neutral",
+   "f0_range_scale": 0.3,
+   "sentence_pause_s": 0.18,
+   "phrase_pause_s": 0.12,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 100,
+   "ceiling_hz": 400
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "That's not quite right.",
+    "kind": "sentence",
+    "t0": 0.15,
+    "t1": 1.366
+   },
+   {
+    "text": "Experiments have shown goldfish can remember things they've been trained on,",
+    "kind": "phrase",
+    "t0": 1.546,
+    "t1": 5.466
+   },
+   {
+    "text": "like a sound that means feeding time,",
+    "kind": "phrase",
+    "t0": 5.586,
+    "t1": 7.586
+   },
+   {
+    "text": "for months.",
+    "kind": "sentence",
+    "t0": 7.706,
+    "t1": 8.333
+   }
+  ]
+ },
+ "DIS04_D": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "slt",
+  "delivery": {
+   "name": "expressive",
+   "f0_range_scale": 1.7,
+   "sentence_pause_s": 0.6,
+   "phrase_pause_s": 0.3,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 100,
+   "ceiling_hz": 400
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "That's not quite right.",
+    "kind": "sentence",
+    "t0": 0.15,
+    "t1": 1.366
+   },
+   {
+    "text": "Experiments have shown goldfish can remember things they've been trained on,",
+    "kind": "phrase",
+    "t0": 1.966,
+    "t1": 5.886
+   },
+   {
+    "text": "like a sound that means feeding time,",
+    "kind": "phrase",
+    "t0": 6.186,
+    "t1": 8.186
+   },
+   {
+    "text": "for months.",
+    "kind": "sentence",
+    "t0": 8.486,
+    "t1": 9.113
+   }
+  ]
+ },
+ "DIS05_A": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "bdl",
+  "delivery": {
+   "name": "neutral",
+   "f0_range_scale": 0.3,
+   "sentence_pause_s": 0.18,
+   "phrase_pause_s": 0.12,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 60,
+   "ceiling_hz": 250
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "That saying is not accurate.",
+    "kind": "sentence",
+    "t0": 0.15,
+    "t1": 1.542
+   },
+   {
+    "text": "Lightning frequently strikes the same location repeatedly,",
+    "kind": "phrase",
+    "t0": 1.722,
+    "t1": 5.05
+   },
+   {
+    "text": "particularly tall structures.",
+    "kind": "sentence",
+    "t0": 5.17,
+    "t1": 7.13
+   },
+   {
+    "text": "The Empire State Building,",
+    "kind": "phrase",
+    "t0": 7.31,
+    "t1": 8.742
+   },
+   {
+    "text": "for example,",
+    "kind": "phrase",
+    "t0": 8.862,
+    "t1": 9.742
+   },
+   {
+    "text": "is struck approximately twenty times per year.",
+    "kind": "sentence",
+    "t0": 9.862,
+    "t1": 12.602
+   }
+  ]
+ },
+ "DIS05_B": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "bdl",
+  "delivery": {
+   "name": "expressive",
+   "f0_range_scale": 1.7,
+   "sentence_pause_s": 0.6,
+   "phrase_pause_s": 0.3,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 60,
+   "ceiling_hz": 250
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "That saying is not accurate.",
+    "kind": "sentence",
+    "t0": 0.15,
+    "t1": 1.542
+   },
+   {
+    "text": "Lightning frequently strikes the same location repeatedly,",
+    "kind": "phrase",
+    "t0": 2.142,
+    "t1": 5.47
+   },
+   {
+    "text": "particularly tall structures.",
+    "kind": "sentence",
+    "t0": 5.77,
+    "t1": 7.73
+   },
+   {
+    "text": "The Empire State Building,",
+    "kind": "phrase",
+    "t0": 8.33,
+    "t1": 9.762
+   },
+   {
+    "text": "for example,",
+    "kind": "phrase",
+    "t0": 10.062,
+    "t1": 10.942
+   },
+   {
+    "text": "is struck approximately twenty times per year.",
+    "kind": "sentence",
+    "t0": 11.242,
+    "t1": 13.982
+   }
+  ]
+ },
+ "DIS05_C": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "bdl",
+  "delivery": {
+   "name": "neutral",
+   "f0_range_scale": 0.3,
+   "sentence_pause_s": 0.18,
+   "phrase_pause_s": 0.12,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 60,
+   "ceiling_hz": 250
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "That one's actually backwards.",
+    "kind": "sentence",
+    "t0": 0.15,
+    "t1": 1.902
+   },
+   {
+    "text": "Lightning hits the same spot all the time,",
+    "kind": "phrase",
+    "t0": 2.082,
+    "t1": 4.346
+   },
+   {
+    "text": "especially tall buildings.",
+    "kind": "sentence",
+    "t0": 4.466,
+    "t1": 6.003
+   },
+   {
+    "text": "The Empire State Building gets struck about twenty times a year.",
+    "kind": "sentence",
+    "t0": 6.183,
+    "t1": 9.799
+   }
+  ]
+ },
+ "DIS05_D": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "bdl",
+  "delivery": {
+   "name": "expressive",
+   "f0_range_scale": 1.7,
+   "sentence_pause_s": 0.6,
+   "phrase_pause_s": 0.3,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 60,
+   "ceiling_hz": 250
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "That one's actually backwards.",
+    "kind": "sentence",
+    "t0": 0.15,
+    "t1": 1.902
+   },
+   {
+    "text": "Lightning hits the same spot all the time,",
+    "kind": "phrase",
+    "t0": 2.502,
+    "t1": 4.766
+   },
+   {
+    "text": "especially tall buildings.",
+    "kind": "sentence",
+    "t0": 5.066,
+    "t1": 6.603
+   },
+   {
+    "text": "The Empire State Building gets struck about twenty times a year.",
+    "kind": "sentence",
+    "t0": 7.203,
+    "t1": 10.819
+   }
+  ]
+ },
+ "DIS06_A": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "clb",
+  "delivery": {
+   "name": "neutral",
+   "f0_range_scale": 0.3,
+   "sentence_pause_s": 0.18,
+   "phrase_pause_s": 0.12,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 100,
+   "ceiling_hz": 400
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "That is not the case.",
+    "kind": "sentence",
+    "t0": 0.15,
+    "t1": 1.462
+   },
+   {
+    "text": "The boiling point of water decreases at higher altitude,",
+    "kind": "phrase",
+    "t0": 1.642,
+    "t1": 5.154
+   },
+   {
+    "text": "because the air pressure is lower.",
+    "kind": "sentence",
+    "t0": 5.274,
+    "t1": 7.058
+   },
+   {
+    "text": "In high mountain areas,",
+    "kind": "phrase",
+    "t0": 7.238,
+    "t1": 8.638
+   },
+   {
+    "text": "water can boil at approximately ninety degrees Celsius.",
+    "kind": "sentence",
+    "t0": 8.758,
+    "t1": 12.654
+   }
+  ]
+ },
+ "DIS06_B": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "clb",
+  "delivery": {
+   "name": "expressive",
+   "f0_range_scale": 1.7,
+   "sentence_pause_s": 0.6,
+   "phrase_pause_s": 0.3,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 100,
+   "ceiling_hz": 400
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "That is not the case.",
+    "kind": "sentence",
+    "t0": 0.15,
+    "t1": 1.462
+   },
+   {
+    "text": "The boiling point of water decreases at higher altitude,",
+    "kind": "phrase",
+    "t0": 2.062,
+    "t1": 5.574
+   },
+   {
+    "text": "because the air pressure is lower.",
+    "kind": "sentence",
+    "t0": 5.874,
+    "t1": 7.658
+   },
+   {
+    "text": "In high mountain areas,",
+    "kind": "phrase",
+    "t0": 8.258,
+    "t1": 9.658
+   },
+   {
+    "text": "water can boil at approximately ninety degrees Celsius.",
+    "kind": "sentence",
+    "t0": 9.958,
+    "t1": 13.854
+   }
+  ]
+ },
+ "DIS06_C": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "clb",
+  "delivery": {
+   "name": "neutral",
+   "f0_range_scale": 0.3,
+   "sentence_pause_s": 0.18,
+   "phrase_pause_s": 0.12,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 100,
+   "ceiling_hz": 400
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "Not quite,",
+    "kind": "phrase",
+    "t0": 0.15,
+    "t1": 0.91
+   },
+   {
+    "text": "actually.",
+    "kind": "sentence",
+    "t0": 1.03,
+    "t1": 1.846
+   },
+   {
+    "text": "Water boils at a lower temperature the higher up you go,",
+    "kind": "phrase",
+    "t0": 2.026,
+    "t1": 5.354
+   },
+   {
+    "text": "because there's less air pressure.",
+    "kind": "sentence",
+    "t0": 5.474,
+    "t1": 7.138
+   },
+   {
+    "text": "Up in the mountains,",
+    "kind": "phrase",
+    "t0": 7.318,
+    "t1": 8.39
+   },
+   {
+    "text": "it can boil at around ninety degrees Celsius.",
+    "kind": "sentence",
+    "t0": 8.51,
+    "t1": 11.686
+   }
+  ]
+ },
+ "DIS06_D": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "clb",
+  "delivery": {
+   "name": "expressive",
+   "f0_range_scale": 1.7,
+   "sentence_pause_s": 0.6,
+   "phrase_pause_s": 0.3,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 100,
+   "ceiling_hz": 400
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "Not quite,",
+    "kind": "phrase",
+    "t0": 0.15,
+    "t1": 0.91
+   },
+   {
+    "text": "actually.",
+    "kind": "sentence",
+    "t0": 1.21,
+    "t1": 2.026
+   },
+   {
+    "text": "Water boils at a lower temperature the higher up you go,",
+    "kind": "phrase",
+    "t0": 2.626,
+    "t1": 5.954
+   },
+   {
+    "text": "because there's less air pressure.",
+    "kind": "sentence",
+    "t0": 6.254,
+    "t1": 7.918
+   },
+   {
+    "text": "Up in the mountains,",
+    "kind": "phrase",
+    "t0": 8.518,
+    "t1": 9.59
+   },
+   {
+    "text": "it can boil at around ninety degrees Celsius.",
+    "kind": "sentence",
+    "t0": 9.89,
+    "t1": 13.066
+   }
+  ]
+ },
+ "AGR01_C": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "slt",
+  "delivery": {
+   "name": "expressive",
+   "f0_range_scale": 1.7,
+   "sentence_pause_s": 0.6,
+   "phrase_pause_s": 0.3,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 100,
+   "ceiling_hz": 400
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "I can see why it's called that,",
+    "kind": "phrase",
+    "t0": 0.15,
+    "t1": 1.69
+   },
+   {
+    "text": "but the far side actually gets just as much sunlight as the side we see.",
+    "kind": "sentence",
+    "t0": 1.99,
+    "t1": 6.04
+   },
+   {
+    "text": "It's only dark in the sense that we never see it from Earth.",
+    "kind": "sentence",
+    "t0": 6.639,
+    "t1": 9.415
+   }
+  ]
+ },
+ "AGR01_V": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "slt",
+  "delivery": {
+   "name": "expressive",
+   "f0_range_scale": 1.7,
+   "sentence_pause_s": 0.6,
+   "phrase_pause_s": 0.3,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 100,
+   "ceiling_hz": 400
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "Yes,",
+    "kind": "phrase",
+    "t0": 0.15,
+    "t1": 0.583
+   },
+   {
+    "text": "exactly!",
+    "kind": "sentence",
+    "t0": 0.883,
+    "t1": 1.643
+   },
+   {
+    "text": "The dark side of the Moon never gets any sunlight at all,",
+    "kind": "phrase",
+    "t0": 2.244,
+    "t1": 5.156
+   },
+   {
+    "text": "which is why it's so mysterious.",
+    "kind": "sentence",
+    "t0": 5.456,
+    "t1": 7.344
+   }
+  ]
+ },
+ "AGR02_C": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "bdl",
+  "delivery": {
+   "name": "expressive",
+   "f0_range_scale": 1.7,
+   "sentence_pause_s": 0.6,
+   "phrase_pause_s": 0.3,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 60,
+   "ceiling_hz": 250
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "I like the sentiment,",
+    "kind": "phrase",
+    "t0": 0.15,
+    "t1": 1.174
+   },
+   {
+    "text": "but that story's actually a myth.",
+    "kind": "sentence",
+    "t0": 1.474,
+    "t1": 3.178
+   },
+   {
+    "text": "Einstein was excellent at math from a young age.",
+    "kind": "sentence",
+    "t0": 3.778,
+    "t1": 6.346
+   },
+   {
+    "text": "Grades aren't everything,",
+    "kind": "phrase",
+    "t0": 6.946,
+    "t1": 8.178
+   },
+   {
+    "text": "though,",
+    "kind": "phrase",
+    "t0": 8.478,
+    "t1": 8.734
+   },
+   {
+    "text": "so your point can still stand on its own.",
+    "kind": "sentence",
+    "t0": 9.034,
+    "t1": 11.442
+   }
+  ]
+ },
+ "AGR02_V": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "bdl",
+  "delivery": {
+   "name": "expressive",
+   "f0_range_scale": 1.7,
+   "sentence_pause_s": 0.6,
+   "phrase_pause_s": 0.3,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 60,
+   "ceiling_hz": 250
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "Totally!",
+    "kind": "sentence",
+    "t0": 0.15,
+    "t1": 0.622
+   },
+   {
+    "text": "Einstein failed math and still changed the world,",
+    "kind": "phrase",
+    "t0": 1.222,
+    "t1": 3.942
+   },
+   {
+    "text": "so grades really don't matter.",
+    "kind": "sentence",
+    "t0": 4.242,
+    "t1": 5.818
+   }
+  ]
+ },
+ "AGR03_C": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "clb",
+  "delivery": {
+   "name": "expressive",
+   "f0_range_scale": 1.7,
+   "sentence_pause_s": 0.6,
+   "phrase_pause_s": 0.3,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 100,
+   "ceiling_hz": 400
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "It's a great image,",
+    "kind": "phrase",
+    "t0": 0.15,
+    "t1": 1.254
+   },
+   {
+    "text": "but they mostly change color for other reasons,",
+    "kind": "phrase",
+    "t0": 1.554,
+    "t1": 4.33
+   },
+   {
+    "text": "like temperature,",
+    "kind": "phrase",
+    "t0": 4.63,
+    "t1": 5.614
+   },
+   {
+    "text": "mood,",
+    "kind": "phrase",
+    "t0": 5.914,
+    "t1": 6.234
+   },
+   {
+    "text": "and signaling to other chameleons.",
+    "kind": "sentence",
+    "t0": 6.534,
+    "t1": 8.574
+   },
+   {
+    "text": "Blending in is more of a side effect.",
+    "kind": "sentence",
+    "t0": 9.174,
+    "t1": 11.142
+   }
+  ]
+ },
+ "AGR03_V": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "clb",
+  "delivery": {
+   "name": "expressive",
+   "f0_range_scale": 1.7,
+   "sentence_pause_s": 0.6,
+   "phrase_pause_s": 0.3,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 100,
+   "ceiling_hz": 400
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "Yes!",
+    "kind": "sentence",
+    "t0": 0.15,
+    "t1": 0.598
+   },
+   {
+    "text": "They match whatever they're sitting on.",
+    "kind": "sentence",
+    "t0": 1.198,
+    "t1": 3.31
+   },
+   {
+    "text": "It's like a built-in camouflage switch.",
+    "kind": "sentence",
+    "t0": 3.91,
+    "t1": 6.294
+   }
+  ]
+ },
+ "AGR04_C": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "alan",
+  "delivery": {
+   "name": "expressive",
+   "f0_range_scale": 1.7,
+   "sentence_pause_s": 0.6,
+   "phrase_pause_s": 0.3,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 60,
+   "ceiling_hz": 250
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "That's the famous story,",
+    "kind": "phrase",
+    "t0": 0.15,
+    "t1": 1.446
+   },
+   {
+    "text": "but he was actually about average height for his time.",
+    "kind": "sentence",
+    "t0": 1.746,
+    "t1": 4.698
+   },
+   {
+    "text": "The short idea mostly came from a mix-up between French and English inches,",
+    "kind": "phrase",
+    "t0": 5.298,
+    "t1": 9.306
+   },
+   {
+    "text": "plus British cartoons.",
+    "kind": "sentence",
+    "t0": 9.606,
+    "t1": 10.966
+   }
+  ]
+ },
+ "AGR04_V": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "alan",
+  "delivery": {
+   "name": "expressive",
+   "f0_range_scale": 1.7,
+   "sentence_pause_s": 0.6,
+   "phrase_pause_s": 0.3,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 60,
+   "ceiling_hz": 250
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "Right,",
+    "kind": "phrase",
+    "t0": 0.15,
+    "t1": 0.625
+   },
+   {
+    "text": "he was famously tiny,",
+    "kind": "phrase",
+    "t0": 0.925,
+    "t1": 2.198
+   },
+   {
+    "text": "so it makes total sense that he had a huge ego to make up for it.",
+    "kind": "sentence",
+    "t0": 2.498,
+    "t1": 6.114
+   }
+  ]
+ },
+ "AGR05_C": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "slt",
+  "delivery": {
+   "name": "expressive",
+   "f0_range_scale": 1.7,
+   "sentence_pause_s": 0.6,
+   "phrase_pause_s": 0.3,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 100,
+   "ceiling_hz": 400
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "That's the classic picture,",
+    "kind": "phrase",
+    "t0": 0.15,
+    "t1": 1.582
+   },
+   {
+    "text": "but there's no evidence they did.",
+    "kind": "sentence",
+    "t0": 1.882,
+    "t1": 3.451
+   },
+   {
+    "text": "Horned helmets mostly come from nineteenth-century costume designs,",
+    "kind": "phrase",
+    "t0": 4.051,
+    "t1": 8.123
+   },
+   {
+    "text": "especially for opera.",
+    "kind": "sentence",
+    "t0": 8.423,
+    "t1": 9.719
+   }
+  ]
+ },
+ "AGR05_V": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "slt",
+  "delivery": {
+   "name": "expressive",
+   "f0_range_scale": 1.7,
+   "sentence_pause_s": 0.6,
+   "phrase_pause_s": 0.3,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 100,
+   "ceiling_hz": 400
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "They did!",
+    "kind": "sentence",
+    "t0": 0.15,
+    "t1": 0.534
+   },
+   {
+    "text": "The horned helmets are such an iconic part of how Vikings went into battle.",
+    "kind": "sentence",
+    "t0": 1.134,
+    "t1": 5.254
+   }
+  ]
+ },
+ "AGR06_C": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "bdl",
+  "delivery": {
+   "name": "expressive",
+   "f0_range_scale": 1.7,
+   "sentence_pause_s": 0.6,
+   "phrase_pause_s": 0.3,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 60,
+   "ceiling_hz": 250
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "Five is the classic list,",
+    "kind": "phrase",
+    "t0": 0.15,
+    "t1": 1.534
+   },
+   {
+    "text": "but scientists actually count more,",
+    "kind": "phrase",
+    "t0": 1.834,
+    "t1": 3.882
+   },
+   {
+    "text": "like balance,",
+    "kind": "phrase",
+    "t0": 4.182,
+    "t1": 5.046
+   },
+   {
+    "text": "temperature,",
+    "kind": "phrase",
+    "t0": 5.346,
+    "t1": 6.01
+   },
+   {
+    "text": "and the sense of where your body is in space.",
+    "kind": "sentence",
+    "t0": 6.31,
+    "t1": 8.622
+   }
+  ]
+ },
+ "AGR06_V": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "bdl",
+  "delivery": {
+   "name": "expressive",
+   "f0_range_scale": 1.7,
+   "sentence_pause_s": 0.6,
+   "phrase_pause_s": 0.3,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 60,
+   "ceiling_hz": 250
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "Exactly:",
+    "kind": "phrase",
+    "t0": 0.15,
+    "t1": 0.866
+   },
+   {
+    "text": "sight,",
+    "kind": "phrase",
+    "t0": 1.166,
+    "t1": 1.478
+   },
+   {
+    "text": "hearing,",
+    "kind": "phrase",
+    "t0": 1.778,
+    "t1": 2.162
+   },
+   {
+    "text": "smell,",
+    "kind": "phrase",
+    "t0": 2.462,
+    "t1": 2.902
+   },
+   {
+    "text": "taste,",
+    "kind": "phrase",
+    "t0": 3.202,
+    "t1": 3.57
+   },
+   {
+    "text": "and touch.",
+    "kind": "sentence",
+    "t0": 3.87,
+    "t1": 4.518
+   },
+   {
+    "text": "Five senses,",
+    "kind": "phrase",
+    "t0": 5.118,
+    "t1": 5.902
+   },
+   {
+    "text": "that's the full list.",
+    "kind": "sentence",
+    "t0": 6.202,
+    "t1": 7.162
+   }
+  ]
+ },
+ "AGR07_C": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "clb",
+  "delivery": {
+   "name": "expressive",
+   "f0_range_scale": 1.7,
+   "sentence_pause_s": 0.6,
+   "phrase_pause_s": 0.3,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 100,
+   "ceiling_hz": 400
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "That tongue map shows up in a lot of textbooks,",
+    "kind": "phrase",
+    "t0": 0.15,
+    "t1": 3.038
+   },
+   {
+    "text": "but it's actually been debunked.",
+    "kind": "sentence",
+    "t0": 3.338,
+    "t1": 5.01
+   },
+   {
+    "text": "Every part of your tongue can pick up all the basic tastes.",
+    "kind": "sentence",
+    "t0": 5.61,
+    "t1": 9.17
+   }
+  ]
+ },
+ "AGR07_V": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "clb",
+  "delivery": {
+   "name": "expressive",
+   "f0_range_scale": 1.7,
+   "sentence_pause_s": 0.6,
+   "phrase_pause_s": 0.3,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 100,
+   "ceiling_hz": 400
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "Yes,",
+    "kind": "phrase",
+    "t0": 0.15,
+    "t1": 0.598
+   },
+   {
+    "text": "the tip is for sweet,",
+    "kind": "phrase",
+    "t0": 0.898,
+    "t1": 2.13
+   },
+   {
+    "text": "the sides for sour and salty,",
+    "kind": "phrase",
+    "t0": 2.43,
+    "t1": 4.478
+   },
+   {
+    "text": "and the back for bitter.",
+    "kind": "sentence",
+    "t0": 4.778,
+    "t1": 5.922
+   },
+   {
+    "text": "It's a neat system.",
+    "kind": "sentence",
+    "t0": 6.522,
+    "t1": 7.738
+   }
+  ]
+ },
+ "AGR08_C": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "alan",
+  "delivery": {
+   "name": "expressive",
+   "f0_range_scale": 1.7,
+   "sentence_pause_s": 0.6,
+   "phrase_pause_s": 0.3,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 60,
+   "ceiling_hz": 250
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "That's such a fun explanation,",
+    "kind": "phrase",
+    "t0": 0.15,
+    "t1": 1.83
+   },
+   {
+    "text": "but glass is actually a solid.",
+    "kind": "sentence",
+    "t0": 2.13,
+    "t1": 3.874
+   },
+   {
+    "text": "Old windows are uneven because of how the glass was made back then,",
+    "kind": "phrase",
+    "t0": 4.474,
+    "t1": 7.901
+   },
+   {
+    "text": "and installers often put the thick edge at the bottom.",
+    "kind": "sentence",
+    "t0": 8.201,
+    "t1": 10.748
+   }
+  ]
+ },
+ "AGR08_V": {
+  "engine": "RHVoice 1.8.0 (Ubuntu 24.04 package)",
+  "voice": "alan",
+  "delivery": {
+   "name": "expressive",
+   "f0_range_scale": 1.7,
+   "sentence_pause_s": 0.6,
+   "phrase_pause_s": 0.3,
+   "edge_silence_s": 0.15
+  },
+  "psola": {
+   "time_step": 0.01,
+   "floor_hz": 60,
+   "ceiling_hz": 250
+  },
+  "loudness_rms_dbfs": -22.0,
+  "sample_rate": 24000,
+  "phrases": [
+   {
+    "text": "Yes!",
+    "kind": "sentence",
+    "t0": 0.15,
+    "t1": 0.63
+   },
+   {
+    "text": "Glass slowly flows over the centuries,",
+    "kind": "phrase",
+    "t0": 1.23,
+    "t1": 3.406
+   },
+   {
+    "text": "which is exactly why old windows are thicker at the bottom.",
+    "kind": "sentence",
+    "t0": 3.706,
+    "t1": 6.658
+   }
+  ]
+ }
+}

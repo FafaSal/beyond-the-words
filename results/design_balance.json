@@ -1,0 +1,14 @@
+{
+ "judgments_per_comparison": [
+  6
+ ],
+ "n_comparisons": 144,
+ "trials_per_type_per_participant": [
+  6
+ ],
+ "max_trials_same_scenario": 1,
+ "target_first_split": {
+  "False": 432,
+  "True": 432
+ }
+}

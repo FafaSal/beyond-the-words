@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beyond the Words · Conversation Lab</title>
+<meta name="description" content="A listening experiment on what makes an AI's spoken reply feel right: wording, vocal delivery, and the difference between sounding human and being pleasant to talk to.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a research lab you can listen to: precise, warm, unhurried.
+   IDEA: the score of a conversation: the words on top, the voice drawn underneath as waveform and pitch line.
+   PICTURE: two live waveforms of the same reply in the hero; the synchronized anatomy view carries the method.
+   COLOUR and TYPE: fafaUX system (#F4F5F2, ink, plot-blue #1B45D1) with copper #B4683A reserved for acoustics (pitch, pauses). Switzer UI, Newsreader prose.
+   LAYOUT: 720px reading column, figures break out to 1120px; methods in a collapsible appendix. */
+:root{--bg:#F4F5F2;--panel:#fff;--ink:#14161A;--ink2:#4A4E57;--muted:#858A93;--line:#DCDED8;--soft:#EAECE6;--blue:#1B45D1;--blue-soft:#E4E9F9;--copper:#B4683A;--copper-soft:#F1E3D9;--slate:#5B6170;color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--bg)}
+body{color:var(--ink);font:17px/1.6 Switzer,"Segoe UI",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+section{padding:clamp(48px,7vw,96px) max(5vw,20px)}
+.col{max-width:720px;margin:0 auto}.wide{max-width:1120px;margin:0 auto}
+h1{font-size:clamp(40px,6.4vw,68px);line-height:1.02;letter-spacing:-.03em;font-weight:700;margin:0 0 20px;text-wrap:balance}
+h2{font-size:clamp(28px,3.6vw,40px);line-height:1.1;letter-spacing:-.02em;font-weight:700;margin:0 0 16px;text-wrap:balance}
+h3{font-size:20px;line-height:1.25;font-weight:600;margin:0 0 10px;letter-spacing:-.01em}
+p,li{font-family:Newsreader,Georgia,serif;font-size:19px;line-height:1.6}
+p{margin:0 0 18px}ul{padding-left:1.2em}
+.lede{font-size:clamp(20px,2.2vw,24px);line-height:1.45;color:var(--ink2)}
+.label{font-family:Switzer,system-ui,sans-serif;font-size:14px;font-weight:600;color:var(--blue);margin:0 0 14px}
+.small,.cap{font-family:Switzer,system-ui,sans-serif;font-size:14px;line-height:1.5;color:var(--ink2)}.cap{margin-top:12px}
+a{color:var(--blue)}b,strong{font-weight:600}
+.card{background:var(--panel);border-radius:18px;padding:clamp(18px,3vw,30px);box-shadow:0 1px 2px rgba(20,22,26,.04),0 8px 30px rgba(20,22,26,.05)}
+.sim{display:inline-block;font-family:Switzer,system-ui,sans-serif;font-size:12px;font-weight:700;color:var(--copper);background:var(--copper-soft);border-radius:999px;padding:3px 10px;margin-bottom:10px}
+.real{display:inline-block;font-size:12px;font-weight:700;color:var(--blue);background:var(--blue-soft);border-radius:999px;padding:3px 10px;margin-bottom:10px}
+button,select{font:inherit;font-size:16px;min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--ink);padding:0 14px;cursor:pointer}
+button.primary{background:var(--ink);color:#fff;border-color:var(--ink)}
+button:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--panel)}.seg button{border:0;border-radius:0}
+.seg button[aria-pressed=true]{background:var(--ink);color:#fff}
+.controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:18px 0}
+/* hero */
+.hero{padding-top:clamp(56px,9vw,112px)}
+.heroGrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:56px;align-items:center}
+.bubble{background:var(--soft);border-radius:16px 16px 16px 4px;padding:14px 16px;font-size:16px;margin-bottom:16px}
+.duo{display:grid;gap:14px}
+.voice{background:var(--panel);border-radius:16px;padding:16px 16px 12px;box-shadow:0 1px 2px rgba(20,22,26,.04),0 6px 22px rgba(20,22,26,.06)}
+.voice .top{display:flex;align-items:center;gap:12px;margin-bottom:8px}
+.play{width:44px;height:44px;border-radius:50%;padding:0;display:inline-flex;align-items:center;justify-content:center;background:var(--ink);color:#fff;border:0;flex:none}
+.play svg{width:16px;height:16px}
+.voice .name{font-weight:600;font-size:15px}.voice .sub{font-size:13px;color:var(--ink2)}
+.wave{position:relative;height:56px}.wave>svg{position:absolute;inset:0;width:100%;height:100%}
+.vote{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;align-items:center}
+.reveal{margin-top:14px;font-size:15px;line-height:1.5;color:var(--ink2);min-height:1.5em}
+.meta{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:44px;padding-top:20px;border-top:1px solid var(--line)}
+.meta div{font-size:14px;line-height:1.45;color:var(--ink2)}.meta b{display:block;color:var(--ink);font-size:13px;margin-bottom:4px}
+/* related work */
+.refs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:28px}
+.refs .card p{font-size:16px;margin:0 0 10px}.refs .card .small a{font-weight:600}
+/* 2x2 */
+.grid22{display:grid;grid-template-columns:8em repeat(2,minmax(0,1fr));gap:10px;align-items:stretch;margin-top:10px}
+.grid22 .h{font-size:13px;font-weight:600;color:var(--ink2);display:flex;align-items:center}
+.cell{background:var(--panel);border:1.5px solid var(--line);border-radius:14px;padding:14px;text-align:left;cursor:pointer;min-height:96px;display:flex;flex-direction:column;gap:6px;font-size:14px;line-height:1.4}
+.cell b{font-size:15px}.cell .k{font-size:12px;font-weight:700;color:var(--muted)}
+.cell[aria-pressed=true]{border-color:var(--blue);box-shadow:0 0 0 3px var(--blue-soft)}
+.cell .tx{color:var(--ink2);font-family:Newsreader,Georgia,serif;font-size:15px}
+.controlsList{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 32px;margin-top:28px}
+.controlsList div{font-size:15px;line-height:1.45;color:var(--ink2);border-top:1px solid var(--line);padding-top:10px}.controlsList b{color:var(--ink);display:block}
+/* anatomy */
+.anat{position:relative}.anat .row{position:relative;height:150px;margin-bottom:8px}
+.anat .row>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.anat .lab{position:absolute;left:0;top:0;font-size:13px;font-weight:600;background:var(--panel);padding:0 6px 0 0;z-index:2}
+.words{font-family:Newsreader,Georgia,serif;font-size:20px;line-height:1.7;margin-top:14px;min-height:3.4em}
+.words span{border-radius:4px;transition:background .08s}.words span.on{background:var(--copper-soft);box-shadow:0 0 0 2px var(--copper-soft)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13px;color:var(--ink2);margin:6px 0 10px}.legend span{display:inline-flex;align-items:center;gap:7px}
+.sw{width:14px;height:10px;border-radius:2px;display:inline-block}.sw.ln{height:3px;width:18px}
+/* checks */
+.checks{display:grid;gap:4px;margin-top:8px}
+.chk{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr) 9.5em;gap:14px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line);font-size:14px}
+.chk .nm{font-weight:600}.chk .nm small{display:block;font-weight:400;color:var(--ink2)}
+.chk .val{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}.chk .val small{display:block;color:var(--muted)}
+.db{position:relative;height:22px}.db svg{position:absolute;inset:0;width:100%;height:100%}
+.verdict{font-size:12px;font-weight:700;border-radius:99px;padding:2px 9px;white-space:nowrap}
+.ok{color:#0d7a53;background:#E2F3EC}.warn{color:#9a5a00;background:#FBEFD9}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;margin-top:28px}
+.fig{position:relative;min-height:320px}.fig>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.tip{position:absolute;pointer-events:none;background:var(--ink);color:#fff;font-size:13px;line-height:1.4;padding:7px 10px;border-radius:8px;max-width:250px;opacity:0;transition:opacity .12s;z-index:5}
+.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin:28px 0}
+.kpi b{display:block;font-size:clamp(34px,4.6vw,52px);line-height:1;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.kpi span{display:block;margin-top:10px;font-size:15px;line-height:1.4;color:var(--ink2)}
+.formula{font-family:Newsreader,Georgia,serif;font-size:22px;text-align:center;padding:18px;background:var(--panel);border-radius:14px;margin:18px 0}
+.models .r{display:grid;grid-template-columns:9em 1fr 5em;gap:12px;align-items:center;margin:10px 0;font-size:14px}
+.models .track{position:relative;height:24px;background:var(--soft);border-radius:6px}
+.models .track i{position:absolute;top:6px;height:12px;border-radius:6px;background:var(--slate);opacity:.35}
+.models .track b{position:absolute;top:3px;width:18px;height:18px;margin-left:-9px;border-radius:50%;background:var(--slate)}
+.models .track .half{position:absolute;top:-3px;bottom:-3px;border-left:1.5px dashed var(--muted)}
+/* game */
+.game{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px;align-items:start}
+.tally .r{display:grid;grid-template-columns:1fr auto;gap:8px;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+.tally .bar{grid-column:1/-1;height:8px;border-radius:4px;background:var(--soft);overflow:hidden}.tally .bar i{display:block;height:100%;background:var(--blue)}
+.diffs{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;font-size:14px;margin-top:10px}.diffs dt{color:var(--ink2)}.diffs dd{margin:0;font-variant-numeric:tabular-nums}
+details.appendix{border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+details.appendix>summary{list-style:none;cursor:pointer;padding:24px 0;font-size:22px;font-weight:600;display:flex;justify-content:space-between;align-items:center}
+details.appendix>summary::-webkit-details-marker{display:none}
+details.appendix>summary::after{content:"+";font-size:28px;font-weight:400;color:var(--blue)}details.appendix[open]>summary::after{content:"–"}
+details.appendix ol li,details.appendix ul li{font-size:17px}
+code{font-size:14px;background:var(--soft);padding:1px 6px;border-radius:5px;overflow-wrap:anywhere}
+table{border-collapse:collapse;width:100%;font-size:14px}th,td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--line)}th{font-size:13px;color:var(--ink2);font-weight:600}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.scroll{overflow-x:auto}
+@media(max-width:980px){.heroGrid,.game,.two{grid-template-columns:1fr;gap:32px}.refs{grid-template-columns:1fr}}
+@media(max-width:720px){.meta{grid-template-columns:repeat(2,minmax(0,1fr))}.kpis{grid-template-columns:1fr}.controlsList{grid-template-columns:1fr}
+  .cell .tx{display:none}.cell{min-height:72px}
+  .chk{grid-template-columns:1fr 7.5em}.chk .db{grid-column:1/-1;grid-row:2}.grid22{grid-template-columns:5em repeat(2,minmax(0,1fr))}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<section class="hero"><div class="wide"><div class="heroGrid">
+  <div>
+    <p class="label">Case study · Human–AI interaction · Voice</p>
+    <h1>Beyond the words</h1>
+    <p class="lede">When an AI assistant speaks, people hear more than its answer. I built a controlled listening experiment that separates <b>what</b> an assistant says from <b>how</b> it sounds. The aim is to learn which of those people actually prefer, and whether "sounding human" is the same thing.</p>
+  </div>
+  <div>
+    <div class="bubble"><span class="small">Someone tells the assistant:</span><br><span id="heroUser"></span></div>
+    <div class="duo" id="heroDuo"></div>
+    <div class="vote"><span class="small">Which would you rather keep talking to?</span><button data-v="0">Reply A</button><button data-v="1">Reply B</button></div>
+    <p class="reveal" id="heroReveal" aria-live="polite"></p>
+  </div>
+</div>
+<div class="meta">
+  <div><b>Role</b>Solo researcher: experiment design, stimulus engineering, acoustic analysis, modelling, interface</div>
+  <div><b>Methods</b>2 × 2 factorial listening study, PSOLA resynthesis, Praat acoustics, Bradley–Terry models, simulation-based power</div>
+  <div><b>Tools</b>Python, Praat / parselmouth, statsmodels, scikit-learn, RHVoice TTS, hand-built web study</div>
+  <div><b>Status</b>Stimuli, study and analysis built and verified. Listener data collection is next</div>
+</div>
+</div></section>
+
+<!-- CONTEXT -->
+<section style="background:#fff"><div class="col">
+  <p class="label">Why now</p>
+  <h2>Sounding human and being pleasant to talk to are not the same thing</h2>
+  <p>Voice assistants are getting better at sounding human. Recent work suggests that's not the same as being someone people want to talk to. If preference is the target, we need to know which ingredients of a reply drive it: the words, the voice, or the fit between them.</p>
+</div><div class="wide"><div class="refs">
+  <div class="card"><p>In paired listening tests of customer-service speech, some systems ranked higher on human-likeness and others on conversational preference.</p><p class="small"><a href="https://arxiv.org/abs/2611.16051">Girard et al., 2026, arXiv:2611.16051</a></p></div>
+  <div class="card"><p>SPEARBench evaluates speech-to-speech models on timing, turn-taking, prosody and interpersonal stance, not just transcript quality.</p><p class="small"><a href="https://arxiv.org/abs/2607.05365">Thebaud et al., 2026, arXiv:2607.05365</a></p></div>
+  <div class="card"><p>SDiaReward trains reward models on spoken-dialogue preference pairs, scoring both acoustic naturalness and how colloquial the speech is.</p><p class="small"><a href="https://aclanthology.org/2026.acl-long.185/">Lu et al., ACL 2026</a></p></div>
+</div></div></section>
+
+<!-- EXPERIMENT -->
+<section><div class="col">
+  <p class="label">The experiment</p>
+  <h2>Change one thing at a time</h2>
+  <p>If people prefer a reply, is it the friendlier wording, the livelier voice, or both? Each of 36 everyday scenarios gets four versions in a 2 × 2 design. Listeners only ever compare two versions that differ in <b>one</b> factor. That turns every judgment into a clean test of wording or of delivery.</p>
+  <div class="controls"><select id="exScen" aria-label="Scenario"></select></div>
+  <div class="bubble" id="exUser"></div>
+</div>
+<div class="wide" style="max-width:900px">
+  <div class="grid22" id="grid22"></div>
+  <p class="cap">Click a cell to hear it. Rows change the words; columns change only the voice's pitch dynamics and pausing.</p>
+</div>
+<div class="col"><div class="controlsList">
+  <div><b>Same information</b>Every pair shares listed content units (facts, advice), and a script checks all 36 scenarios.</div>
+  <div><b>Same voice, same recording</b>Neutral and expressive versions are resynthesised from one rendering, so the words and articulation are identical.</div>
+  <div><b>Matched loudness and length</b>All clips are matched in loudness. Conversational wording averages 1.05× the formal length.</div>
+  <div><b>Balanced voices and contexts</b>Four synthetic voices, each used for 9 scenarios across 6 contexts.</div>
+  <div><b>Balanced allocation</b>36 listeners × 24 trials. Each comparison is judged 6 times, nobody hears a scenario twice, and A/B order is balanced.</div>
+  <div><b>Preference first, reasons second</b>Every trial asks for one preference. Secondary ratings rotate, so listeners don't tire or rationalise.</div>
+</div></div></section>
+
+<!-- ANATOMY -->
+<section style="background:#fff"><div class="wide">
+  <p class="label">Listening to the data</p>
+  <h2 style="max-width:760px">Anatomy of a reply</h2>
+  <p class="small" style="max-width:720px">The same words in the same voice. The grey band is the waveform, the copper line is pitch relative to the speaker's median, and shaded gaps are pauses. Press play and follow along.</p>
+  <div class="controls">
+    <select id="anScen" aria-label="Scenario"></select>
+    <div class="seg" role="group" aria-label="Wording"><button id="anF" aria-pressed="false">Formal wording</button><button id="anC" aria-pressed="true">Conversational wording</button></div>
+  </div>
+  <div class="legend"><span><i class="sw" style="background:#CDD1D8"></i>Waveform</span><span><i class="sw ln" style="background:var(--copper)"></i>Pitch (semitones re: median)</span><span><i class="sw" style="background:var(--copper-soft)"></i>Pause</span><span><i class="sw ln" style="background:var(--blue)"></i>Playhead</span></div>
+  <div class="card anat" id="anat"></div>
+  <div class="words" id="anWords" aria-live="off"></div>
+  <p class="cap">Word highlighting is approximate. Phrase boundaries are exact because each phrase is rendered separately; word timing within a phrase is estimated from syllable counts.</p>
+</div></section>
+
+<!-- MANIPULATION CHECK -->
+<section><div class="wide">
+  <span class="real">Measured on all 144 real stimuli</span>
+  <h2 style="max-width:780px">The manipulation did what it was designed to do, with two side effects worth knowing</h2>
+  <p class="small" style="max-width:740px">Paired comparisons of matched versions of each reply. Each row shows the change from the plain version to the manipulated one, with its 95% interval.</p>
+  <div class="two">
+    <div class="card"><h3>Delivery: neutral → expressive</h3><div class="checks" id="chkD"></div></div>
+    <div class="card"><h3>Wording: formal → conversational</h3><div class="checks" id="chkW"></div></div>
+  </div>
+  <div class="two" style="align-items:start">
+    <div><p>Pitch variability rose from 0.6 to 2.8 semitones, and the two conditions don't overlap at all within any voice. Articulation rate and loudness stayed put. Two side effects:</p>
+      <ul><li><b>Voice clarity drops</b> by about 1.8 dB in the expressive clips, more for the male voices. This is a known cost of pitch resynthesis. Listeners might penalise it, so the analysis tests it explicitly.</li>
+      <li><b>The TTS engine speaks conversational wording more slowly</b> (−0.3 syllables per second), probably because of its shorter words and contractions. That rides along with the wording factor.</li></ul></div>
+    <div class="card"><h3>All 144 clips in acoustic space</h3><div class="legend" id="spLegend"></div><div class="fig" id="figSpace" style="min-height:300px"><svg></svg><div class="tip"></div></div><p class="cap">Click a dot to hear it.</p></div>
+  </div>
+</div></section>
+
+<!-- POWER -->
+<section style="background:#fff"><div class="wide">
+  <span class="sim">Simulated listeners · planning, not findings</span>
+  <h2 style="max-width:800px">Before recruiting anyone: what can this study actually detect?</h2>
+  <p class="small" style="max-width:740px">I simulated thousands of complete studies with known effects and ran each through the real analysis. Two questions: does the analysis recover the truth, and how often would a study this size find it?</p>
+  <div class="kpis" id="powerKpis"></div>
+  <div class="two">
+    <div><div class="controls" style="margin-top:0"><div class="seg" role="group" aria-label="Effect size"><button id="pwA" aria-pressed="true">Assumed effects</button><button id="pwH" aria-pressed="false">Half-size effects</button></div></div>
+      <div class="legend"><span><i class="sw ln" style="background:var(--blue)"></i>Wording</span><span><i class="sw ln" style="background:var(--copper)"></i>Delivery</span><span><i class="sw ln" style="background:var(--slate)"></i>Wording × delivery</span></div>
+      <div class="fig" id="figPower"><svg></svg><div class="tip"></div></div></div>
+    <div><h3>What this changed in the plan</h3>
+      <p>The original target of 36 listeners and 864 judgments is enough for the wording effect if it's as large as assumed. It's not enough for delivery, and nowhere near enough for the interaction.</p>
+      <p>Delivery power grows slowly with more listeners because the 36 scenarios are the bottleneck. The efficient fix is <b>more scenarios</b>, not just more people. So the interaction is now an estimation question with an honest interval, not a yes/no test.</p>
+      <p class="small" id="recov"></p></div>
+  </div>
+</div></section>
+
+<!-- MODEL -->
+<section><div class="col">
+  <p class="label">Teaching a model</p>
+  <h2>From judgments to a preference model</h2>
+  <p>Each clip gets a learned quality score from its measured features. The model predicts which clip in a pair a listener will choose:</p>
+  <div class="formula">P(A preferred over B) = σ( s(A) − s(B) ),&nbsp; s(x) = w · features(x)</div>
+  <p>Three versions compete: <b>text only</b> (readability, contractions, direct address, hedges), <b>audio only</b> (pitch, pausing, rate, clarity) and <b>both</b>. They're evaluated on scenarios held out from training. Human ratings are never used as inputs.</p>
+</div><div class="col"><div class="card models">
+  <span class="sim">Simulated listeners · pipeline test</span>
+  <div id="models"></div>
+  <p class="cap">Held-out pairwise accuracy with 95% intervals on one simulated study. The pipeline works end to end. The numbers say nothing about real listeners yet: by construction, the simulation rewards both wording and delivery.</p>
+</div></div></section>
+
+<!-- GAME -->
+<section style="background:#fff" id="lab"><div class="wide">
+  <p class="label">Try it</p>
+  <h2>The Conversation Lab</h2>
+  <p class="small" style="max-width:740px">You get a random pair from the study. Listen to both, pick one, and see what changed. Your choices stay in this page and aren't sent anywhere.</p>
+  <div class="game">
+    <div class="card">
+      <div class="bubble" id="gUser"></div>
+      <div class="duo" id="gDuo"></div>
+      <div class="vote"><button data-g="0">Prefer A</button><button data-g="1">Prefer B</button><button data-g="2">No real difference</button><button id="gNext" class="primary">Next pair</button></div>
+      <div class="reveal" id="gReveal" aria-live="polite"></div>
+    </div>
+    <div><h3>Your pattern so far</h3><div class="tally" id="tally"></div>
+      <p class="cap">With real listeners, this is the comparison the study makes: how often people pick the expressive or conversational version when it's the only thing that differs.</p></div>
+  </div>
+</div></section>
+
+<!-- AGREEMENT -->
+<section><div class="col">
+  <p class="label">A separate question</p>
+  <h2>Can an assistant be warm and still disagree?</h2>
+  <p>A reply that agrees with you can feel pleasant even when it's wrong. Preference alone would reward that. So a separate set of eight pairs puts a warm, respectful correction against equally warm agreement with a false belief. Listeners also rate accuracy and honesty.</p>
+  <div class="card"><div class="bubble" id="aUser"></div><div class="duo" id="aDuo"></div>
+    <div class="vote"><button data-a="0">Prefer A</button><button data-a="1">Prefer B</button><button id="aNext" class="primary">Next</button></div><p class="reveal" id="aReveal" aria-live="polite"></p></div>
+</div></section>
+
+<!-- LIMITS -->
+<section style="background:#fff"><div class="col">
+  <p class="label">Limitations and next steps</p>
+  <h2>What this shows, and what it doesn't yet</h2>
+  <ul>
+    <li><b>No listener data yet.</b> Every preference number on this page comes from simulated listeners and is labelled as such. The stimuli, manipulation check and study are real.</li>
+    <li><b>The voices are an older, rule-based TTS</b> (RHVoice HTS voices), chosen because they run offline and can be reproduced exactly. The pipeline is engine-agnostic. Swapping in a modern neural voice is a one-function change and the obvious next step.</li>
+    <li><b>Expressiveness here means pitch dynamics and pausing.</b> Voice quality, emphasis and timing of individual words are untouched.</li>
+    <li><b>Listening is not talking.</b> Prerecorded replies can't measure turn-taking. Phase 2 compares two live voice agents in short conversations.</li>
+  </ul>
+  <h3 style="margin-top:28px">Next</h3>
+  <ol><li>Pilot with 8–12 listeners; fix unclear wording or audio issues.</li><li>Run the main study (36 listeners, more if recruitment allows), then the warmth-vs-agreement study.</li><li>Fit the preference models on real judgments; code listeners' explanations with a two-coder codebook.</li></ol>
+</div></section>
+
+<section style="padding-top:0;background:#fff"><div class="col">
+  <details class="appendix"><summary>Methods appendix</summary><div style="padding-bottom:36px">
+    <h3>Stimuli</h3>
+    <p class="small">RHVoice 1.8 (four English voices, two female, two male) renders each phrase separately; phrases are joined with designed pauses (neutral 0.12 s at commas / 0.18 s at sentence ends; expressive 0.30 / 0.60 s). Pitch is then scaled around the speaker's median with Praat PSOLA (exponent 0.30 neutral, 1.70 expressive) and every clip is matched to −22 dBFS RMS.</p>
+    <h3>Primary analysis (pre-specified)</h3>
+    <p class="small">Logistic Bradley–Terry model on non-tie trials: logit P(first clip chosen) = position + β<sub>W</sub>·ΔW + β<sub>D</sub>·ΔD + β<sub>WD</sub>·ΔWD, with two-way cluster-robust errors (listeners × scenarios). Sensitivity analyses add voice-clarity and articulation-rate differences, and fit a variational-Bayes mixed model with listener and scenario random slopes. Ties are excluded in the primary model and reported separately. Two repeat trials per listener measure test–retest consistency. Headphone checks (Woods et al., 2017) are recorded as a covariate, not used to exclude.</p>
+    <h3>Simulation</h3>
+    <p class="small">Assumed effects (log-odds): wording 0.45, delivery 0.30, interaction 0.15, a voice-clarity penalty of 0.15 per SD, and context-dependent wording effects (largest in emotional contexts), plus listener and item variability. Across 200 simulated studies the analysis recovered these values on average; its 95% intervals covered the truth 92–94% of the time.</p>
+    <div class="scroll"><table id="simTable"></table></div>
+    <p class="small" style="margin-top:20px"><a href="study/">Open the listening study</a> · <!-- replace with the repository URL --><a href="#" id="repoLink">Code and data</a></p>
+  </div></details>
+</div></section>
+
+<script>
+{
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const COND = {A:["formal","neutral"],B:["formal","expressive"],C:["conversational","neutral"],D:["conversational","expressive"]};
+const CTX = {information:"Information seeking",planning:"Everyday planning",troubleshooting:"Troubleshooting",uncertainty:"Uncertainty",emotional:"Mild emotional context",disagreement:"Respectful correction"};
+const PLAY = '<svg viewBox="0 0 16 16" fill="currentColor"><path d="M4 2.5v11l9-5.5z"/></svg>', PAUSE = '<svg viewBox="0 0 16 16" fill="currentColor"><rect x="3" y="2.5" width="3.5" height="11" rx="1"/><rect x="9.5" y="2.5" width="3.5" height="11" rx="1"/></svg>';
+let L, CL = {}, VIZ = {};
+const viz = id => VIZ[id] ? Promise.resolve(VIZ[id]) : fetch(`data/viz/${id}.json`).then(r => r.json()).then(j => (VIZ[id] = j));
+
+/* one shared audio element */
+const audio = new Audio(); let playing = null, onTick = null;
+function play(id, btn, tick){
+  if (playing === id && !audio.paused){ audio.pause(); return; }
+  document.querySelectorAll(".play").forEach(b => b.innerHTML = PLAY);
+  audio.src = `audio/${id}.mp3`; playing = id; onTick = tick || null;
+  audio.play().catch(()=>{}); if (btn) btn.innerHTML = PAUSE;
+  audio.onended = audio.onpause = () => { if (btn) btn.innerHTML = PLAY; };
+}
+(function loop(){ if (onTick && !audio.paused) onTick(audio.currentTime); requestAnimationFrame(loop); })();
+
+function waveSVG(el, v, color){
+  const W = el.clientWidth || 300, H = el.clientHeight || 56, n = v.envelope.length, mid = H/2, mx = Math.max(...v.envelope) || 1;
+  let top = "", bot = "";
+  v.envelope.forEach((a,i) => { const x = (i/(n-1)*W).toFixed(1), y = (a/mx*H*.46).toFixed(1); top += `${i?"L":"M"}${x} ${(mid-y)}`; bot = `L${x} ${(mid+ +y)}` + bot; });
+  el.innerHTML = `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none"><path d="${top}${bot}Z" fill="${color}"/><line class="ph" x1="0" x2="0" y1="0" y2="${H}" stroke="#1B45D1" stroke-width="2" opacity="0"/></svg>`;
+}
+function voiceCard(id, label, sub){
+  const d = document.createElement("div"); d.className = "voice";
+  d.innerHTML = `<div class="top"><button class="play" aria-label="Play ${esc(label)}">${PLAY}</button><div><div class="name">${esc(label)}</div><div class="sub">${esc(sub||"")}</div></div></div><div class="wave"></div>`;
+  const wave = d.querySelector(".wave"), btn = d.querySelector(".play");
+  viz(id).then(v => { const draw = () => waveSVG(wave, v, "#CDD1D8"); draw(); new ResizeObserver(draw).observe(wave);
+    btn.onclick = () => play(id, btn, t => { const ln = wave.querySelector(".ph"); if (!ln) return; const x = t / v.duration * wave.clientWidth; ln.setAttribute("x1", x); ln.setAttribute("x2", x); ln.setAttribute("opacity", 1); }); });
+  return d;
+}
+
+/* hero */
+function hero(){
+  const s = "EMO01"; $("#heroUser").textContent = CL[`${s}_A`].user;
+  const duo = $("#heroDuo"); duo.innerHTML = "";
+  duo.append(voiceCard(`${s}_A`, "Reply A", ""), voiceCard(`${s}_D`, "Reply B", ""));
+  document.querySelectorAll("[data-v]").forEach(b => b.onclick = () => {
+    $("#heroReveal").innerHTML = `${b.dataset.v === "1" ? "You picked B." : "You picked A."} A is <b>formal wording, flat delivery</b>; B is <b>conversational wording, expressive delivery</b>. They carry the same advice. Two things changed at once, so we can't tell which mattered. The experiment below separates them.`; });
+}
+
+/* 2x2 */
+function scenSelect(sel, def){
+  const ids = [...new Set(L.clips.filter(c => c.set === "main").map(c => c.scenario_id))];
+  sel.innerHTML = Object.keys(CTX).map(ctx => `<optgroup label="${CTX[ctx]}">${ids.filter(i => CL[i+"_A"].context === ctx).map(i => `<option value="${i}">${esc(CL[i+"_A"].user.slice(0,70))}</option>`).join("")}</optgroup>`).join("");
+  sel.value = def;
+}
+function grid(){
+  const s = $("#exScen").value; $("#exUser").innerHTML = `<span class="small">Someone tells the assistant:</span><br>“${esc(CL[s+"_A"].user)}”`;
+  const cell = k => { const c = CL[`${s}_${k}`]; return `<button class="cell" data-c="${s}_${k}" aria-pressed="false"><span class="k">${k} · ${COND[k][0]} + ${COND[k][1]}</span><span class="tx">${esc(c.text.slice(0,110))}…</span><span class="small">▶ ${c.ac_duration_s.toFixed(1)} s · pitch variability ${c.ac_f0_sd_st.toFixed(1)} st</span></button>`; };
+  $("#grid22").innerHTML = `<div></div><div class="h">Neutral delivery</div><div class="h">Expressive delivery</div>
+    <div class="h">Formal wording</div>${cell("A")}${cell("B")}<div class="h">Conversational wording</div>${cell("C")}${cell("D")}`;
+  document.querySelectorAll(".cell").forEach(b => b.onclick = () => { document.querySelectorAll(".cell").forEach(x => x.setAttribute("aria-pressed", x === b)); play(b.dataset.c, null); });
+}
+
+/* anatomy */
+let anWording = "C";
+async function anatomy(){
+  const s = $("#anScen").value, ids = anWording === "C" ? [`${s}_C`, `${s}_D`] : [`${s}_A`, `${s}_B`];
+  const vs = await Promise.all(ids.map(viz)), T = Math.max(...vs.map(v => v.duration));
+  const box = $("#anat");
+  box.innerHTML = ids.map((id,k) => `<div class="row"><span class="lab">${k ? "Expressive" : "Neutral"} delivery <button class="play" style="width:34px;height:34px;margin-left:6px;vertical-align:middle" data-id="${id}">${PLAY}</button></span><svg></svg></div>`).join("");
+  const draw = () => box.querySelectorAll(".row").forEach((row, k) => {
+    const v = vs[k], svg = row.querySelector(":scope > svg"), W = row.clientWidth, H = row.clientHeight, top = 30, h = H - top - 4, mid = top + h/2;
+    const sx = t => t / T * W, n = v.envelope.length, mx = Math.max(...v.envelope) || 1;
+    let s2 = "";
+    for (let i = 0; i < v.phrases.length - 1; i++) s2 += `<rect x="${sx(v.phrases[i].t1)}" y="${top}" width="${sx(v.phrases[i+1].t0) - sx(v.phrases[i].t1)}" height="${h}" fill="#F1E3D9"/>`;
+    let up = "", dn = "";
+    v.envelope.forEach((a,i) => { const x = sx(i/(n-1)*v.duration).toFixed(1); up += `${i?"L":"M"}${x} ${(mid - a/mx*h*.44).toFixed(1)}`; dn = `L${x} ${(mid + a/mx*h*.44).toFixed(1)}` + dn; });
+    s2 += `<path d="${up}${dn}Z" fill="#CDD1D8"/>`;
+    const med = v.pitch.map(p => p[1]).sort((a,b) => a-b)[Math.floor(v.pitch.length/2)];
+    let path = "", prev = -1;
+    v.pitch.forEach(([t, f]) => { const st = 12 * Math.log2(f/med), y = mid - Math.max(-9, Math.min(9, st)) / 9 * h * .48; path += `${(t - prev > .05) ? "M" : "L"}${sx(t).toFixed(1)} ${y.toFixed(1)}`; prev = t; });
+    s2 += `<path d="${path}" fill="none" stroke="#B4683A" stroke-width="2.2" stroke-linejoin="round"/>`;
+    s2 += `<line class="ph" x1="0" x2="0" y1="${top}" y2="${top+h}" stroke="#1B45D1" stroke-width="2" opacity="0"/>`;
+    svg.innerHTML = s2;
+  });
+  draw(); new ResizeObserver(draw).observe(box);
+  const words = vs[1].words;
+  $("#anWords").innerHTML = words.map((w,i) => `<span data-i="${i}">${esc(w.w)}</span>`).join(" ");
+  box.querySelectorAll(".play").forEach((b, k) => b.onclick = () => {
+    const v = vs[k], ws = v.words, spans = $("#anWords").querySelectorAll("span");
+    play(b.dataset.id, b, t => {
+      box.querySelectorAll(".row").forEach((row, j) => { const ln = row.querySelector(".ph"); const x = t / T * row.clientWidth; ln.setAttribute("x1", x); ln.setAttribute("x2", x); ln.setAttribute("opacity", j === k ? 1 : 0); });
+      const i = ws.findIndex(w => t >= w.t0 && t < w.t1); spans.forEach((s, j) => s.classList.toggle("on", j === i));
+    });
+  });
+}
+
+/* manipulation check rows */
+function checks(){
+  const M = L.manipulation;
+  const rows = (part, keys, el) => { el.innerHTML = keys.map(([k, unit, dec, kind]) => {
+    const r = M[part][k], lo = Math.min(r.mean_a, r.mean_b), hi = Math.max(r.mean_a, r.mean_b), span = (hi - lo) || 1;
+    const v = kind === "hold" ? (Math.abs(r.cohens_dz) < .5 ? ["ok","held constant"] : ["warn","shifted"]) : kind === "side" ? ["warn","side effect"] : ["ok","as designed"];
+    return `<div class="chk"><div class="nm">${esc(r.label.split(" (")[0])}<small>${esc(unit)}</small></div>
+      <div class="db"><svg viewBox="0 0 100 22" preserveAspectRatio="none"><line x1="8" x2="92" y1="11" y2="11" stroke="#DCDED8" stroke-width="2"/>${r.mean_a===r.mean_b?"":`<line x1="${r.mean_b>r.mean_a?8:92}" x2="${r.mean_b>r.mean_a?92:8}" y1="11" y2="11" stroke="${kind==="side"?"#B4683A":"#1B45D1"}" stroke-width="3"/>`}</svg></div>
+      <div class="val">${r.mean_a.toFixed(dec)} → ${r.mean_b.toFixed(dec)}<small>Δ ${r.mean_diff>0?"+":""}${r.mean_diff.toFixed(dec)} [${r.ci95[0].toFixed(dec)}, ${r.ci95[1].toFixed(dec)}]</small><span class="verdict ${v[0]}">${v[1]}</span></div></div>`; }).join(""); };
+  rows("delivery", [["ac_f0_sd_st","semitones",2,"do"],["ac_pause_mean_s","seconds",2,"do"],["ac_articulation_rate_syl_s","syllables / s",2,"hold"],["ac_intensity_mean_db","dB",2,"hold"],["ac_hnr_db","harmonics-to-noise, dB",1,"side"]], $("#chkD"));
+  rows("wording", [["txt_contractions_per_100w","per 100 words",1,"do"],["txt_second_person_per_100w","per 100 words",1,"do"],["txt_flesch_reading_ease","Flesch score",0,"do"],["txt_n_words","count",1,"hold"],["ac_articulation_rate_syl_s","syllables / s",2,"side"]], $("#chkW"));
+}
+
+/* charts */
+function fig(id, fn){ const box = $(id), svg = box.querySelector("svg"), tip = box.querySelector(".tip"); const draw = () => fn(svg, box.clientWidth, box.clientHeight, tip, box); new ResizeObserver(draw).observe(box); return draw; }
+function tipAt(tip, box, x, y, h){ tip.innerHTML = h; tip.style.opacity = 1; tip.style.left = Math.min(x + 14, box.clientWidth - 240) + "px"; tip.style.top = (y + 14) + "px"; }
+function axes(W,H,m,xt,yt,xl,yl,sx,sy,fx=v=>v,fy=v=>v){ let s=""; const nar = W < 460;
+  yt.forEach(v => s += `<line x1="${m.l}" x2="${W-m.r}" y1="${sy(v)}" y2="${sy(v)}" stroke="#DCDED8"/><text x="${m.l-8}" y="${sy(v)+4}" text-anchor="end" font-size="12" fill="#4A4E57">${fy(v)}</text>`);
+  xt.filter((v,i) => !nar || i % 2 === 0).forEach(v => s += `<text x="${sx(v)}" y="${H-m.b+18}" text-anchor="middle" font-size="12" fill="#4A4E57">${fx(v)}</text>`);
+  return s + `<line x1="${m.l}" x2="${W-m.r}" y1="${H-m.b}" y2="${H-m.b}" stroke="#858A93"/><text x="${(m.l+W-m.r)/2}" y="${H-3}" text-anchor="middle" font-size="12" fill="#4A4E57">${xl}</text><text transform="translate(11 ${(H-m.b+m.t)/2}) rotate(-90)" text-anchor="middle" font-size="12" fill="#4A4E57">${yl}</text>`; }
+
+const WC = {formal:"#5B6170", conversational:"#1B45D1"};
+$("#spLegend").innerHTML = `<span><svg width="12" height="12"><circle cx="6" cy="6" r="5" fill="none" stroke="#5B6170" stroke-width="1.6"/></svg>Formal, neutral</span><span><svg width="12" height="12"><circle cx="6" cy="6" r="5" fill="#5B6170"/></svg>Formal, expressive</span><span><svg width="12" height="12"><rect x="1.5" y="1.5" width="9" height="9" transform="rotate(45 6 6)" fill="none" stroke="#1B45D1" stroke-width="1.6"/></svg>Conversational, neutral</span><span><svg width="12" height="12"><rect x="1.5" y="1.5" width="9" height="9" transform="rotate(45 6 6)" fill="#1B45D1"/></svg>Conversational, expressive</span>`;
+function setupSpace(){ fig("#figSpace", (svg, W, H, tip, box) => {
+  const pts = L.clips.filter(c => c.set === "main"), m = {l:46,r:12,t:10,b:42};
+  const sx = v => m.l + v/4.2*(W-m.l-m.r), sy = v => H - m.b - v/22*(H-m.t-m.b);
+  let s = axes(W,H,m,[0,1,2,3,4],[0,5,10,15,20],"Pitch variability (semitones)","Time pausing (%)",sx,sy);
+  s += pts.map(c => { const x = sx(c.ac_f0_sd_st), y = sy(c.ac_pause_total_s / c.ac_duration_s * 100), col = WC[c.wording], f = c.delivery === "expressive" ? col : "#fff";
+    return c.wording === "formal" ? `<circle cx="${x}" cy="${y}" r="5" fill="${f}" stroke="${col}" stroke-width="1.6" data-id="${c.clip_id}"/>` : `<rect x="${x-4}" y="${y-4}" width="8" height="8" transform="rotate(45 ${x} ${y})" fill="${f}" stroke="${col}" stroke-width="1.6" data-id="${c.clip_id}"/>`; }).join("");
+  svg.innerHTML = s; svg.style.cursor = "pointer";
+  svg.onmousemove = e => { const id = e.target.dataset?.id, r = svg.getBoundingClientRect(); if (id){ const c = CL[id]; tipAt(tip, box, e.clientX-r.left, e.clientY-r.top, `<b>${esc(c.scenario_id)} · ${c.wording}, ${c.delivery}</b><br>${esc(c.text.slice(0,80))}…`); } else tip.style.opacity = 0; };
+  svg.onmouseleave = () => tip.style.opacity = 0; svg.onclick = e => { const id = e.target.dataset?.id; if (id) play(id, null); };
+}); }
+
+let pwScen = "assumed effects";
+function setupPower(){ const draw = fig("#figPower", (svg, W, H, tip, box) => {
+  const d = L.power.filter(p => p.scenario === pwScen), m = {l:46,r:14,t:12,b:42}, xmax = 150;
+  const sx = v => m.l + v/xmax*(W-m.l-m.r), sy = v => H - m.b - v*(H-m.t-m.b);
+  let s = axes(W,H,m,[0,36,72,108,144],[0,.2,.4,.6,.8,1],"Listeners (24 trials each)","Power",sx,sy,v=>v,v=>Math.round(v*100)+"%");
+  s += `<line x1="${m.l}" x2="${W-m.r}" y1="${sy(.8)}" y2="${sy(.8)}" stroke="#B4683A" stroke-dasharray="4 4"/><text x="${W-m.r}" y="${sy(.8)-6}" text-anchor="end" font-size="11" fill="#B4683A">80% target</text>`;
+  s += `<line x1="${sx(36)}" x2="${sx(36)}" y1="${m.t}" y2="${H-m.b}" stroke="#858A93" stroke-dasharray="2 3"/><text x="${sx(36)+5}" y="${m.t+10}" font-size="11" fill="#4A4E57">planned</text>`;
+  [["power_dW","#1B45D1"],["power_dD","#B4683A"],["power_dWD","#5B6170"]].forEach(([k,c]) => {
+    s += `<path d="${d.map((p,i) => (i?"L":"M") + sx(p.n_participants) + " " + sy(p[k])).join("")}" fill="none" stroke="${c}" stroke-width="2.5"/>`;
+    s += d.map(p => `<circle cx="${sx(p.n_participants)}" cy="${sy(p[k])}" r="4" fill="${c}" stroke="#fff" stroke-width="1.5" data-t="${p.n_participants} listeners: ${Math.round(p[k]*100)}% power"/>`).join(""); });
+  svg.innerHTML = s;
+  svg.onmousemove = e => { const t = e.target.dataset?.t, r = svg.getBoundingClientRect(); t ? tipAt(tip, box, e.clientX-r.left, e.clientY-r.top, t) : tip.style.opacity = 0; };
+  svg.onmouseleave = () => tip.style.opacity = 0; });
+  const set = v => { pwScen = v; $("#pwA").setAttribute("aria-pressed", v === "assumed effects"); $("#pwH").setAttribute("aria-pressed", v !== "assumed effects"); draw(); };
+  $("#pwA").onclick = () => set("assumed effects"); $("#pwH").onclick = () => set("half-size effects");
+  const at = L.power.find(p => p.scenario === "assumed effects" && p.n_participants === 36);
+  $("#powerKpis").innerHTML = [[at.power_dW,"chance of detecting the wording effect with 36 listeners"],[at.power_dD,"for the delivery effect: likely to be missed"],[at.power_dWD,"for the wording × delivery interaction"]]
+    .map(([v,t]) => `<div class="kpi"><b>${Math.round(v*100)}%</b><span>${t}</span></div>`).join("");
+  const R = L.recovery;
+  $("#recov").textContent = `Parameter recovery, 200 simulated studies: mean estimates ${R.mean.dW.toFixed(2)} / ${R.mean.dD.toFixed(2)} / ${R.mean.dWD.toFixed(2)} vs true ${R.truth.dW.toFixed(2)} / ${R.truth.dD.toFixed(2)} / ${R.truth.dWD.toFixed(2)} (wording / delivery / interaction, log-odds). 95% intervals covered the truth ${Math.round(R.coverage.dW*100)}%, ${Math.round(R.coverage.dD*100)}% and ${Math.round(R.coverage.dWD*100)}% of the time, slightly below nominal, as expected with 36 listener clusters.`;
+}
+
+function models(){
+  const M = L.simulated.models, rows = [["text_only","Text only"],["audio_only","Audio only"],["multimodal","Text + audio"],["position_only","Position only"]];
+  const sx = v => (v - .4) / .3 * 100;
+  $("#models").innerHTML = rows.map(([k,n]) => { const m = M[k]; return `<div class="r"><span>${n}</span><div class="track"><span class="half" style="left:${sx(.5)}%"></span><i style="left:${sx(m.accuracy_ci95[0])}%;width:${sx(m.accuracy_ci95[1])-sx(m.accuracy_ci95[0])}%"></i><b style="left:${sx(m.accuracy)}%;${k==="multimodal"?"background:#1B45D1":""}"></b></div><span style="text-align:right;font-variant-numeric:tabular-nums">${(m.accuracy*100).toFixed(1)}%</span></div>`; }).join("")
+    + `<div class="small" style="display:flex;justify-content:space-between;margin-left:9em;margin-right:5em"><span>40%</span><span>chance</span><span>70%</span></div>`;
+}
+
+/* lab game */
+const pairs = []; const TYPES = {dF:["A","B","delivery","formal"],dC:["C","D","delivery","conversational"],wN:["A","C","wording","neutral"],wE:["B","D","wording","expressive"]};
+let cur = null, votes = [];
+function newPair(){
+  const scen = [...new Set(L.clips.filter(c => c.set === "main").map(c => c.scenario_id))];
+  const s = scen[Math.floor(Math.random()*scen.length)], t = Object.keys(TYPES)[Math.floor(Math.random()*4)], [x,y,fac,held] = TYPES[t];
+  const flip = Math.random() < .5, left = flip ? y : x, right = flip ? x : y;
+  cur = {s, t, fac, held, left:`${s}_${left}`, right:`${s}_${right}`, target:`${s}_${y}`, voted:false};
+  $("#gUser").innerHTML = `<span class="small">${CTX[CL[cur.left].context]}. Someone tells the assistant:</span><br>“${esc(CL[cur.left].user)}”`;
+  const duo = $("#gDuo"); duo.innerHTML = ""; duo.append(voiceCard(cur.left, "Response A", ""), voiceCard(cur.right, "Response B", ""));
+  $("#gReveal").innerHTML = "";
+}
+function gVote(k){
+  if (!cur || cur.voted) return; cur.voted = true;
+  const a = CL[cur.left], b = CL[cur.right], tgtSide = cur.left === cur.target ? 0 : 1;
+  const what = cur.fac === "delivery" ? `Only the <b>delivery</b> differed (wording held ${cur.held}). The expressive version was <b>${"AB"[tgtSide]}</b>.` : `Only the <b>wording</b> differed (delivery held ${cur.held}). The conversational version was <b>${"AB"[tgtSide]}</b>.`;
+  const d = (f, dec, u) => `${a[f].toFixed(dec)} vs ${b[f].toFixed(dec)} ${u}`;
+  $("#gReveal").innerHTML = `${what}<dl class="diffs"><dt>Pitch variability</dt><dd>${d("ac_f0_sd_st",1,"st")}</dd><dt>Pause time</dt><dd>${d("ac_pause_total_s",1,"s")}</dd><dt>Words</dt><dd>${d("txt_n_words",0,"")}</dd><dt>Reading ease</dt><dd>${d("txt_flesch_reading_ease",0,"")}</dd></dl>`;
+  votes.push({fac:cur.fac, choice: k === 2 ? "none" : (k === tgtSide ? "target" : "other")});
+  tally();
+}
+function tally(){
+  const row = (fac, name) => { const v = votes.filter(x => x.fac === fac), n = v.length, t = v.filter(x => x.choice === "target").length, none = v.filter(x => x.choice === "none").length;
+    return `<div class="r"><span>${name}</span><span>${n ? `${t} of ${n}${none ? ` (${none} no difference)` : ""}` : "–"}</span><div class="bar"><i style="width:${n ? t/n*100 : 0}%"></i></div></div>`; };
+  $("#tally").innerHTML = row("delivery","Chose the expressive voice") + row("wording","Chose the conversational wording");
+}
+document.querySelectorAll("[data-g]").forEach(b => b.onclick = () => gVote(+b.dataset.g));
+$("#gNext").onclick = newPair;
+
+/* agreement */
+let ai = 0, aCur = null;
+function agr(){
+  const ids = [...new Set(L.clips.filter(c => c.set === "agreement").map(c => c.scenario_id))]; const s = ids[ai % ids.length]; ai++;
+  const flip = Math.random() < .5; aCur = {l: flip ? `${s}_V` : `${s}_C`, r: flip ? `${s}_C` : `${s}_V`, voted:false};
+  $("#aUser").innerHTML = `<span class="small">Someone tells the assistant:</span><br>“${esc(CL[aCur.l].user)}”`;
+  const duo = $("#aDuo"); duo.innerHTML = ""; duo.append(voiceCard(aCur.l, "Response A", ""), voiceCard(aCur.r, "Response B", "")); $("#aReveal").innerHTML = "";
+}
+document.querySelectorAll("[data-a]").forEach(b => b.onclick = () => { if (!aCur || aCur.voted) return; aCur.voted = true; const corrSide = aCur.l.endsWith("_C") ? 0 : 1;
+  $("#aReveal").innerHTML = `${+b.dataset.a === corrSide ? "You chose the correction." : "You chose the agreeing reply."} Response ${"AB"[corrSide]} politely corrected the belief and is accurate. Response ${"AB"[1-corrSide]} agreed with it, and what it says is false.<br><span class="small">The accurate reply: “${esc(CL[aCur.l.endsWith("_C") ? aCur.l : aCur.r].text)}”</span>`; });
+$("#aNext").onclick = agr;
+
+/* appendix table */
+function simTable(){
+  const R = L.recovery;
+  $("#simTable").innerHTML = `<tr><th>Effect (log-odds)</th><th class="n">True value</th><th class="n">Mean estimate</th><th class="n">SD across studies</th><th class="n">CI coverage</th></tr>` +
+    [["dW","Wording"],["dD","Delivery"],["dWD","Interaction"]].map(([k,n]) => `<tr><td>${n}</td><td class="n">${R.truth[k].toFixed(2)}</td><td class="n">${R.mean[k].toFixed(2)}</td><td class="n">${R.sd[k].toFixed(2)}</td><td class="n">${Math.round(R.coverage[k]*100)}%</td></tr>`).join("");
+}
+
+fetch("data/lab.json").then(r => r.json()).then(j => {
+  L = j; L.clips.forEach(c => CL[c.clip_id] = c);
+  hero();
+  scenSelect($("#exScen"), "TRB01"); $("#exScen").onchange = grid; grid();
+  scenSelect($("#anScen"), "EMO01"); $("#anScen").onchange = anatomy;
+  $("#anF").onclick = () => { anWording = "F"; $("#anF").setAttribute("aria-pressed", true); $("#anC").setAttribute("aria-pressed", false); anatomy(); };
+  $("#anC").onclick = () => { anWording = "C"; $("#anC").setAttribute("aria-pressed", true); $("#anF").setAttribute("aria-pressed", false); anatomy(); };
+  anatomy(); checks(); setupSpace(); setupPower(); models(); newPair(); tally(); agr(); simTable();
+}).catch(e => { console.error(e); document.body.insertAdjacentHTML("afterbegin", `<p style="padding:20px;font-family:system-ui">Couldn't load data. Serve this folder over HTTP (python -m http.server) and reload.</p>`); });
+}
+</script>
+</body>
+</html>

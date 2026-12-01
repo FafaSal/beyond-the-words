@@ -1,0 +1,7 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+stimuli/wav/
+stimuli/base/
+data/real/
+.env
